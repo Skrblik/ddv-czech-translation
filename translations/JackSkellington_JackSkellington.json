@@ -29,10 +29,22 @@
   "JackSkellington_JackSkellington/JackSkellington_Barks_JackCallout004.locbin": [
     {
       "key": "JackSkellington_000_f",
-      "en": "Hmm... how many days till Halloween?",
-      "cz": "Hmm... kolik dní zbývá do Halloweenu?",
+      "en": "Hmm... How many days till Halloween?",
+      "cz": "Hmm... Kolik dní zbývá do Halloweenu?",
       "source": "pre_existing",
       "original_cz": "Hmm... kolik dní zbývá do Halloweenu?"
+    },
+    {
+      "key": "JackSkellington_001_f",
+      "en": "IT'S TODAY!",
+      "cz": "JE TO DNES!",
+      "source": "our_translation"
+    },
+    {
+      "key": "JackSkellington_002_f",
+      "en": "Hmm...",
+      "cz": "",
+      "source": "untranslated"
     }
   ],
   "JackSkellington_JackSkellington/JackSkellington_Barks_JackCallout005.locbin": [
@@ -159,7 +171,7 @@
     {
       "key": "JackSkellington_002_f",
       "en": "BOOHAAHAHAHAHAHA!",
-      "cz": "BOOHAAHAHAHAHAHA!",
+      "cz": "BUHAHAHAHAHAHA!",
       "source": "pre_existing",
       "original_cz": "BOOHAAHAHAHAHAHA!"
     },

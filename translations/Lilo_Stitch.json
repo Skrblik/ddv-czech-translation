@@ -1,0 +1,3474 @@
+{
+  "Lilo_Stitch/SEC_Stit_010.locbin": [
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Any_CompletedRequestDescription",
+      "en": "Talk to Stitch.",
+      "cz": "Promluv si se Stitchem.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_AvailableDescription",
+      "en": "Stitch seems worried about something. Go see what's going on...",
+      "cz": "Stitch vypadá, že ho něco trápí. Jdi se podívat, co se děje...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_CompletedStoryDescription",
+      "en": "Lilo has returned! After hearing Stitch's voice through the mysterious portal, she finally found her way back to Dreamlight Valley. Now she can be welcomed home and reunited with Stitch.",
+      "cz": "Lilo se vrátila! Poté, co uslyšela Stitchův hlas skrze tajemný portál, konečně našla cestu zpět do Dreamlight Valley. Teď ji můžeme přivítat doma a znovu ji spojit se Stitchem.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_DisplayName",
+      "en": "Stitching Memories",
+      "cz": "Sešívání vzpomínek",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group01_Step01_VisitArea01_StepDescription",
+      "en": "Go inside Stitch's House and check the <ActivityItem>Mysterious Portal</ActivityItem>.",
+      "cz": "Jdi do Stitchova domu a prohlédni si <ActivityItem>Tajemný portál</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group02_Step02_TalkToCharacter01_StepDescription",
+      "en": "Talk to the <ActivityItem>Mysterious Portal</ActivityItem> (???).",
+      "cz": "Promluv si s <ActivityItem>Tajemným portálem</ActivityItem> (???).",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group03_Step03_TalkToCharacter02_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group03_StoryDescription",
+      "en": "The strange portal is reacting to Stitch, but we still don't know how to reach Lilo. Maybe Merlin can help us understand this mysterious magic.",
+      "cz": "Zvláštní portál reaguje na Stitche, ale stále nevíme, jak se dostat k Lilo. Možná nám Merlin pomůže pochopit tuhle tajemnou magii.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group04_Step04_CookMeal01_StepDescription",
+      "en": "Cook <ActivityItem>Lilo and Stitch's Pizza</ActivityItem>.",
+      "cz": "Uvař <ActivityItem>Pizzu Lilo a Stitche</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group05_Step05_ReadyDescription",
+      "en": "Bring <ActivityItem>Lilo and Stitch's Pizza</ActivityItem> to Stitch.",
+      "cz": "Dones <ActivityItem>Pizzu Lilo a Stitche</ActivityItem> Stitchovi.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group05_Step05_StepDescription",
+      "en": "Make sure you have <ActivityItem>Lilo and Stitch's Pizza</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš <ActivityItem>Pizzu Lilo a Stitche</ActivityItem> v inventáři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group06_Step06_StepDescription",
+      "en": "(Make sure to stop and eat a snack if you run out of Energy!)",
+      "cz": "(Nezapomeň se zastavit a dát si svačinu, pokud ti dojde energie!)",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group06_Step06_VisitArea02_StepDescription",
+      "en": "Cursed Cave entrance.",
+      "cz": "Vstup do Prokleté jeskyně.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group06_Step06_VisitArea03_StepDescription",
+      "en": "The Skull Rock Island.",
+      "cz": "Ostrov u Lebkové skály.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group06_Step06_VisitArea04_StepDescription",
+      "en": "The southern tip of Dazzle Beach.",
+      "cz": "Jižní cíp Pláže oslnění.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group06_Step06_VisitArea05_StepDescription",
+      "en": "The west part of Dazzle Beach.",
+      "cz": "Západní část Pláže oslnění.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group06_Step06_VisitArea06_StepDescription",
+      "en": "The stairs and bridge.",
+      "cz": "Schody a most.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group06_StepDescription",
+      "en": "Glide or run along Dazzle Beach to:",
+      "cz": "Klouzej nebo běž po Pláži oslnění k:",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group06_StoryDescription",
+      "en": "The pizza brings back another happy memory! Stitch remembers how much Lilo loved the Beach. Maybe another shared memory is waiting there...",
+      "cz": "Pizza vyvolává další šťastnou vzpomínku! Stitch si pamatuje, jak moc Lilo milovala pláž. Možná tam čeká další společná vzpomínka...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group07_Step07_TalkToCharacter05_StepDescription",
+      "en": "Talk to other Villagers with Lilo!",
+      "cz": "Promluv si s ostatními vesničany s Lilo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group08_Step08_CraftItem01_StepDescription",
+      "en": "Craft <ActivityItem>Scrump</ActivityItem>.",
+      "cz": "Vyrob <ActivityItem>Scrump</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group08_StoryDescription",
+      "en": "The <ActivityItem>Green Fabric</ActivityItem> and <ActivityItem>Buttons</ActivityItem> remind Stitch of Lilo's favorite doll, Scrump. Could rebuilding her bring Lilo closer?",
+      "cz": "<ActivityItem>Zelená látka</ActivityItem> a <ActivityItem>knoflíky</ActivityItem> Stitchovi připomínají Lilinu oblíbenou panenku Scrump. Mohlo by její opravení přivést Lilo blíž?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group09_Step09_ReadyDescription",
+      "en": "Bring <ActivityItem>Scrump</ActivityItem> to the <ActivityItem>Mysterious Portal</ActivityItem> in Stitch's House.",
+      "cz": "Dones <ActivityItem>Scrump</ActivityItem> k <ActivityItem>tajemnému portálu</ActivityItem> ve Stitchově domě.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group09_Step09_StepDescription",
+      "en": "Make sure you have <ActivityItem>Scrump</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš <ActivityItem>Scrump</ActivityItem> v inventáři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group10_Step10_TalkToCharacter03_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group11_Step11_UnlockCharacter01_StepDescription",
+      "en": "Welcome <Lore>Lilo</Lore> back to Dreamlight Valley.",
+      "cz": "Přivítej <Lore>Lilo</Lore> zpět v Dreamlight Valley.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group12_Step12_TalkToCharacter04_StepDescription",
+      "en": "Talk to {TargetNPC} about gliding.",
+      "cz": "Promluv si s {TargetNPC} o klouzání.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group13_Step13_VisitArea07_StepDescription",
+      "en": "It's finally time for Lilo to meet the Villagers!",
+      "cz": "Konečně nastal čas, aby se Lilo seznámila s vesničany!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group14_Step14_Possess03_StepDescription",
+      "en": "Wheat.",
+      "cz": "Pšenice.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group14_Step14_Possess04_StepDescription",
+      "en": "Tomato.",
+      "cz": "Rajče.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group14_Step14_Possess05_StepDescription",
+      "en": "Cheese.",
+      "cz": "Sýr.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group14_Step14_Possess06_StepDescription",
+      "en": "Stitch's Best-Ever Pineapple.",
+      "cz": "Stitchův nejlepší ananas všech dob.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group14_Step14_Possess07_StepDescription",
+      "en": "Any fruit.",
+      "cz": "Jakékoli ovoce.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group14_Step14_StepDescription",
+      "en": "Gather Ingredients to make <ActivityItem>Lilo and Stitch's Pizza</ActivityItem>:",
+      "cz": "Nasbírej ingredience na přípravu <ActivityItem>pizzy Lilo a Stitche</ActivityItem>:",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group15_Step15_TalkToCharacter06_StepDescription",
+      "en": "Discuss the <ActivityItem>Memory</ActivityItem> with Lilo.",
+      "cz": "Promluv si o <ActivityItem>vzpomínce</ActivityItem> s Lilo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_Group16_Step16_ConsumeItem01_StepDescription",
+      "en": "Explore the <ActivityItem>Memory</ActivityItem> Lilo shared. Maybe someone familiar left it behind...",
+      "cz": "Prozkoumej <ActivityItem>vzpomínku</ActivityItem>, kterou Lilo sdílela. Možná ji tu zanechal někdo známý...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_010_StartRequestButton",
+      "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/SEC_Stit_Stitchmas_010.locbin": [
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_AvailableDescription",
+      "en": "Stitch wants to start his own Stitchmas celebration, but first he needs to figure out what Stitchmas is all about!",
+      "cz": "Stitch chce začít slavit vlastní Stitchmas, ale nejdřív musí zjistit, o čem vlastně Stitchmas je!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_CompletedStoryDescription",
+      "en": "With your help, Stitch learns how Stitchmas works, finds the perfect holiday tree, and creates a holiday wish box so everyone in the Valley can share their wishes.",
+      "cz": "S tvou pomocí se Stitch dozví, jak Stitchmas funguje, najde dokonalý sváteční stromek a vytvoří krabici na sváteční přání, aby se o svá přání mohli podělit všichni v Údolí.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_DisplayName",
+      "en": "The Wish Before Stitchmas",
+      "cz": "Přání před Stitchmas",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group01_Step01_TalkToCharacter04_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group02_Step02_RemoveBlocker01_StepDescription",
+      "en": "Use your <ActivityItem>Watering Can</ActivityItem> to put out the fire on the tree in the Forest of Valor.",
+      "cz": "Použij svou <ActivityItem>konvičku</ActivityItem> a uhas oheň na stromě v Lese odvahy.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group02_StepDescription",
+      "en": "Find the <ActivityItem>Burning Tree</ActivityItem> in the Forest of Valor.",
+      "cz": "Najdi <ActivityItem>hořící strom</ActivityItem> v Lese odvahy.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group03_Step03_TalkToCharacter02_StepDescription",
+      "en": "Talk to {TargetNPC} about holiday traditions.",
+      "cz": "Promluv si s {TargetNPC} o svátečních tradicích.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group04_Step04_VisitArea03_StepDescription",
+      "en": "Investigate Mystery Island for the perfect <ActivityItem>Stitchmas Tree</ActivityItem>.",
+      "cz": "Prozkoumej Tajemný ostrov a najdi dokonalý <ActivityItem>Stitchmas stromek</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group05_Step05_Possess02_StepDescription",
+      "en": "Find and pick up the strange-looking <ActivityItem>Palm Tree</ActivityItem> along the Mystery Island sea shore.",
+      "cz": "Najdi a seber podivně vypadající <ActivityItem>palmu</ActivityItem> na pobřeží Tajemného ostrova.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group06_Step06_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group08_StepDescription",
+      "en": "Use Furniture Mode to place the <ActivityItem>Stitchmas Tree</ActivityItem> on Dazzle Beach.",
+      "cz": "Použij režim nábytku a umísti <ActivityItem>Stitchmas stromek</ActivityItem> na Pláž oslnění.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group09_StepDescription",
+      "en": "Decorate the <ActivityItem>Stitchmas Tree</ActivityItem> with Merlin's decorations.",
+      "cz": "Ozdob <ActivityItem>Stitchmas stromek</ActivityItem> Merlinovými ozdobami.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group10_Step10_TalkToCharacter03_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group11_StepDescription",
+      "en": "Craft the <ActivityItem>Stitchmas Wish Box</ActivityItem>.",
+      "cz": "Vyrob <ActivityItem>Stitchmas schránku na přání</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group12_StepDescription",
+      "en": "Place the <ActivityItem>Stitchmas Wish Box</ActivityItem> anywhere in the Valley.",
+      "cz": "Umísti <ActivityItem>Stitchmas schránku na přání</ActivityItem> kamkoliv v Údolí.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group13_Step13_Possess01_StepDescription",
+      "en": "Softwood.",
+      "cz": "Měkké dřevo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group13_Step13_Possess03_StepDescription",
+      "en": "Red Daisy.",
+      "cz": "Červená sedmikráska.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group13_Step13_Possess04_StepDescription",
+      "en": "White Daisy.",
+      "cz": "Bílá sedmikráska.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_Group13_StepDescription",
+      "en": "Gather materials to craft the <ActivityItem>Stitchmas Wish Box</ActivityItem>:",
+      "cz": "Nasbírej materiály na výrobu <ActivityItem>Stitchmas schránky na přání</ActivityItem>:",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_010_StartRequestButton",
+      "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/SEC_Stit_Stitchmas_020.locbin": [
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_AvailableDescription",
+      "en": "Stitch checks the Stitchmas Wish Box and has a BIG idea for Maui's Stitchmas gift!",
+      "cz": "Stitch kontroluje Stitchmas schránku na přání a dostal VELKÝ nápad na Mauiho dárek ke Stitchmas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_CompletedStoryDescription",
+      "en": "With your help, Stitch finds the perfect Stitchmas gift for Maui: a giant coconut worthy of a giant hero!",
+      "cz": "S tvou pomocí Stitch najde dokonalý dárek ke Stitchmas pro Mauiho: obří kokos hodný obřího hrdiny!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_DisplayName",
+      "en": "Stitchmas Surprise: Thinking Big",
+      "cz": "Překvapení ke Stitchmas: Myslet ve velkém",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_Group01_StepDescription",
+      "en": "Celebrate Stitchmas next to Maui's <ActivityItem>Giant Gift Box</ActivityItem>.",
+      "cz": "Oslav Stitchmas vedle Mauiho <ActivityItem>obří dárkové krabice</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_Group02_Step02_TalkToCharacter03_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_Group03_Step03_Decorate01_StepDescription",
+      "en": "Use Furniture Mode to place the <ActivityItem>Giant Gift Box</ActivityItem> on Dazzle Beach.",
+      "cz": "Použij režim nábytku a umísti <ActivityItem>obří dárkovou krabici</ActivityItem> na Pláž oslnění.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_Group04_Step04_TalkToCharacter01_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_Group06_Step06_BringItem01_StepDescription",
+      "en": "Make sure you have the <ActivityItem>Giant Coconut</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš v inventáři <ActivityItem>obří kokos</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_Group06_Step06_ReadyDescription",
+      "en": "Bring the <ActivityItem>Giant Coconut</ActivityItem> to Maui.",
+      "cz": "Přines <ActivityItem>obří kokos</ActivityItem> Mauimu.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_Group07_Step07_Possess01_StepDescription",
+      "en": "Find and pick up the <ActivityItem>Giant Coconut</ActivityItem> on Mystery Island.",
+      "cz": "Najdi a seber <ActivityItem>obří kokos</ActivityItem> na Tajemném ostrově.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_Group08_Step08_TalkToCharacter02_StepDescription",
+      "en": "Invite {TargetNPC} to meet up at Dazzle Beach.",
+      "cz": "Pozvi postavu {TargetNPC} na setkání na Pláži oslnění.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_020_Group09_StepDescription",
+      "en": "Go to Mystery Island and find the <ActivityItem>Giant Coconut</ActivityItem>.",
+      "cz": "Jdi na Tajemný ostrov a najdi <ActivityItem>obří kokos</ActivityItem>.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/SEC_Stit_Stitchmas_030.locbin": [
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_AvailableDescription",
+      "en": "Stitch checks the Stitchmas Wish Box and gets a great idea for Goofy's Stitchmas gift!",
+      "cz": "Stitch kontroluje Stitchmas schránku na přání a dostal skvělý nápad na Goofyho dárek ke Stitchmas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_CompletedStoryDescription",
+      "en": "With your help, Stitch fulfills Goofy's Stitchmas wish, learns a little about how shopping works, and turns a fishing rod mix-up into a delicious holiday dinner.",
+      "cz": "S tvou pomocí Stitch splní Goofyho přání ke Stitchmas, naučí se něco o tom, jak funguje nakupování, a promění záměnu rybářských prutů v lahodnou sváteční večeři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_DisplayName",
+      "en": "Stitchmas Surprise: The Perfect Catch",
+      "cz": "Překvapení ke Stitchmas: Dokonalý úlovek",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_Group01_StepDescription",
+      "en": "Meet <Lore>Goofy</Lore> to see who caught the bigger fish.",
+      "cz": "Sejdi se s <Lore>Goofym</Lore>, abyste zjistili, kdo chytil větší rybu.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_Group02_Step02_TalkToCharacter02_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_Group04_Step04_BringItem01_StepDescription",
+      "en": "Make sure you have the <ActivityItem>Brand-New Fishing Rod</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš v inventáři <ActivityItem>zbrusu nový rybářský prut</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_Group04_Step04_ReadyDescription",
+      "en": "Bring the <ActivityItem>Brand-New Fishing Rod</ActivityItem> to Goofy.",
+      "cz": "Přines <ActivityItem>zbrusu nový rybářský prut</ActivityItem> Goofymu.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_Group05_Step05_CatchFish01_StepDescription",
+      "en": "Catch a <ActivityItem>Fish</ActivityItem> for the fishing competition with Goofy.",
+      "cz": "Chyť <ActivityItem>rybu</ActivityItem> do rybářské soutěže s Goofym.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_Group08_Step08_StepDescription",
+      "en": "Hint: You can use <Lore>any</Lore> fish and <Lore>any</Lore> vegetable for this recipe.",
+      "cz": "Tip: Pro tento recept můžeš použít <Lore>jakoukoli</Lore> rybu a <Lore>jakoukoli</Lore> zeleninu.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_Group08_StepDescription",
+      "en": "Cook the <ActivityItem>Grilled Fish Entree</ActivityItem>.",
+      "cz": "Uvař <ActivityItem>grilovanou rybu jako hlavní chod</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_Group10_Step10_ReadyDescription",
+      "en": "Bring {ItemName} to {TargetNPC}.",
+      "cz": "Přines {ItemName} postavě {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_030_Group10_Step10_StepDescription",
+      "en": "Make sure you have {ItemName} in your Inventory.",
+      "cz": "Ujisti se, že máš {ItemName} v inventáři.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/SEC_Stit_Stitchmas_040.locbin": [
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_AvailableDescription",
+      "en": "Stitch checks the Stitchmas Wish Box and gets a fun idea for Olaf's Stitchmas wish! Maybe a snowman doesn't need snow after all...",
+      "cz": "Stitch zkontroluje schránku na přání ke Stitchmas a dostane zábavný nápad na Olafovo přání! Možná sněhulák nakonec sníh vůbec nepotřebuje...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_CompletedStoryDescription",
+      "en": "With your help, Stitch makes Olaf's Stitchmas wish come true by creating a special Sandman for the Valley!",
+      "cz": "S tvou pomocí Stitch splní Olafovo přání ke Stitchmas tím, že pro Údolí vytvoří speciálního pískuláka!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_DisplayName",
+      "en": "Stitchmas Surprise: No Snow, No Problem",
+      "cz": "Překvapení ke Stitchmas: Žádný sníh, žádný problém",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_Group01_Step01_TalkToCharacter01_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_Group02_Step02_TakePicture01_StepDescription",
+      "en": "Take a picture of <Lore>Olaf</Lore> as a reference.",
+      "cz": "Vyfoť si <Lore>Olafa</Lore> jako předlohu.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_Group03_Step03_Possess01_StepDescription",
+      "en": "Pick up <ActivityItem>Wet Sand</ActivityItem> from the sand pile on Dazzle Beach.",
+      "cz": "Seber <ActivityItem>mokrý písek</ActivityItem> z hromady písku na oslnivé pláži.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_Group04_Step04_CraftItem01_StepDescription",
+      "en": "Craft a <ActivityItem>Sandman</ActivityItem>.",
+      "cz": "Vyrob <ActivityItem>pískuláka</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_Group05_Step05_TalkToCharacter02_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_Group07_Step07_Decorate01_StepDescription",
+      "en": "Use Furniture Mode to place the <ActivityItem>Sandman</ActivityItem> anywhere on Dazzle Beach.",
+      "cz": "Použij režim nábytku a umísti <ActivityItem>pískuláka</ActivityItem> kamkoli na oslnivou pláž.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_Group08_Step08_TalkToCharacter04_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_Group09_StepDescription",
+      "en": "Talk to <Lore>Olaf</Lore> about the Sandman.",
+      "cz": "Promluv si s <Lore>Olafem</Lore> o pískulákovi.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_040_Group10_Step10_RemoveBlocker01_StepDescription",
+      "en": "Dig out some extra <ActivityItem>Wet Sand</ActivityItem> from the sand pile next to the Mystical Cave on Dazzle Beach.",
+      "cz": "Vykopej další <ActivityItem>mokrý písek</ActivityItem> z hromady písku vedle Mystické jeskyně na oslnivé pláži.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/SEC_Stit_Stitchmas_050.locbin": [
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_AvailableDescription",
+      "en": "Stitch checked the Stitchmas Wish Box and already has an idea for Belle's Stitchmas gift... Hopefully, it doesn't get too messy!",
+      "cz": "Stitch zkontroloval schránku na přání ke Stitchmas a už má nápad na dárek pro Belle... Snad z toho nebude moc velký nepořádek!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_CompletedStoryDescription",
+      "en": "With your help, Stitch fulfills another Stitchmas wish by creating a one-of-a-kind storybook for Belle, starring Stitch in every role!",
+      "cz": "S tvou pomocí Stitch splní další přání ke Stitchmas tím, že vytvoří jedinečnou knihu pohádek pro Belle, kde Stitch hraje každou roli!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_DisplayName",
+      "en": "Stitchmas Surprise: Once Upon a Stitch",
+      "cz": "Překvapení ke Stitchmas: Tenkrát u Stitche",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_Group01_Step01_Possess01_StepDescription",
+      "en": "Find the <ActivityItem>Stitchmas Storybook Cover</ActivityItem> on Dazzle Beach near the bridge.",
+      "cz": "Najdi <ActivityItem>obálku pohádkové knihy ke Stitchmas</ActivityItem> na oslnivé pláži poblíž mostu.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_Group02_Step02_StepDescription",
+      "en": "The breeze scattered the book's pages across Dazzle Beach! Catch them before they blow away!",
+      "cz": "Vánek rozfoukal stránky knihy po celé oslnivé pláži! Chyť je, než uletí!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_Group02_StoryDescription",
+      "en": "Stitch realizes the scattered pages are part of his special Stitchmas gift for Belle. Maybe with your help, he can put his storybook back together!",
+      "cz": "Stitch si uvědomuje, že rozházené stránky jsou součástí jeho speciálního dárku ke Stitchmas pro Belle. Možná s tvou pomocí dokáže svou pohádkovou knihu dát zase dohromady!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_Group03_Step03_TalkToCharacter02_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_Group04_Step04_TalkToCharacter01_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_Group05_Step05_CraftItem01_StepDescription",
+      "en": "Craft the <ActivityItem>Stitchmas Storybook</ActivityItem>.",
+      "cz": "Vyrob <ActivityItem>pohádkovou knihu ke Stitchmas</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_Group06_Step06_BringItem01_StepDescription",
+      "en": "Make sure you have the <ActivityItem>Stitchmas Storybook</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš <ActivityItem>pohádkovou knihu ke Stitchmas</ActivityItem> v inventáři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_050_Group06_Step06_ReadyDescription",
+      "en": "Bring the <ActivityItem>Stitchmas Storybook</ActivityItem> to Belle.",
+      "cz": "Přines <ActivityItem>pohádkovou knihu ke Stitchmas</ActivityItem> Belle.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/SEC_Stit_Stitchmas_060.locbin": [
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_AvailableDescription",
+      "en": "Stitch wants to make Mirabel's Stitchmas wish come true... with a spicy little surprise! Maybe he could use some help from you?",
+      "cz": "Stitch chce splnit přání Mirabel ke Stitchmas... s malým pálivým překvapením! Možná by se mu hodila tvá pomoc?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_CompletedStoryDescription",
+      "en": "With your help, Stitch fulfills another holiday wish and creates a brand-new Stitchmas dessert recipe along the way!",
+      "cz": "S tvou pomocí Stitch splní další sváteční přání a cestou vytvoří zbrusu nový recept na dezert ke Stitchmas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_DisplayName",
+      "en": "Stitchmas Surprise: Fresh from the Oven",
+      "cz": "Překvapení ke Stitchmas: Čerstvě vytaženo z trouby",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group01_Step01_BringItem02_StepDescription",
+      "en": "Apple.",
+      "cz": "Jablko.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group01_Step01_BringItem03_StepDescription",
+      "en": "Raspberry.",
+      "cz": "Malina.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group01_Step01_BringItem04_StepDescription",
+      "en": "Chili Pepper.",
+      "cz": "Chilli paprička.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group01_Step01_ReadyDescription",
+      "en": "Bring perfect red Ingredients for <ActivityItem>Stitchmas Cookies</ActivityItem> to Stitch.",
+      "cz": "Přines Stitchovi dokonalé červené ingredience na <ActivityItem>sušenky ke Stitchmas</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group01_Step01_StepDescription",
+      "en": "Find perfect red Ingredients for <ActivityItem>Stitchmas Cookies</ActivityItem>.",
+      "cz": "Najdi dokonalé červené ingredience na <ActivityItem>sušenky ke Stitchmas</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group02_Step02_TalkToCharacter01_StepDescription",
+      "en": "Ask <ActivityItem>Remy</ActivityItem> how to bake holiday cookies.",
+      "cz": "Zeptej se <ActivityItem>Remyho</ActivityItem>, jak upéct sváteční sušenky.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group03_Step03_Possess01_StepDescription",
+      "en": "Wheat.",
+      "cz": "Pšenice.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group03_Step03_Possess02_StepDescription",
+      "en": "Sugarcane.",
+      "cz": "Cukrová třtina.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group03_Step03_Possess03_StepDescription",
+      "en": "Chili Pepper.",
+      "cz": "Chilli paprička.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group03_Step03_Possess04_StepDescription",
+      "en": "Vanilla.",
+      "cz": "Vanilka.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group03_Step03_Possess05_StepDescription",
+      "en": "Coconut.",
+      "cz": "Kokos.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group03_StepDescription",
+      "en": "Gather the rest of the Ingredients to bake <ActivityItem>Stitchmas Chili Cookies</ActivityItem>:",
+      "cz": "Nasbírej zbytek ingrediencí na upečení <ActivityItem>chilli sušenek ke Stitchmas</ActivityItem>:",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group03_StoryDescription",
+      "en": "Stitch chooses an unusual Ingredient for his new cookie recipe to make Mirabel's Stitchmas wish extra special.",
+      "cz": "Stitch si pro svůj nový recept na sušenky vybral neobvyklou ingredienci, aby bylo přání Mirabel ke Stitchmas extra výjimečné.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group04_Step04_CookMeal01_StepDescription",
+      "en": "Cook the <ActivityItem>Stitchmas Chili Cookies</ActivityItem>.",
+      "cz": "Uvař <ActivityItem>chilli sušenky ke Stitchmas</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group05_Step05_BringItem01_StepDescription",
+      "en": "Make sure you have the <ActivityItem>Stitchmas Chili Cookies</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš <ActivityItem>chilli sušenky ke Stitchmas</ActivityItem> v inventáři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group05_Step05_ReadyDescription",
+      "en": "Bring <ActivityItem>Stitchmas Chili Cookies</ActivityItem> to Mirabel.",
+      "cz": "Přines <ActivityItem>chilli sušenky ke Stitchmas</ActivityItem> Mirabel.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group06_Step06_TalkToCharacter02_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_060_Group07_StepDescription",
+      "en": "Read the <ActivityItem>Stitchmas Chili Cookies Recipe</ActivityItem> in your Inventory.",
+      "cz": "Přečti si <ActivityItem>recept na chilli sušenky ke Stitchmas</ActivityItem> ve svém inventáři.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/SEC_Stit_Stitchmas_070.locbin": [
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Any_CompletedRequestDescription",
+      "en": "Talk to Stitch to wrap up the Stitchmas celebration.",
+      "cz": "Promluv si se Stitchem a zakonči oslavu Stitchmas.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_AvailableDescription",
+      "en": "Stitchmas is finally here! But Stitch still has a few very important things to do before the big celebration begins!",
+      "cz": "Stitchmas je konečně tady! Ale Stitch musí udělat ještě pár velmi důležitých věcí, než velká oslava začne!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_CompletedStoryDescription",
+      "en": "With your help, Stitch celebrates the very first Stitchmas, shares the holiday with his ʻohana, and discovers that his special celebration has become a new Valley tradition!",
+      "cz": "S tvou pomocí Stitch oslaví úplně první Stitchmas, sdílí svátky se svou ohana a zjistí, že se jeho speciální oslava stala novou tradicí v Údolí!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_DisplayName",
+      "en": "Merry Stitchmas!",
+      "cz": "Veselé Stitchmas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group01_Step01_Decorate01_StepDescription",
+      "en": "(Optional) Place the Stitchmas Tree.",
+      "cz": "(Volitelné) Umísti stromek ke Stitchmas.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group01_Step01_Decorate02_StepDescription",
+      "en": "Place the <ActivityItem>Pile of Gifts</ActivityItem>.",
+      "cz": "Umísti <ActivityItem>hromadu dárků</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group01_StepDescription",
+      "en": "Place the <ActivityItem>Pile of Gifts</ActivityItem> on Dazzle Beach.",
+      "cz": "Umísti <ActivityItem>hromadu dárků</ActivityItem> na oslnivou pláž.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group02_Step02_Possess02_StepDescription",
+      "en": "Fish out a <ActivityItem>Broken Vinyl Piece</ActivityItem> next to the pier.",
+      "cz": "Vylov <ActivityItem>úlomek rozbité desky</ActivityItem> vedle mola.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group02_Step02_Possess04_StepDescription",
+      "en": "Dig up a <ActivityItem>Broken Vinyl Piece</ActivityItem> on the island near Skull Rock.",
+      "cz": "Vykopej <ActivityItem>úlomek rozbité desky</ActivityItem> na ostrově poblíž Skull Rock.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group02_Step02_Possess05_StepDescription",
+      "en": "Find a <ActivityItem>Broken Vinyl Piece</ActivityItem> near the Cursed Cave.",
+      "cz": "Najdi <ActivityItem>úlomek rozbité desky</ActivityItem> poblíž Prokleté jeskyně.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group02_Step02_StepDescription",
+      "en": "Collect the <ActivityItem>Broken Vinyl Pieces</ActivityItem> scattered across Dazzle Beach:",
+      "cz": "Posbírej <ActivityItem>úlomky rozbité desky</ActivityItem> rozeseté po oslnivé pláži:",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group03_StepDescription",
+      "en": "Talk to {TargetNPC} before the official Stitchmas celebration begins.",
+      "cz": "Promluv si s {TargetNPC}, než začne oficiální oslava Stitchmas.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group04_StepDescription",
+      "en": "Celebrate Stitchmas!",
+      "cz": "Oslav Stitchmas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group05_Step05_TalkToCharacter02_StepDescription",
+      "en": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s: {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group06_Step06_CraftItem01_StepDescription",
+      "en": "Use the collected <ActivityItem>Broken Vinyl Pieces</ActivityItem> to repair the <ActivityItem>Vinyl Record</ActivityItem>.",
+      "cz": "Použij sesbírané <ActivityItem>úlomky rozbité desky</ActivityItem> k opravě <ActivityItem>vinylové desky</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group07_Step07_StepDescription",
+      "en": "Take a picture with Stitch in his Stitchmas outfit.",
+      "cz": "Vyfoť se se Stitchem v jeho oblečku na Stitchmas.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group09_Step09_DressUp01_StepDescription",
+      "en": "Red.",
+      "cz": "Červená.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group09_Step09_DressUp02_StepDescription",
+      "en": "Blue.",
+      "cz": "Modrou.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group09_Step09_DressUp03_StepDescription",
+      "en": "Quirky.",
+      "cz": "Výstřední.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group09_StepDescription",
+      "en": "Dress up in a festive outfit to match Stitch.",
+      "cz": "Obleč se do svátečního oblečení, aby ti to ladilo se Stitchem.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group10_Step10_Conditional01_StepDescription",
+      "en": "Equip Stitch with his holiday outfit.",
+      "cz": "Obleč Stitchovi jeho sváteční obleček.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group11_Step11_BringItem01_StepDescription",
+      "en": "Make sure you have the <ActivityItem>Vinyl Record</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš v inventáři <ActivityItem>vinylovou desku</ActivityItem>.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group11_Step11_ReadyDescription",
+      "en": "Bring the fixed <ActivityItem>Vinyl Record</ActivityItem> to Lilo.",
+      "cz": "Dones opravenou <ActivityItem>vinylovou desku</ActivityItem> Lilo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group12_Step16_TalkToCharacter05_StepDescription",
+      "en": "Ask {TargetNPC} what else we need before the celebration.",
+      "cz": "Zeptej se {TargetNPC}, co dalšího potřebujeme před oslavou.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group13_Step12_BringItem03_StepDescription",
+      "en": "Make sure you have {ItemName} in your Inventory.",
+      "cz": "Ujisti se, že máš {ItemName} v inventáři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group13_Step12_ReadyDescription",
+      "en": "{TargetNPC}",
+      "cz": "",
+      "source": "untranslated"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group13_Step13_BringItem02_StepDescription",
+      "en": "Make sure you have {ItemName} in your Inventory.",
+      "cz": "Ujisti se, že máš {ItemName} v inventáři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group13_Step13_ReadyDescription",
+      "en": "{TargetNPC}",
+      "cz": "",
+      "source": "untranslated"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group13_Step15_BringItem04_StepDescription",
+      "en": "Make sure you have {ItemName} in your Inventory.",
+      "cz": "Ujisti se, že máš {ItemName} v inventáři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group13_Step15_ReadyDescription",
+      "en": "{TargetNPC}",
+      "cz": "",
+      "source": "untranslated"
+    },
+    {
+      "key": "Secret!LiloStitch!Stitch!SEC_Stit_Stitchmas_070_Group13_StepDescription",
+      "en": "Deliver the <ActivityItem>Stitchmas Invitation Cards</ActivityItem> to the Villagers:",
+      "cz": "Doruč <ActivityItem>pozvánky na Stitchmas</ActivityItem> vesničanům:",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_BringItem01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Mmm! Pizza good.",
+      "cz": "Mmm! Pizza dobrá.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_000_f",
+      "en": "But... *sigh* ...better with Lilo. Stitch miss Lilo.",
+      "cz": "Ale... *povzdech* ...lepší s Lilo. Stitchovi chybět Lilo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "I know. We'll get her back.",
+      "cz": "Já vím. Dostaneme ji zpátky.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "Lilo would like this pizza.",
+      "cz": "Lilo by tahle pizza chutnala.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "You're a good friend, Stitch.",
+      "cz": "Jsi dobrý kamarád, Stitchi.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Ih... Stitch know.",
+      "cz": "Ih... Stitch vědět.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Okay, what else did you and Lilo love doing together? We need more memories to make the portal stronger.",
+      "cz": "Dobře, co dalšího jste s Lilo rádi dělali společně? Potřebujeme víc vzpomínek, aby byl portál silnější.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Hmm... Oh! Surf! We go surfing NOW? {PlayerName} AND Stitch!",
+      "cz": "Hmm... Ó! Surfovat! My jít surfovat TEĎ? {PlayerName} A Stitch!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "But not on water. Stitch can't swim. We surf on sand!",
+      "cz": "Ale ne na vodě. Stitch neumět plavat. My surfovat na písku!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "More memories make stronger portal.",
+      "cz": "Víc vzpomínek udělat silnější portál.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Go! Go! <Lore>Run in sand</Lore> like surfing!",
+      "cz": "Běž! Běž! <Lore>Běhat v písku</Lore> jako surfování!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Yeah. Pizza make Lilo happy.",
+      "cz": "Jo. Pizza udělat Lilo šťastná.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "*sniffs* ... Yeah. Lilo is Stitch's ʻohana.",
+      "cz": "*popotáhne* ... Jo. Lilo je Stitchova ohana.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Intro.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Akata! {PlayerName}!",
+      "cz": "",
+      "source": "untranslated"
+    },
+    {
+      "key": "Stitch_000_f",
+      "en": "Hurry! Come with Stitch! Hurry, hurry!",
+      "cz": "Rychle! Pojď se Stitchem! Rychle, rychle!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Easy, Stitch! What happened?",
+      "cz": "Klid, Stitchi! Co se stalo?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Ah-neegee-cha... strange light in House.",
+      "cz": "Ah-neegee-cha... divné světlo v domě.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Big glowy hole. Make buzzing sound. But Stitch hear something else.",
+      "cz": "Velká zářící díra. Dělat bzučivý zvuk. Ale Stitch slyšet něco jiného.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "Something or someone?",
+      "cz": "Něco, nebo někoho?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "Wait... like a voice?",
+      "cz": "Počkej... jako hlas?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Don't tell me the portal talks.",
+      "cz": "Neříkej mi, že ten portál mluví.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Someone!",
+      "cz": "Někdo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "Stitch know who. Is Lilo!",
+      "cz": "Stitch vědět kdo. Je to Lilo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_000_f",
+      "en": "Lilo? Are you sure?",
+      "cz": "Lilo? Jsi si jistý?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_001_f",
+      "en": "How can that be?",
+      "cz": "Jak je to možné?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_002_f",
+      "en": "You must miss her so much.",
+      "cz": "Určitě se ti po ní hrozně stýská.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_010_f",
+      "en": "Yeah! Stitch sure!",
+      "cz": "Jo! Stitch jistý!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_013_f",
+      "en": "Stitch try to reach her... but can't. Portal not big enough.",
+      "cz": "Stitch zkusit na ni dosáhnout... ale nejde to. Portál nebýt dost velký.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_014_f",
+      "en": "Let's go see it. Maybe we can help Lilo together.",
+      "cz": "Pojďme se na to podívat. Možná můžeme Lilo pomoct společně.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_015_f",
+      "en": "Goobaja! Come House. Quick!",
+      "cz": "Goobaja! Pojď dům. Rychle!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_011_f",
+      "en": "Is portal magic?",
+      "cz": "Být portál kouzlo?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_012_f",
+      "en": "Yeah. Stitch miss Lilo.",
+      "cz": "Jo. Stitchovi chybět Lilo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Ih! Voice... say \"Stitch.\"",
+      "cz": "Ih! Hlas... říkat „Stitch“.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Not portal. Someone IN portal talk to Stitch!",
+      "cz": "Ne portál. Někdo V portálu mluvit na Stitche!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Go! Go to Stitch's House! Portal is there!",
+      "cz": "Běž! Běž do Stitchova domu! Portál tam být!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing02.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Go look at portal! Maybe Lilo inside!",
+      "cz": "Běž se kouknout na portál! Možná Lilo uvnitř!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing03.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Talk to Old Beard Man! He know magic!",
+      "cz": "Mluv s pánem s vousy! On umět kouzla!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing04.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Make pizza! Lilo love pizza.",
+      "cz": "Udělej pizzu! Lilo milovat pizzu.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing05.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Pizza done? Test time! Stitch ready.",
+      "cz": "Pizza hotová? Čas na test! Stitch připraven.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing06.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Run in sand like surfing!",
+      "cz": "Běhej v písku jako při surfování!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing08.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Fix Scrump! Lilo miss Scrump.",
+      "cz": "Oprav Scrump! Lilo chybět Scrump.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing09.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Take Scrump to PORTAL!",
+      "cz": "Vezmi Scrump k PORTÁLU!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing10.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Lilo back!",
+      "cz": "Lilo zpátky!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing11.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Lilo here! <Lore>Say hi to Lilo</Lore>! Go! Go!",
+      "cz": "Lilo tady! <Lore>Pozdrav Lilo</Lore>! Běž! Běž!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing12.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitch show Lilo his friends. Goobaja!",
+      "cz": "Stitch ukázat Lilo své kamarády. Goobaja!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing13.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Make pizza! Lilo love pizza.",
+      "cz": "Udělej pizzu! Lilo milovat pizzu.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing14.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Hmm... strange picture? Stitch never see it before... Who make it?",
+      "cz": "Hmm... divný obrázek? Stitch ho nikdy nevidět... Kdo ho udělat?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing15.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Ooooh! Mystery! Stitch loves mystery!",
+      "cz": "Ooooh! Záhada! Stitch milovat záhady!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Ongoing16.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitch show Lilo his friends. Goobaja!",
+      "cz": "Stitch ukázat Lilo své kamarády. Goobaja!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_Outro.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Lilo home! Stitch happy now. Our ʻohana together!",
+      "cz": "Lilo doma! Stitch teď šťastný. Naše ohana spolu!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Yep! Now we can have lots more adventures together.",
+      "cz": "Jo! Teď můžeme zažít spoustu dalších dobrodružství společně.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_000_f",
+      "en": "More adventures? Yes!",
+      "cz": "Víc dobrodružství? Ano!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_001_f",
+      "en": "I'll bring my camera and get some great pics!",
+      "cz": "Vezmu si foťák a udělám pár skvělých fotek!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_002_f",
+      "en": "I bet it'll be fun!",
+      "cz": "Vsadím se, že to bude zábava!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Hmm... I probably should have some pizza first.",
+      "cz": "Hmm... asi bych si měl nejdřív dát pizzu.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_010_SEC_Stit_010_TalkTo04.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Hey, Stitch! That was fun! It was kind of like surfing.",
+      "cz": "Ahoj, Stitchi! To byla zábava! Bylo to skoro jako surfování.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}, look. Stitch found garbage for WALL·E. WALL·E love garbage.",
+      "cz": "{PlayerName}, koukej. Stitch najít odpadky pro WALL·Eho. WALL·E milovat odpadky.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Wait!",
+      "cz": "Počkej!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "Maybe WALL·E will give us a reward for this trash.",
+      "cz": "Možná nám WALL·E dát odměnu za tenhle nepořádek.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "Does it look familiar to you?",
+      "cz": "Vypadat to tobě povědomě?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Do you think it's important?",
+      "cz": "Myslíš, že to být důležité?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Maybe. But no. Stitch wrong. This not garbage!",
+      "cz": "Možná. Ale ne. Stitch se mýlit. Tohle nebýt odpadky!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "It part of Scrump! Lilo's doll.",
+      "cz": "To být část Scrump! Panenka od Lilo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Lilo miss Stitch. Maybe Lilo miss Scrump too.",
+      "cz": "Lilo chybět Stitch. Možná Lilo chybět i Scrump.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Hmm... Maybe we can <Lore>put Scrump back together</Lore>. Then...",
+      "cz": "Hmm... Možná my moct <Lore>dát Scrump zase dohromady</Lore>. Potom...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "Bring Scrump to PORTAL to save Lilo!",
+      "cz": "Dones Scrump k PORTÁLU a zachraň Lilo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Um... yeah! Stitch know this.",
+      "cz": "Um... jo! Stitch tohle vědět.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Yeah, Stitch remember!",
+      "cz": "Jo, Stitch pamatovat!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Intro01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}! Stitch want to make BIGGEST holiday celebration ever!",
+      "cz": "{PlayerName}! Stitch chtít udělat NEJVĚTŠÍ sváteční oslavu všech dob!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitch call it... STITCHMAS!",
+      "cz": "Stitch tomu říkat... STITCHMAS!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "A Stitchmas celebration? I'm in!",
+      "cz": "Oslava Stitchmas? Jdu do toho!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Can we do it another time?",
+      "cz": "Můžeme to udělat jindy?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Doogaba! Stitch hear people say \"light up the tree\"!",
+      "cz": "Doogaba! Stitch slyšet lidi říkat „rozsviťte strom“!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "So Stitch light tree! Now tree on fire.",
+      "cz": "Tak Stitch rozsvítit strom! Teď strom hořet.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "So bright! And warm!",
+      "cz": "Tak jasný! A teplý!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_000_f",
+      "en": "Stitch... trees aren't supposed to burn.",
+      "cz": "Stitchi... stromy nemají hořet.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_001_f",
+      "en": "This isn't good. I think you took \"light up the tree\" a little too literally.",
+      "cz": "To není dobré. Myslím, že jsi to „rozsvícení stromu“ vzal až moc doslova.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_002_f",
+      "en": "Should we maybe put the fire out?",
+      "cz": "Neměli bychom ten oheň raději uhasit?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "They not? Uh-oh.",
+      "cz": "Ony ne? Jejda.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "Come on, {PlayerName}! Stitch <Lore>check burning tree</Lore>!",
+      "cz": "Pojď, {PlayerName}! Stitch <Lore>zkontrolovat hořící strom</Lore>!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_010_f",
+      "en": "And you know what? After this, let's <Lore>talk to Merlin</Lore>. I bet he can give us some advice about holiday traditions.",
+      "cz": "A víš co? Potom si pojďme <Lore>promluvit s Merlinem</Lore>. Určitě nám poradí něco o svátečních tradicích.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "What is \"literally\"? Chuta! No time!",
+      "cz": "Co být „doslova“? Chuta! Není čas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "But Stitchmas tree look so pretty! ... Okay, okay. Maybe fire TOO big.",
+      "cz": "Ale Stitchmas strom vypadat tak hezky! ... Dobrá, dobrá. Možná oheň MOC velký.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Okitaka... Stitch find other helper.",
+      "cz": "Okitaka... Stitch najít jiný pomocník.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing02.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Put out fire on tree! Quick, {PlayerName}! Goobaja!",
+      "cz": "Uhasit oheň na strom! Rychle, {PlayerName}! Goobaja!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing03.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Old Beard Man want to talk about fire tree and holidays. Okitaka. Stitch will listen.",
+      "cz": "Starý vousatý muž chtít mluvit o hořící strom a svátky. Okitaka. Stitch poslouchat.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing04.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Help Stitch find Stitchmas tree on Mystery Island! Goobaja!",
+      "cz": "Pomoz Stitchovi najít Stitchmas strom na Tajemném ostrově! Goobaja!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing05.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitch find tree! {PlayerName} pick it up?",
+      "cz": "Stitch najít strom! {PlayerName} zvednout ho?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing06.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitchmas tree needs best place EVER!!!",
+      "cz": "Stitchmas strom potřebovat NEJLEPŠÍ místo na světě!!!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing08.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName} put <ActivityItem>Stitchmas Tree</ActivityItem> on Dazzle Beach. Please!",
+      "cz": "{PlayerName} dát <ActivityItem>Stitchmas strom</ActivityItem> na oslnivou pláž. Prosím!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing09.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Time to decorate Stitchmas tree! Stitch want to make it shiny. Okitaka?",
+      "cz": "Čas zdobit Stitchmas strom! Stitch chtít, aby byl zářivý. Okitaka?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing10.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "How Stitch know what Valley friends want for gifts?",
+      "cz": "Jak Stitch vědět, co kamarádi z Údolí chtít za dárky?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing11.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "All stuff ready? {PlayerName} and Stitch make Stitchmas Wish Box!",
+      "cz": "Všechny věci hotové? {PlayerName} a Stitch vyrobit Stitchmas krabici přání!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing12.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Wish Box ready! {PlayerName} put box in Valley so everybody make wishes?",
+      "cz": "Krabice přání hotová! {PlayerName} dát krabici do Údolí, aby všichni moct přát si?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Ongoing13.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName} find stuff for Stitchmas Wish Box?",
+      "cz": "{PlayerName} najít věci pro Stitchmas krabici přání?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_Outro01.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitchmas Wish Box ready! Now, everybody put wishes inside!",
+      "cz": "Stitchmas krabice přání hotová! Teď všichni dát přání dovnitř!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Stitch check box tomorrow.",
+      "cz": "Stitch zkontrolovat krabici zítra.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Good idea. We can see what everyone wished for tomorrow.",
+      "cz": "Dobrý nápad. Zítra se podíváme, co si všichni přáli.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Yeah! But... Wish Box need SPECIAL place. Stitch find better spot!",
+      "cz": "Jo! Ale... krabice přání potřebovat SPECIÁLNÍ místo. Stitch najít lepší místo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Tomorrow... WISH TIME!",
+      "cz": "Zítra... ČAS PŘÁNÍ!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_TalkTo02.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitchmas tree is best tree ever!",
+      "cz": "Stitchmas strom být nejlepší strom na světě!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "Now we just need a great place for it!",
+      "cz": "Teď pro něj jen musíme najít skvělé místo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "We need to decorate it!",
+      "cz": "Musíme ho ozdobit!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Everyone in the Valley will love this!",
+      "cz": "Všem v Údolí se to bude líbit!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Yeah!",
+      "cz": "Jo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "{PlayerName} <Lore>put palm tree on Beach</Lore>? Then everybody see Stitchmas tree!",
+      "cz": "{PlayerName} <Lore>dát palmu na pláž</Lore>? Pak všichni vidět Stitchmas strom!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Okitaka. Decorate tree to make shiny, pretty Stitchmas!",
+      "cz": "Okitaka. Ozdobit strom, aby byl zářivý, hezký Stitchmas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Everybody love Stitchmas! Stitch like to make friends happy.",
+      "cz": "Všichni milovat Stitchmas! Stitch rád dělat kamarády šťastné.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_TalkTo03.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitchmas tree so pretty. Now Stitchmas ready!",
+      "cz": "Stitchmas strom tak hezký. Teď Stitchmas připravený!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Oh... Stitch forgot gifts!",
+      "cz": "Oh... Stitch zapomenout dárky!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "But how Stitch know what everybody want? Hmm...",
+      "cz": "Ale jak Stitch vědět, co všichni chtít? Hmm...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "Maybe everyone has a wish list?",
+      "cz": "Možná mají všichni seznam přání?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "We could ask everyone what they want.",
+      "cz": "Mohli bychom se všech zeptat, co chtějí.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "We could just guess.",
+      "cz": "Můžeme to prostě zkusit odhadnout.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Wish list? Oh. Stitch understand. Friends write wish. But how Stitch know wishes...?",
+      "cz": "Seznam přání? Oh. Stitch rozumět. Kamarádi psát přání. Ale jak Stitch vědět přání...?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Hmmmm... OH! WISH BOX! Stitch and {PlayerName} make Wish Box!",
+      "cz": "Hmmmm... OH! SCHRÁNKA PŘÁNÍ! Stitch a {PlayerName} udělat Schránku přání!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Great idea, Stitch! Let's <Lore>make a box</Lore> where everyone can leave their holiday wishes or ideas for gifts.",
+      "cz": "Skvělý nápad, Stitchi! Pojďme <Lore>vyrobit schránku</Lore>, kam může každý nechat svá sváteční přání nebo nápady na dárky.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Yeah, Wish Box for EVERYBODY! Goobaja!",
+      "cz": "Jo, Schránka přání pro VŠECHNY! Goobaja!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Ask EVERYBODY? No. Too long.",
+      "cz": "Ptát se VŠECH? Ne. Moc dlouho.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "No. Stitch not want to make mistake.",
+      "cz": "Ne. Stitch nechtít udělat chyba.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_010_SEC_Stit_Stitchmas_010_TalkTo04.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Stitchmas Wish Box ready! Now, everybody put wishes inside!",
+      "cz": "Stitchmas krabice přání hotová! Teď všichni dát přání dovnitř!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Stitch check box tomorrow.",
+      "cz": "Stitch zkontrolovat krabici zítra.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Good idea. We can see what everyone wished for tomorrow.",
+      "cz": "Dobrý nápad. Zítra se podíváme, co si všichni přáli.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Yeah! But... Wish Box need SPECIAL place. Stitch find better spot!",
+      "cz": "Jo! Ale... krabice přání potřebovat SPECIÁLNÍ místo. Stitch najít lepší místo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Tomorrow... WISH TIME!",
+      "cz": "Zítra... ČAS PŘÁNÍ!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_000_f",
+      "en": "And here, {PlayerName}, old bearded man made MORE trees with magic! Stitch bring trees for decorating EVERYWHERE!",
+      "cz": "A tady, {PlayerName}, starý pán s vousy udělat VÍC stromky s magie! Stitch přinést stromky na zdobení VŠUDE!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_FollowingBarkDialogue01.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{DoNotTranslate}.",
+      "cz": "",
+      "source": "do_not_translate"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_Intro.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName}, Stitch check Stitchmas Wish Box! Moana want gift for Maui. Stitch have idea.",
+      "cz": "{PlayerName}, Stitch zkontrolovat Stitchmas Schránku přání! Moana chtít dárek pro Mauiho. Stitch mít nápad.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "A big gift for Maui? I'm in!",
+      "cz": "Velký dárek pro Mauiho? Jdu do toho!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Maybe later.",
+      "cz": "Možná později.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Stitch good gift giver, so Stitch get everything ready.",
+      "cz": "Stitch dobrý dárce, takže Stitch všechno připravit.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Whoa, Stitch! Now THAT is some preparation!",
+      "cz": "Páni, Stitchi! Tak TOMU se říká příprava!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Maui will like. Yeah.",
+      "cz": "Mauimu se líbit. Jo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "{PlayerName} <Lore>invite Maui</Lore>, please.",
+      "cz": "{PlayerName} <Lore>pozvat Mauiho</Lore>, prosím.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Okitaka... Stitch think. Maybe get BIGGER idea!",
+      "cz": "Okitaka... Stitch myslet. Možná mít VĚTŠÍ nápad!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_Ongoing03.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Put BIG gift on Beach. Please! Maui surprise coming!",
+      "cz": "Dát VELKÝ dárek na Pláž. Prosím! Maui překvapení přicházet!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_Ongoing04.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName} ask Maui if he like Stitchmas gift.",
+      "cz": "{PlayerName} zeptat se Mauiho, jestli se mu líbit Stitchmas dárek.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_Ongoing06.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Giant <ActivityItem>Coconut</ActivityItem> ready? {PlayerName}, please bring to Maui.",
+      "cz": "Obří <ActivityItem>Kokos</ActivityItem> hotový? {PlayerName}, prosím přinést Mauimu.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_Ongoing07.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Help Stitch find GIANT <ActivityItem>Coconut</ActivityItem>, please.",
+      "cz": "Pomoct Stitchovi najít OBŘÍ <ActivityItem>Kokos</ActivityItem>, prosím.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_Ongoing09.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Time for Stitchmas party with Maui by BIG gift!",
+      "cz": "Čas na Stitchmas párty s Mauim u VELKÝ dárek!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_Ongoing11.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Help Stitch go to Mystery Island for giant coconut.",
+      "cz": "Pomoz Stitchovi jít na Tajemný ostrov pro obří kokos.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_Ongoing12.locbin": [
+    {
+      "key": "Stitch_002_f",
+      "en": "Invite Maui, please. BIG gift waiting!",
+      "cz": "Pozvat Mauiho, prosím. VELKÝ dárek čekat!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_TalkTo01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}, Stitch check Stitchmas Wish Box! Moana want gift for Maui. Stitch have idea.",
+      "cz": "{PlayerName}, Stitch zkontrolovat Stitchmas Schránku přání! Moana chtít dárek pro Mauiho. Stitch mít nápad.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_000_f",
+      "en": "A big gift for Maui? I'm in!",
+      "cz": "Velký dárek pro Mauiho? Jdu do toho!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Stitch good gift giver, so Stitch get everything ready.",
+      "cz": "Stitch dobrý dárce, takže Stitch všechno připravit.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Whoa, Stitch! Now THAT is some preparation!",
+      "cz": "Páni, Stitchi! Tak TOMU se říká příprava!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Maui will like. Yeah.",
+      "cz": "Mauimu se líbit. Jo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "{PlayerName} <Lore>invite Maui</Lore>, please.",
+      "cz": "{PlayerName} <Lore>pozvat Mauiho</Lore>, prosím.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_020_SEC_Stit_Stitchmas_020_TalkTo04.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Maui! It's Stitchmas time! Stitch got BIG gift for you!",
+      "cz": "Maui! Je Stitchmas čas! Stitch mít pro tebe VELKÝ dárek!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Aw, thanks, little guy. I do LOVE presents!",
+      "cz": "Ó, díky, mrňousi. Já dárky MILUJU!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "I hope you like it, Maui!",
+      "cz": "Doufám, že se ti bude líbit, Maui!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "Honestly, this is a surprise for me, too.",
+      "cz": "Upřímně, tohle je překvapení i pro mě.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Ready to see the BIGGEST gift ever?",
+      "cz": "Připraven vidět ten největší dárek všech dob?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Maui LOVE it! Stitch knows.",
+      "cz": "Maui to MILOVAT! Stitch vědět.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Stitchmas surprise <Lore>on Beach</Lore>. Go! Go!",
+      "cz": "Stitchmas překvapení <Lore>na Pláži</Lore>. Jít! Jít!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Yeah, surprise for everybody. Is good.",
+      "cz": "Jo, překvapení pro všechny. To být dobré.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Yeah, I am!",
+      "cz": "Jo, jsem!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_030_SEC_Stit_Stitchmas_030_BringItem04.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "No more grumpy face, Scroogey. Stitch bring yummy fish dinner!",
+      "cz": "Už žádný mrzutý obličej, Držgrešle. Stitch přinést mňam rybí večeře!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Aye, very well. I'm willin' to forgive this wee misunderstanding. And Goofy can keep the fishin' rod as his official Stitchmas gift. From ME.",
+      "cz": "No dobrá. Jsem ochoten odpustit toto malé nedorozumění. A Goofy si může nechat ten rybářský prut jako svůj oficiální Stitchmas dárek. Ode MĚ.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Aw, thanks, Uncle Scrooge! And thanks, pals! This is the best Stitchmas I've ever had.",
+      "cz": "Ó, díky, strýčku Držgrešle! A díky, kamarádi! Tohle je ten nejlepší Stitchmas, jaký jsem kdy zažil.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "That's wonderful!",
+      "cz": "To je úžasné!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "I'm so happy it worked out!",
+      "cz": "Mám takovou radost, že to vyšlo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Looks like everyone's a winner!",
+      "cz": "Vypadá to, že vyhráli všichni!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "O' course, it's the first Stitchmas I've ever had, too. A-hyuck!",
+      "cz": "Samozřejmě je to taky můj úplně první Stitchmas. A-hyuck!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Gawrsh, I almost forgot. Here, {PlayerName}. I got somethin' for ya for all our future fishing competitions!",
+      "cz": "Páni, málem bych zapomněl. Tady, {PlayerName}. Mám pro tebe něco pro všechny naše budoucí rybářské soutěže!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Aw, thanks, Goofy!",
+      "cz": "Ó, díky, Goofy!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Stitchmas is gift time! Gifts for EVERYBODY! YAAAAAY!",
+      "cz": "Stitchmas je čas dárků! Dárky pro VŠECHNY! JÁÁÁÁJ!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Me too!",
+      "cz": "Mně taky!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "I'd say so!",
+      "cz": "Taky bych řekl!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_030_SEC_Stit_Stitchmas_030_Intro.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}, Stitch check Stitchmas Wish Box!",
+      "cz": "{PlayerName}, Stitch zkontrolovat Stitchmas schránka přání!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Goofy want new fishing rod. Stitch can make wish come true!",
+      "cz": "Goofy chtít nový rybářský prut. Stitch moct splnit přání!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "A fishing rod for Goofy? Let's do it!",
+      "cz": "Rybářský prut pro Goofyho? Jdeme na to!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Can we do it a little later?",
+      "cz": "Můžeme to udělat o něco později?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Too late. Stitch already do it.",
+      "cz": "Pozdě. Stitch už to udělat.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Fishing rod in Scroogey's shop perfect for Goofy!",
+      "cz": "Rybářský prut v Držgrešle obchod perfektní pro Goofy!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Stitch pay so Scroogey happy.",
+      "cz": "Stitch zaplatit, aby Držgrešle být šťastný.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "{PlayerName}, c'mon! Time <Lore>to give Goofy</Lore> Stitchmas present!",
+      "cz": "{PlayerName}, pojď! Čas <Lore>dát Goofymu</Lore> Stitchmas dárek!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Okitaka... Stitch give fishing rod later.",
+      "cz": "Okitaka... Stitch dát rybářský prut později.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_030_SEC_Stit_Stitchmas_030_Ongoing04.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "C'mon! {PlayerName} and Stitch take Goofy Stitchmas present.",
+      "cz": "Pojď! {PlayerName} a Stitch vzít Goofymu Stitchmas dárek.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_030_SEC_Stit_Stitchmas_030_Ongoing05.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Time for fishing contest! Okitaka?",
+      "cz": "Čas na rybářská soutěž! Okitaka?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_030_SEC_Stit_Stitchmas_030_Ongoing08.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName} cook fish dinner for Scroogey? Please. Stitch not want Scroogey mad.",
+      "cz": "{PlayerName} uvařit rybí večeře pro Držgrešle? Prosím. Stitch nechtít, aby Držgrešle být naštvaný.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_030_SEC_Stit_Stitchmas_030_Ongoing13.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Dinner ready? {PlayerName} take to Scroogey? Stitch say sorry with yummy fish!",
+      "cz": "Večeře hotová? {PlayerName} vzít k Držgrešle? Stitch říct promiň s mňamózní ryba!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_030_SEC_Stit_Stitchmas_030_Ongoing14.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Who catch BIGGEST fish? {PlayerName} ask Goofy, please.",
+      "cz": "Kdo chytit NEJVĚTŠÍ ryba? {PlayerName} zeptat se Goofy, prosím.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_030_SEC_Stit_Stitchmas_030_TalkTo01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}, Stitch check Stitchmas Wish Box!",
+      "cz": "{PlayerName}, Stitch zkontrolovat Stitchmas schránka přání!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Goofy want new fishing rod. Stitch can make wish come true!",
+      "cz": "Goofy chtít nový rybářský prut. Stitch moct splnit přání!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_000_f",
+      "en": "A fishing rod for Goofy? Let's do it!",
+      "cz": "Rybářský prut pro Goofyho? Jdeme na to!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Too late. Stitch already do it.",
+      "cz": "Pozdě. Stitch už to udělat.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Fishing rod in Scroogey's shop perfect for Goofy!",
+      "cz": "Rybářský prut v Držgrešle obchod perfektní pro Goofy!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Stitch pay so Scroogey happy.",
+      "cz": "Stitch zaplatit, aby Držgrešle být šťastný.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "{PlayerName}, c'mon! Time <Lore>to give Goofy</Lore> Stitchmas present!",
+      "cz": "{PlayerName}, pojď! Čas <Lore>dát Goofymu</Lore> Stitchmas dárek!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_FollowingBarkDialogue01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{DoNotTranslate}.",
+      "cz": "",
+      "source": "do_not_translate"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_Intro.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Want to build snowman, {PlayerName}? Stitch got snowman idea!",
+      "cz": "Chtít stavět sněhulák, {PlayerName}? Stitch mít sněhulák nápad!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "Snowman time? I'm in!",
+      "cz": "Čas na sněhuláka? Jdu do toho!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Maybe we can do it another time.",
+      "cz": "Možná to můžeme udělat jindy.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Olaf want LOTS of snowmen in Valley!",
+      "cz": "Olaf chtít HODNĚ sněhuláků v Údolí!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "That's right. More snowmen mean more friends!",
+      "cz": "To je pravda. Víc sněhuláků znamená víc kamarádů!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "But Stitchmas have no snow.",
+      "cz": "Ale Stitchmas nemít sníh.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_000_f",
+      "en": "What about ice cream?",
+      "cz": "A co zmrzlina?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_001_f",
+      "en": "Could we use cotton?",
+      "cz": "Mohli bychom použít bavlnu?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_002_f",
+      "en": "What about sand?",
+      "cz": "A co písek?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Ice cream melt. Stitch want no-melt snowman.",
+      "cz": "Zmrzlina se roztopit. Stitch chtít nerozpustný sněhulák.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_012_f",
+      "en": "That's why Stitch use... SAND!",
+      "cz": "Proto Stitch použít... PÍSEK!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_013_f",
+      "en": "{PlayerName} help Stitch make Sandman look like Olaf? Please.",
+      "cz": "{PlayerName} pomoct Stitch udělat pískulák, aby vypadat jako Olaf? Prosím.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Oh, a Sandman would be perfect! As long as it has a nice round body, a happy face, and... I'm thinking seashells instead of coal for buttons.",
+      "cz": "Ó, pískulák by byl dokonalý! Dokud bude mít hezké kulaté tělo, veselý obličej a... místo uhlíků na knoflíky mě napadají mušle.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "Hey, why don't you use me as a reference?!",
+      "cz": "Hej, proč mě nepoužiješ jako předlohu?!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_010_f",
+      "en": "That sounds great! Stitch, let's <Lore>take a picture of Olaf</Lore> and find the best materials!",
+      "cz": "To zní skvěle! Stitchi, pojďme <Lore>vyfotit Olafa</Lore> a najít ty nejlepší materiály!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_011_f",
+      "en": "Okitaka! Picture Olaf! Then Stitch make Sandman! Goobaja!",
+      "cz": "Okitaka! Vyfotit Olafa! Pak Stitch udělat pískulák! Goobaja!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Cotton too fluffy.",
+      "cz": "Bavlna moc huňatá.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Yeah, sand good!",
+      "cz": "Jo, písek dobrý!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Okitaka... Stitch build one later.",
+      "cz": "Okitaka... Stitch postavit jeden později.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_Ongoing02.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Olaf! Be still! Stitch need picture for Sandman! Smile!",
+      "cz": "Olafe! Nehýbat se! Stitch potřebovat fotka pro pískulák! Úsměv!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_Ongoing03.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Get <ActivityItem>Wet Sand</ActivityItem>! Need LOTS for Sandman.",
+      "cz": "Nasbírej <ActivityItem>Mokrý písek</ActivityItem>! Na pískuláka ho bude potřeba HODNĚ.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_Ongoing04.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName} help Stitch make Sandman for Olaf?",
+      "cz": "{PlayerName}, pomoz Stitchovi vyrobit pískuláka pro Olafa.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_Ongoing06.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName} put Sandman on Dazzle Beach?",
+      "cz": "{PlayerName}, umísti pískuláka na Oslnivou pláž.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_Ongoing08.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Time for Olaf to see Sandman! {PlayerName} get Olaf?",
+      "cz": "Čas, aby Olaf vidět Sandmana! {PlayerName} přivést Olafa?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_Ongoing09.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitch find something for Sandman's nose!",
+      "cz": "Stitch najít něco pro Sandmanův nos!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_Ongoing10.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Need extra <ActivityItem>Wet Sand</ActivityItem> for Sandman. Dig, dig!",
+      "cz": "Potřebovat víc <ActivityItem>mokrý písek</ActivityItem> pro Sandmana. Kopat, kopat!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_TalkTo01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Want to build snowman, {PlayerName}? Stitch got snowman idea!",
+      "cz": "Chtít stavět sněhulák, {PlayerName}? Stitch mít sněhulák nápad!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_000_f",
+      "en": "Snowman time? I'm in!",
+      "cz": "Čas na sněhuláka? Jdu do toho!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Olaf want LOTS of snowmen in Valley!",
+      "cz": "Olaf chtít HODNĚ sněhuláků v Údolí!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "That's right. More snowmen mean more friends!",
+      "cz": "To je pravda. Víc sněhuláků znamená víc kamarádů!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "But Stitchmas have no snow.",
+      "cz": "Ale Stitchmas nemít sníh.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_000_f",
+      "en": "What about ice cream?",
+      "cz": "A co zmrzlina?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_001_f",
+      "en": "Could we use cotton?",
+      "cz": "Mohli bychom použít bavlnu?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_002_f",
+      "en": "What about sand?",
+      "cz": "A co písek?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Ice cream melt. Stitch want no-melt snowman.",
+      "cz": "Zmrzlina se roztopit. Stitch chtít nerozpustný sněhulák.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "That's why Stitch use... SAND!",
+      "cz": "Proto Stitch použít... PÍSEK!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "{PlayerName} help Stitch make Sandman look like Olaf? Please.",
+      "cz": "{PlayerName} pomoct Stitch udělat pískulák, aby vypadat jako Olaf? Prosím.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Oh, a Sandman would be perfect! As long as it has a nice round body, a happy face, and... I'm thinking seashells instead of coal for buttons.",
+      "cz": "Ó, pískulák by byl dokonalý! Dokud bude mít hezké kulaté tělo, veselý obličej a... místo uhlíků na knoflíky mě napadají mušle.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "Hey, why don't you use me as a reference?!",
+      "cz": "Hej, proč mě nepoužiješ jako předlohu?!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_010_f",
+      "en": "Cotton too fluffy.",
+      "cz": "Bavlna moc huňatá.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_011_f",
+      "en": "Yeah, sand good!",
+      "cz": "Jo, písek dobrý!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_TalkTo02.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Sandman ready! Stitch surprise Olaf!",
+      "cz": "Sandman hotový! Stitch překvapit Olafa!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "He looks just like Olaf!",
+      "cz": "Vypadá úplně jako Olaf!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "That's one handsome Sandman.",
+      "cz": "To je ale fešný Sandman.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "I think he needs sunglasses.",
+      "cz": "Myslím, že potřebuje sluneční brýle.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Yeah, Sand Olaf! Stitch good builder.",
+      "cz": "Jo, Písečný Olaf! Stitch dobrý stavitel.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "But... where Sandman go? Need PERFECT place.",
+      "cz": "Ale... kam Sandman jít? Potřebovat PERFEKTNÍ místo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_000_f",
+      "en": "Somewhere sunny and warm.",
+      "cz": "Někam, kde je slunečno a teplo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_001_f",
+      "en": "Right in the middle of the Village!",
+      "cz": "Přímo doprostřed vesnice!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_001_choice_002_f",
+      "en": "Somewhere Olaf can visit him.",
+      "cz": "Někam, kde ho Olaf může navštěvovat.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "BEACH! Sandman relax <Lore>on Beach</Lore>!",
+      "cz": "PLÁŽ! Sandman odpočívat <Lore>na pláži</Lore>!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Yeah, Stitch agrees.",
+      "cz": "Jo, Stitch souhlasit.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Maybe later. AFTER Stitchmas.",
+      "cz": "Možná později. AŽ po Stitchmas.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_040_SEC_Stit_Stitchmas_040_TalkTo04.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Stitch, I think we found the perfect sand! The Sandman is going to look just like Olaf... but I think we're still missing something.",
+      "cz": "Stitchi, myslím, že jsme našli ten nejlepší písek! Sandman bude vypadat úplně jako Olaf... ale myslím, že nám pořád něco chybí.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Nose! Stitch find one.",
+      "cz": "Nos! Stitch jeden najít.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Ta-da! Seashell nose!",
+      "cz": "Ta-dá! Nos z mušle!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_f",
+      "en": "Whoa, Stitch... that's actually...",
+      "cz": "Páni, Stitchi... to je vlastně...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "Perfect!",
+      "cz": "Dokonalé!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "That's one fancy nose.",
+      "cz": "To je ale nóbl nos.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Better than a carrot, honestly.",
+      "cz": "Upřímně, lepší než mrkev.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Stitch know.",
+      "cz": "Stitch vědět.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Now we've definitely got everything. Come on, Stitch; <Lore>let's build</Lore> Olaf the best sand friend ever!",
+      "cz": "Teď už máme rozhodně všechno. Pojď, Stitchi; <Lore>postavíme</Lore> Olafovi toho nejlepšího písečného kamaráda na světě!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Fancy Sandman very important.",
+      "cz": "Nóbl sněhulák moc důležitý.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Vegetables — blech! Seashell prettier.",
+      "cz": "Zelenina – fuj! Mušle hezčí.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_050_SEC_Stit_Stitchmas_050_Intro.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}! Stitch check Stitchmas Wish Box!",
+      "cz": "{PlayerName}! Stitch zkontrolovat Stitchmas krabici přání!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Beast ask Stitch to make Belle new book. Stitch have GREAT idea!",
+      "cz": "Zvíře chtít po Stitchovi udělat pro Belle novou knihu. Stitch mít SKVĚLÝ nápad!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "A book made by Stitch? Let's do it!",
+      "cz": "Kniha od Stitche? Jdeme na to!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Maybe we can do it later.",
+      "cz": "Možná to můžeme udělat později.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Stitch make BEST book ever!",
+      "cz": "Stitch udělat NEJLEPŠÍ knihu na světě!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Stitch write story, draw pictures... All done.",
+      "cz": "Stitch napsat příběh, nakreslit obrázky... Všechno hotovo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Book <Lore>on Beach</Lore>. Time to check if dry.",
+      "cz": "Kniha <Lore>na Pláži</Lore>. Čas kouknout, jestli suchá.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "Come on, {PlayerName}!",
+      "cz": "Pojď, {PlayerName}!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Okitaka. Stitch wait!",
+      "cz": "Okitaka. Stitch počkat!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_050_SEC_Stit_Stitchmas_050_Ongoing01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName} come see if Stitch's book dry? Is on Beach.",
+      "cz": "{PlayerName} jít kouknout, jestli Stitchova kniha suchá? Je na Pláži.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_050_SEC_Stit_Stitchmas_050_Ongoing02.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Iki-badda-badda! Wind blow pages away! {PlayerName}, catch pages. Please!",
+      "cz": "Iki-badda-badda! Vítr odfouknout stránky! {PlayerName}, chytej stránky. Prosím!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_050_SEC_Stit_Stitchmas_050_Ongoing04.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName} help Stitch fix book for Belle?",
+      "cz": "{PlayerName} pomoct Stitchovi opravit knihu pro Belle?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_050_SEC_Stit_Stitchmas_050_Ongoing05.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Stitchmas Storybook is ready! {PlayerName} take book to Belle with Stitch?",
+      "cz": "Stitchmas kniha příběhů je hotová! {PlayerName} vzít knihu k Belle se Stitchem?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_050_SEC_Stit_Stitchmas_050_TalkTo01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Phew! Stitch, I caught all the pages! But... I don't think we can call this a book right now.",
+      "cz": "Uf! Stitchi, chytil jsem všechny stránky! Ale... nemyslím si, že tomuhle teď můžeme říkat kniha.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Appotooka. Wind have HIGH badness level!",
+      "cz": "Appotooka. Vítr mít VYSOKÁ úroveň špatnosti!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Stitchmas gift must be good for Belle! What Stitch do?",
+      "cz": "Stitchmas dárek muset být dobrý pro Belle! Co Stitch dělat?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "It definitely needs some fixing.",
+      "cz": "Rozhodně to potřebuje opravit.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "We can put it back together!",
+      "cz": "Můžeme to dát zase dohromady!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "I think the wind wanted to read it first.",
+      "cz": "Myslím, že si to vítr chtěl přečíst jako první.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "{PlayerName} fix book with Stitch?",
+      "cz": "{PlayerName} opravit kniha se Stitchem?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Of course, Stitch. Don't worry! Let's <Lore>put the pages and cover back together</Lore>. It'll be okay!",
+      "cz": "Samozřejmě, Stitchi. Neboj se! Pojďme <Lore>dát stránky a obal zase dohromady</Lore>. Bude to v pořádku!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "Takka! Stitch and {PlayerName} make book pretty again!",
+      "cz": "Takka! Stitch a {PlayerName} udělat kniha zase hezká!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Book for Belle, not wind!",
+      "cz": "Kniha pro Belle, ne pro vítr!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_050_SEC_Stit_Stitchmas_050_TalkTo02.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}! Stitch check Stitchmas Wish Box!",
+      "cz": "{PlayerName}! Stitch zkontrolovat Stitchmas krabici přání!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Beast ask Stitch to make Belle new book. Stitch have GREAT idea!",
+      "cz": "Zvíře chtít po Stitchovi udělat pro Belle novou knihu. Stitch mít SKVĚLÝ nápad!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_000_f",
+      "en": "A book made by Stitch? Let's do it!",
+      "cz": "Kniha od Stitche? Jdeme na to!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Stitch make BEST book ever!",
+      "cz": "Stitch udělat NEJLEPŠÍ knihu na světě!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Stitch write story, draw pictures... All done.",
+      "cz": "Stitch napsat příběh, nakreslit obrázky... Všechno hotovo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Book <Lore>on Beach</Lore>. Time to check if dry.",
+      "cz": "Kniha <Lore>na Pláži</Lore>. Čas kouknout, jestli suchá.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Come on, {PlayerName}!",
+      "cz": "Pojď, {PlayerName}!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_060_SEC_Stit_Stitchmas_060_BringItem02.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Here you go, Stitch! Three red Ingredients! Wanna taste them all?",
+      "cz": "Tady máš, Stitchi! Tři červené ingredience! Chceš je všechny ochutnat?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Mmm... Apple good! Stitch like!",
+      "cz": "Mmm... Jablko dobré! Stitch mít rád!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Mmmmmm... Berries VERY good!",
+      "cz": "Mmmmmm... Bobule VELMI dobré!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Chili... <i>blech</i>! Too spicy!",
+      "cz": "Chili... <i>blech</i>! Moc pálivé!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "But... chili PERFECT for cookies! Takka!",
+      "cz": "Ale... chili PERFEKTNÍ pro sušenky! Takka!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "Are you sure...?",
+      "cz": "Jsi si jistý...?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "That'll be awesome!",
+      "cz": "To bude úžasné!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "I like your spirit of experimentation.",
+      "cz": "Líbí se mi tvůj experimentální duch.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Stitch sure.",
+      "cz": "Stitch jistý.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Remy give Stitch recipe... but Stitch rewrite it. Stitch CHEF now. Now use it to cook, {PlayerName}!",
+      "cz": "Remy dát Stitch recept... ale Stitch ho přepsat. Stitch teď ŠÉFKUCHAŘ. Teď ho použít k vaření, {PlayerName}!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Yeah!",
+      "cz": "Jo!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "As experiment, Stitch very good at experiments.",
+      "cz": "Jako experiment, Stitch velmi dobrý v experimenty.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_060_SEC_Stit_Stitchmas_060_Intro.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName}! Stitch check Wish Box.",
+      "cz": "{PlayerName}! Stitch zkontrolovat krabice přání.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Mirabel want yummy holiday treats. Stitch make treats for her!",
+      "cz": "Mirabel chtít mňam sváteční dobroty. Stitch udělat dobroty pro ni!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "Yummy treats? Stitchmas needs cookies!",
+      "cz": "Mňam dobroty? Stitchmas potřebovat sušenky!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Maybe another time.",
+      "cz": "Možná jindy.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Yeah, Stitch make special cookies.",
+      "cz": "Jo, Stitch udělat speciální sušenky.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "But... Stitch not know how bake.",
+      "cz": "Ale... Stitch nevědět, jak péct.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Want to ask <Lore>Remy</Lore> to teach Stitch.",
+      "cz": "Chtít poprosit <Lore>Remyho</Lore>, aby Stitch učit.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "{PlayerName} come too!",
+      "cz": "{PlayerName} jít taky!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Okitaka! Come find Stitch later.",
+      "cz": "Okitaka! Přijít najít Stitch později.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_060_SEC_Stit_Stitchmas_060_Ongoing01.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}, read the recipe for Stitchmas Cookies! Cookies time!",
+      "cz": "{PlayerName}, přečíst recept na Stitchmas sušenky! Čas na sušenky!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_060_SEC_Stit_Stitchmas_060_Ongoing02.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Remy teach Stitch make cookies! Come on!",
+      "cz": "Remy učit Stitch dělat sušenky! Pojď!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_060_SEC_Stit_Stitchmas_060_Ongoing03.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Need more Ingredients! {PlayerName} help get everything for Stitch's SUPER spicy <ActivityItem>Stitchmas Chili Cookies</ActivityItem>?",
+      "cz": "Potřebovat víc ingrediencí! {PlayerName} pomoct získat všechno pro Stitchovy SUPER pálivé <ActivityItem>Stitchmas chili sušenky</ActivityItem>?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_060_SEC_Stit_Stitchmas_060_Ongoing04.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "All Ingredients ready! Time to bake <ActivityItem>Stitchmas Chili Cookies</ActivityItem>.",
+      "cz": "Všechny ingredience jsou připraveny! Je čas upéct <ActivityItem>Stitchmas chili sušenky</ActivityItem>.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_060_SEC_Stit_Stitchmas_060_Ongoing05.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Cookies done! Ooooh, smell yummy! {PlayerName} take <ActivityItem>Stitchmas Chili Cookies</ActivityItem> to Mirabel with Stitch?",
+      "cz": "Sušenky hotové! Óóó, vonět mňam! {PlayerName} vzít <ActivityItem>Stitchmas chili sušenky</ActivityItem> k Mirabel se Stitchem?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_060_SEC_Stit_Stitchmas_060_Ongoing06.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName} find THREE red Ingredients for Stitchmas Cookies?",
+      "cz": "{PlayerName} najít TŘI červené ingredience pro Stitchmas sušenky?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_060_SEC_Stit_Stitchmas_060_TalkTo02.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}! Stitch check Wish Box.",
+      "cz": "{PlayerName}! Stitch zkontrolovat krabice přání.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Mirabel want yummy holiday treats. Stitch make treats for her!",
+      "cz": "Mirabel chtít mňam sváteční dobroty. Stitch udělat dobroty pro ni!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_000_f",
+      "en": "Yummy treats? Stitchmas needs cookies!",
+      "cz": "Mňam dobroty? Stitchmas potřebovat sušenky!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Yeah, Stitch make special cookies.",
+      "cz": "Jo, Stitch udělat speciální sušenky.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "But... Stitch not know how bake.",
+      "cz": "Ale... Stitch nevědět, jak péct.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Want to ask <Lore>Remy</Lore> to teach Stitch.",
+      "cz": "Chtít poprosit <Lore>Remyho</Lore>, aby Stitch učit.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "{PlayerName} come too!",
+      "cz": "{PlayerName} jít taky!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing01.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName} help Stitch find pieces of vinyl record for Lilo?",
+      "cz": "{PlayerName} pomoct Stitchovi najít kousky vinylové desky pro Lilo?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing04.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "All pieces ready! {PlayerName} help fix Lilo's <ActivityItem>Vinyl Record</ActivityItem>?",
+      "cz": "Všechny kousky připraveny! {PlayerName} pomoct opravit Lilo <ActivityItem>vinylovou desku</ActivityItem>?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing06.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName}, get festive too in Stitchmas outfit!",
+      "cz": "{PlayerName}, taky se svátečně obléct do Stitchmas oblečení!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing07.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName} help Stitch put on Stitchmas outfit?",
+      "cz": "{PlayerName} pomoct Stitchovi obléknout Stitchmas oblečení?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing08.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitch and {PlayerName} bring Lilo her Stitchmas gift!",
+      "cz": "Stitch a {PlayerName} přinést Lilo její Stitchmas dárek!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing10.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Let's give Stitchmas invitations to EVERYBODY! Stitchmas party need ALL the friends!",
+      "cz": "Pojďme dát Stitchmas pozvánky VŠEM! Stitchmas párty potřebovat VŠECHNY kamarády!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing17.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Stitch need gift for Lilo. Hmm... Stitch need BIG idea.",
+      "cz": "Stitch potřebovat dárek pro Lilo. Hmm... Stitch potřebovat VELKÝ nápad.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing18.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}, Stitchmas almost ready. You ready?",
+      "cz": "{PlayerName}, Stitchmas skoro připraveno. Ty připraven?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing19.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}, make Dazzle Beach SUPER festive?",
+      "cz": "{PlayerName}, udělat Oslnivou pláž SUPER sváteční?",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing20.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Merry Stitchmas, {PlayerName}!",
+      "cz": "Veselé Stitchmas, {PlayerName}!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing21.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Jack Skellington know about holidays! Stitch ask him how to make Stitchmas PERFECT. C'mon, {PlayerName}!",
+      "cz": "Jack Skellington vědět o svátcích! Stitch se ho zeptat, jak udělat Stitchmas PERFEKTNÍ. Pojď, {PlayerName}!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Ongoing22.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Picture time! Take photo with Stitchmas Stitch, please.",
+      "cz": "Čas na fotku! Vyfotit se se Stitchmas Stitchem, prosím.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_Outro.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "{PlayerName}! Look! Everybody here!",
+      "cz": "{PlayerName}! Koukej! Všichni tady!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "First Stitch think Stitchmas was just Stitch's holiday... but now everybody celebrate together!",
+      "cz": "Nejdřív Stitch myslet, že Stitchmas jenom Stitchův svátek... ale teď všichni slavit spolu!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "You created something really special, Stitch.",
+      "cz": "Vytvořil jsi něco opravdu speciálního, Stitchi.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "I think Stitchmas is here to stay!",
+      "cz": "Myslím, že Stitchmas už tu zůstane!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "So... does this mean we're doing this again next year?",
+      "cz": "Takže... znamená to, že to příští rok zopakujeme?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Stitch made holiday for friends and ʻohana!",
+      "cz": "Stitch udělat svátek pro kamarády a ohana!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Stitchmas not just Stitch holiday anymore. Stitchmas for EVERYBODY!",
+      "cz": "Stitchmas už ne jenom Stitchův svátek. Stitchmas pro VŠECHNY!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Best Stitchmas EVER!",
+      "cz": "Nejlepší Stitchmas VŠECH DOB!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "YEAH! Stitchmas EVERY YEAR!",
+      "cz": "JO! Stitchmas KAŽDÝ ROK!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_TalkTo06.locbin": [
+    {
+      "key": "Stitch_012_f",
+      "en": "Thank you. Daisy make nice Stitchmas outfit. Not too itchy.",
+      "cz": "Děkuju. Daisy udělat hezký Stitchmas obleček. Moc nekousat.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_013_f",
+      "en": "You're very welcome. Now, is there anything you forgot, Stitch?",
+      "cz": "Není vůbec zač. A teď, nezapomněl jsi na něco, Stitchi?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_014_f",
+      "en": "Hmm... Stitch thinking...",
+      "cz": "Hmm... Stitch přemýšlet...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_015_f",
+      "en": "Did you find a gift for Lilo?",
+      "cz": "Našel jsi dárek pro Lilo?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "*GASP* Aggataka! Big problem!",
+      "cz": "*LAPNE PO DECHU* Aggataka! Velký problém!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "Uh-oh. What happened?",
+      "cz": "Ó jé. Co se stalo?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "Is it a Stitch-sized problem?",
+      "cz": "Je to problém velikosti Stitche?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Did something break?",
+      "cz": "Rozbilo se něco?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Big uh-oh!",
+      "cz": "Velké ó jé!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Stitch need gift for Lilo! That's problem!",
+      "cz": "Stitch potřebovat dárek pro Lilo! To být problém!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "How is that a problem, Stitch?",
+      "cz": "Jakpak je to problém, Stitchi?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Stitch want to give Lilo favorite vinyl record! But Stitch play record like drum...",
+      "cz": "Stitch chtít dát Lilo oblíbená vinylová deska! Ale Stitch hrát na deska jako na buben...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "...and record break.",
+      "cz": "...a deska se rozbít.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_016_f",
+      "en": "Oh, Stitch...",
+      "cz": "Ach, Stitchi...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "Record break into MANY pieces! What Stitch do?!",
+      "cz": "Deska se rozbít na HODNĚ kousků! Co Stitch dělat?!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_010_f",
+      "en": "Oh, Stitch... Don't worry. Let's <Lore>find all the pieces</Lore> and fix the record!",
+      "cz": "Ach, Stitchi... Neboj se. Pojďme <Lore>najít všechny kousky</Lore> a desku opravit!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_011_f",
+      "en": "{PlayerName} help Stitch? Takka!",
+      "cz": "{PlayerName} pomoct Stitchovi? Takka!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "BIGGER!",
+      "cz": "VĚTŠÍ!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "Yeah.",
+      "cz": "Jo.",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_TalkTo07.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "{PlayerName}! Stitch have ONE last thing for Stitchmas!",
+      "cz": "{PlayerName}! Stitch mít POSLEDNÍ věc pro Stitchmas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "One more surprise? What is it?",
+      "cz": "Další překvapení? Co to je?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Stitchmas party time soon. Here! This is for decoration!",
+      "cz": "Stitchmas párty už brzo. Tady! To být na ozdobu!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "How cool, Stitch!",
+      "cz": "To je super, Stitchi!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Now, time for STITCHMAS!",
+      "cz": "Teď čas na STITCHMAS!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_SEC_Stit_Stitchmas_070_SEC_Stit_Stitchmas_070_TalkTo08.locbin": [
+    {
+      "key": "Stitch_001_f",
+      "en": "Stitch, I must say, your approach to this holiday is wonderfully creative! A celebration unlike any I've ever seen. In fact, I'm quite inspired!",
+      "cz": "Stitchi, musím říct, že tvůj přístup k tomuto svátku je úžasně kreativní! Oslava, jakou jsem ještě nikdy neviděl. Vlastně mě to docela inspiruje!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Stitch want to help all friends celebrate!",
+      "cz": "Stitch chtít pomoct všem kamarádům slavit!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "I can't wait for Stitchmas!",
+      "cz": "Nemůžu se dočkat Stitchmas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "You really made Stitchmas your own, Stitch.",
+      "cz": "Stitchi, ty jsi ze Stitchmas udělal něco opravdu svého.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "You've created a holiday only Stitch could make.",
+      "cz": "Vytvořil jsi svátek, jaký mohl vymyslet jenom Stitch.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "Best holiday EVER!",
+      "cz": "Nejlepší svátek VŠECH DOB!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Well, then you're gonna need a very special holiday outfit, Stitch.",
+      "cz": "No, tak to budeš potřebovat velmi speciální sváteční oblečení, Stitchi.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Jack and I were just discussing your Stitchmas look—",
+      "cz": "Jack a já jsme zrovna probírali tvůj vzhled na Stitchmas—",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "Blech! Stitch don't need outfit. Clothes too itchy!",
+      "cz": "Ble! Stitch nepotřebovat oblečení. Šaty moc kousat!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "... I'll pretend I didn't hear that. Luckily, I already have just the thing for you.",
+      "cz": "... budu dělat, že jsem to neslyšel. Naštěstí už pro tebe mám přesně to pravé.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_010_f",
+      "en": "Hmm... Okay, Stitch like. But just for Stitchmas!",
+      "cz": "Hmm... Dobře, Stitchovi se líbit. Ale jenom pro Stitchmas!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_011_f",
+      "en": "And {PlayerName}, you should <Lore>dress up for Stitchmas</Lore>, too! Find something festive. A celebration this fabulous deserves a fabulous look!",
+      "cz": "A {PlayerName}, ty by ses měl taky <Lore>vystrojit na Stitchmas</Lore>! Najdi si něco slavnostního. Tak úžasná oslava si zaslouží úžasný vzhled!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Stitch/Stitch_VLG_Lilo_010_VLG_Lilo_010_TalkTo05.locbin": [
+    {
+      "key": "Stitch_000_f",
+      "en": "Stitch! There you are! Did you see the <ActivityItem>Goodness Level Meter</ActivityItem> anywhere?",
+      "cz": "Stitchi! Tady jsi! Neviděl jsi někde <ActivityItem>Měřič úrovně dobra</ActivityItem>?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_009_f",
+      "en": "Yeah! Lilo smart!",
+      "cz": "Jo! Lilo chytrá!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_010_f",
+      "en": "C'mon, {PlayerName}; let's go find it.",
+      "cz": "Pojď, {PlayerName}, jdeme ho najít.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_001_f",
+      "en": "Um... yeah.",
+      "cz": "Hm... jo.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_002_f",
+      "en": "Stitch hide goodness meter. Stitch be good sometimes, but not ALL times.",
+      "cz": "Stitch schovat měřič dobra. Stitch být hodný někdy, ale ne POŘÁD.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_003_f",
+      "en": "But, Stitch, we need it back! It's important.",
+      "cz": "Ale Stitchi, potřebujeme ho zpátky! Je to důležité.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_004_f",
+      "en": "But goodness meter make Stitch no fun! Oh, but now Lilo sad.",
+      "cz": "Ale měřič dobra dělat, že Stitch není zábava! Oh, ale teď Lilo smutná.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_005_f",
+      "en": "Stitch not want Lilo to be sad. Um... Okitaka! Stitch has riddle! Solve riddle, Stitch give meter back. That's fun!",
+      "cz": "Stitch nechtít, aby Lilo byla smutná. Hm... Okitaka! Stitch mít hádanka! Vyřešit hádanka, Stitch vrátit měřič. To být zábava!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_006_f",
+      "en": "Hmm... okay. I am SUPER good at riddles. What's the clue?",
+      "cz": "Hmm... dobře. V hádankách jsem SUPER dobrý. Jaká je nápověda?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_007_f",
+      "en": "Goodness meter hide on little island near big scary rock.",
+      "cz": "Měřič dobra schovaný na malý ostrov u velký strašidelný kámen.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Stitch_008_f",
+      "en": "That's the little island near Skull Rock!",
+      "cz": "To je ten ostrůvek u Lebkové skály!",
+      "source": "our_translation"
+    }
+  ]
+}

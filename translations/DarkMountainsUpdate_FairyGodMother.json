@@ -622,7 +622,7 @@
     {
       "key": "Player_000_choice_000_f",
       "en": "Bobbidi-Bibbidi-Boo!",
-      "cz": "Bobbidi-Bibbidi-Boo!",
+      "cz": "Bobbidi-Bibbidi-Bú!",
       "source": "pre_existing",
       "original_cz": "Bobbidi-Bibbidi-Boo!"
     },
@@ -636,7 +636,7 @@
     {
       "key": "Player_000_choice_002_f",
       "en": "Bibbidi-Boo-Bobbidi!",
-      "cz": "Bibbidi-Boo-Bobbidi!",
+      "cz": "Bibbidi-Bú-Bobbidi!",
       "source": "pre_existing",
       "original_cz": "Bibbidi-Boo-Bobbidi!"
     },
@@ -5344,21 +5344,21 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_DisplayName",
       "en": "Fire Alarm",
-      "cz": "Fire Alarm",
+      "cz": "Požární poplach",
       "source": "pre_existing",
       "original_cz": "Fire Alarm"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group01_Step01_Listen01_StepDescription",
       "en": "Listen to the Fairy Godmother and Merlin.",
-      "cz": "Listen to the Fairy Godmother and Merlin.",
+      "cz": "Poslechni si, co ti chtějí Víla kmotřička a Merlin povědět, drahoušku.",
       "source": "pre_existing",
       "original_cz": "Listen to the Fairy Godmother and Merlin."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group02_Step02_TalkToCharacter01_StepDescription",
       "en": "Talk to the Fairy Godmother.",
-      "cz": "Talk to the Fairy Godmother.",
+      "cz": "Promluv si s Vílou kmotřičkou.",
       "source": "pre_existing",
       "original_cz": "Talk to the Fairy Godmother."
     },
@@ -5400,7 +5400,7 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group03_Step03_StepDescription",
       "en": "Gather materials for the <ActivityItem>Icy Enchantment</ActivityItem>:",
-      "cz": "Gather materials for the <ActivityItem>Icy Enchantment</ActivityItem>:",
+      "cz": "Nasbírej suroviny pro <ActivityItem>Ledové očarování</ActivityItem>, prosím:",
       "source": "pre_existing",
       "original_cz": "Gather materials for the <ActivityItem>Icy Enchantment</ActivityItem>:"
     },
@@ -5414,21 +5414,21 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group04_Step04_CraftItem01_StepDescription",
       "en": "Craft the {itemName}.",
-      "cz": "Craft the {itemName}.",
+      "cz": "Vyrob {itemName}, zlatíčko.",
       "source": "pre_existing",
       "original_cz": "Craft the {itemName}."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group05_Step05_ConsumeItem01_StepDescription",
       "en": "Use the {itemName} in your Inventory.",
-      "cz": "Use the {itemName} in your Inventory.",
+      "cz": "Použij {itemName} ze svého inventáře.",
       "source": "pre_existing",
       "original_cz": "Use the {itemName} in your Inventory."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group06_Step06_RemoveBlocker01_StepDescription",
       "en": "Use your Watering Can to remove the <ActivityItem>Green Fires</ActivityItem> in the Forgotten Lands.",
-      "cz": "Use your Watering Can to remove the <ActivityItem>Green Fires</ActivityItem> in the Forgotten Lands.",
+      "cz": "Použij svou konvičku a uhas ty <ActivityItem>Zelené ohně</ActivityItem> v Zapomenutých zemích.",
       "source": "pre_existing",
       "original_cz": "Use your Watering Can to remove the <ActivityItem>Green Fires</ActivityItem> in the Forgotten Lands."
     },
@@ -5442,35 +5442,35 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group07_Step07_TalkToCharacter02_StepDescription",
       "en": "Report back to the Fairy Godmother.",
-      "cz": "Report back to the Fairy Godmother.",
+      "cz": "Vrať se za Vílou kmotřičkou a pověz jí, jak se ti dařilo.",
       "source": "pre_existing",
       "original_cz": "Report back to the Fairy Godmother."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group08_Step08_Decorate01_StepDescription",
       "en": "<ActivityItem>Seating</ActivityItem>.",
-      "cz": "<ActivityItem>Seating</ActivityItem>.",
+      "cz": "<ActivityItem>Místa k sezení</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Seating</ActivityItem>."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group08_Step08_Decorate02_StepDescription",
       "en": "<ActivityItem>Outdoor Lighting</ActivityItem>.",
-      "cz": "<ActivityItem>Outdoor Lighting</ActivityItem>.",
+      "cz": "<ActivityItem>Venkovní osvětlení</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Outdoor Lighting</ActivityItem>."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group08_Step08_Decorate03_StepDescription",
       "en": "<ActivityItem>Paths</ActivityItem>.",
-      "cz": "<ActivityItem>Paths</ActivityItem>.",
+      "cz": "<ActivityItem>Cestičky</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Paths</ActivityItem>."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group08_Step08_StepDescription",
       "en": "Decorate the Forgotten Lands to make them more appealing by adding:",
-      "cz": "Decorate the Forgotten Lands to make them more appealing by adding:",
+      "cz": "Vyzdob Zapomenuté země, aby byly zase krásné a vlídné, a přidej tam:",
       "source": "pre_existing",
       "original_cz": "Decorate the Forgotten Lands to make them more appealing by adding:"
     },
@@ -5484,21 +5484,21 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group09_Step09_TalkToCharacter03_StepDescription",
       "en": "Talk to the Fairy Godmother.",
-      "cz": "Talk to the Fairy Godmother.",
+      "cz": "Promluv si s Vílou kmotřičkou.",
       "source": "pre_existing",
       "original_cz": "Talk to the Fairy Godmother."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group10_Step10_FollowCharacter01_StepDescription",
       "en": "Follow the Fairy Godmother.",
-      "cz": "Follow the Fairy Godmother.",
+      "cz": "Následuj Vílu kmotřičku, drahý příteli.",
       "source": "pre_existing",
       "original_cz": "Follow the Fairy Godmother."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group10_Step10_FollowCharacter01_TalkToDescription",
       "en": "Talk to the Fairy Godmother.",
-      "cz": "Talk to the Fairy Godmother.",
+      "cz": "Promluv si s Vílou kmotřičkou.",
       "source": "pre_existing",
       "original_cz": "Talk to the Fairy Godmother."
     },
@@ -5512,28 +5512,28 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group03_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do I need again?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do I need again?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Copak to jen zase potřebuji?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do I need again?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group05_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What's next?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What's next?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co dál?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What's next?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_Group06_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_010_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -5542,7 +5542,7 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Any_CompletedRequestDescription",
       "en": "Return to the Fairy Godmother.",
-      "cz": "Return to the Fairy Godmother.",
+      "cz": "Vrať se k Víle kmotřičce.",
       "source": "pre_existing",
       "original_cz": "Return to the Fairy Godmother."
     },
@@ -5563,63 +5563,63 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_DisplayName",
       "en": "A Lost Book",
-      "cz": "A Lost Book",
+      "cz": "Ztracená kniha",
       "source": "pre_existing",
       "original_cz": "A Lost Book"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group01_Step01_ReadyDescription",
       "en": "Bring some <ActivityItem>Pumpkin Soup</ActivityItem> to Anna.",
-      "cz": "Bring some <ActivityItem>Pumpkin Soup</ActivityItem> to Anna.",
+      "cz": "Dones trošku té hřejivé <ActivityItem>Dýňové polévky</ActivityItem> Anně.",
       "source": "pre_existing",
       "original_cz": "Bring some <ActivityItem>Pumpkin Soup</ActivityItem> to Anna."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group01_Step01_StepDescription",
       "en": "Cook some <ActivityItem>Pumpkin Soup</ActivityItem> for Anna.",
-      "cz": "Cook some <ActivityItem>Pumpkin Soup</ActivityItem> for Anna.",
+      "cz": "Uvař pro Annu výtečnou <ActivityItem>Dýňovou polévku</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Cook some <ActivityItem>Pumpkin Soup</ActivityItem> for Anna."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group01_Step02_ReadyDescription",
       "en": "Bring the <ActivityItem>Sticks</ActivityItem> to Olaf.",
-      "cz": "Bring the <ActivityItem>Sticks</ActivityItem> to Olaf.",
+      "cz": "Dones ty <ActivityItem>Větvičky</ActivityItem> Olafovi.",
       "source": "pre_existing",
       "original_cz": "Bring the <ActivityItem>Sticks</ActivityItem> to Olaf."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group01_Step02_StepDescription",
       "en": "Gather <ActivityItem>Sticks</ActivityItem> of any type found in Dreamlight Valley for Olaf.",
-      "cz": "Gather <ActivityItem>Sticks</ActivityItem> of any type found in Dreamlight Valley for Olaf.",
+      "cz": "Nasbírej pro Olafa jakékoli <ActivityItem>Větvičky</ActivityItem>, které v Údolí najdeš.",
       "source": "pre_existing",
       "original_cz": "Gather <ActivityItem>Sticks</ActivityItem> of any type found in Dreamlight Valley for Olaf."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group01_Step03_ReadyDescription",
       "en": "Bring the <ActivityItem>Amethysts</ActivityItem> to Ursula.",
-      "cz": "Bring the <ActivityItem>Amethysts</ActivityItem> to Ursula.",
+      "cz": "Dones <ActivityItem>Ametysty</ActivityItem> Uršule.",
       "source": "pre_existing",
       "original_cz": "Bring the <ActivityItem>Amethysts</ActivityItem> to Ursula."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group01_Step03_StepDescription",
       "en": "Gather the <ActivityItem>Amethysts</ActivityItem> for Ursula.",
-      "cz": "Gather the <ActivityItem>Amethysts</ActivityItem> for Ursula.",
+      "cz": "Nasbírej pro Uršulu ty překrásné <ActivityItem>Ametysty</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Gather the <ActivityItem>Amethysts</ActivityItem> for Ursula."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group01_StepDescription",
       "en": "Fulfill the Villagers' Wishes:",
-      "cz": "Fulfill the Villagers' Wishes:",
+      "cz": "Splň laskavá přání obyvatelům našeho Údolí:",
       "source": "pre_existing",
       "original_cz": "Fulfill the Villagers' Wishes:"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group02_Step04_StepDescription",
       "en": "Talk to the Fairy Godmother.",
-      "cz": "Talk to the Fairy Godmother.",
+      "cz": "Promluv si s Vílou kmotřičkou.",
       "source": "pre_existing",
       "original_cz": "Talk to the Fairy Godmother."
     },
@@ -5647,14 +5647,14 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group04_Step06_TalkToCharacter02_StepDescription",
       "en": "Talk to the Fairy Godmother.",
-      "cz": "Talk to the Fairy Godmother.",
+      "cz": "Promluv si s Vílou kmotřičkou.",
       "source": "pre_existing",
       "original_cz": "Talk to the Fairy Godmother."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group05_StepDescription",
       "en": "Put <ActivityItem>Merlin's Book</ActivityItem> back on the bookshelf on the left in the Library.",
-      "cz": "Put <ActivityItem>Merlin's Book</ActivityItem> back on the bookshelf on the left in the Library.",
+      "cz": "Vrať <ActivityItem>Merlinovu knihu</ActivityItem> zpět do knihovny na polici vlevo.",
       "source": "pre_existing",
       "original_cz": "Put <ActivityItem>Merlin's Book</ActivityItem> back on the bookshelf on the left in the Library."
     },
@@ -5668,14 +5668,14 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_Group03_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_020_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -5684,7 +5684,7 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Any_CompletedRequestDescription",
       "en": "Return to the Fairy Godmother.",
-      "cz": "Return to the Fairy Godmother.",
+      "cz": "Vrať se k Víle kmotřičce.",
       "source": "pre_existing",
       "original_cz": "Return to the Fairy Godmother."
     },
@@ -5705,28 +5705,28 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_DisplayName",
       "en": "Bibbidi-Bobbidi-Oops",
-      "cz": "Bibbidi-Bobbidi-Oops",
+      "cz": "Bibbidi-Bobbidi-Jejda",
       "source": "pre_existing",
       "original_cz": "Bibbidi-Bobbidi-Oops"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group01_Step01_ReadyDescription",
       "en": "Bring the <ActivityItem>Peppermint Tea</ActivityItem> to Minnie.",
-      "cz": "Bring the <ActivityItem>Peppermint Tea</ActivityItem> to Minnie.",
+      "cz": "Dones Minnie ten voňavý <ActivityItem>Mátový čaj</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Bring the <ActivityItem>Peppermint Tea</ActivityItem> to Minnie."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group01_Step01_StepDescription",
       "en": "Make sure you have a <ActivityItem>Peppermint Tea</ActivityItem> in your Inventory.",
-      "cz": "Make sure you have a <ActivityItem>Peppermint Tea</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš v inventáři <ActivityItem>Mátový čaj</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Make sure you have a <ActivityItem>Peppermint Tea</ActivityItem> in your Inventory."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group02_Step02_TakePicture01_StepDescription",
       "en": "Take a picture of an object that looks out of place in Minnie's House.",
-      "cz": "Take a picture of an object that looks out of place in Minnie's House.",
+      "cz": "Vyfoť v domě u Minnie něco, co tam tak úplně nepatří.",
       "source": "pre_existing",
       "original_cz": "Take a picture of an object that looks out of place in Minnie's House."
     },
@@ -5740,7 +5740,7 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group03_Step03_TalkToCharacter01_StepDescription",
       "en": "Return to the Fairy Godmother.",
-      "cz": "Return to the Fairy Godmother.",
+      "cz": "Vrať se k Víle kmotřičce.",
       "source": "pre_existing",
       "original_cz": "Return to the Fairy Godmother."
     },
@@ -5775,14 +5775,14 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group04_Step05_TalkToCharacter02_StepDescription",
       "en": "Ask WALL·E for a <ActivityItem>Lens</ActivityItem>.",
-      "cz": "Ask WALL·E for a <ActivityItem>Lens</ActivityItem>.",
+      "cz": "Popros WALL·Eho o <ActivityItem>Čočku</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Ask WALL·E for a <ActivityItem>Lens</ActivityItem>."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group04_StepDescription",
       "en": "Gather the materials:",
-      "cz": "Gather the materials:",
+      "cz": "Nasbírej potřebné věci:",
       "source": "pre_existing",
       "original_cz": "Gather the materials:"
     },
@@ -5831,28 +5831,28 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group05_Step06_ReadyDescription",
       "en": "Bring the materials to the Fairy Godmother.",
-      "cz": "Bring the materials to the Fairy Godmother.",
+      "cz": "Dones všechny ty věci Víle kmotřičce.",
       "source": "pre_existing",
       "original_cz": "Bring the materials to the Fairy Godmother."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group05_Step06_StepDescription",
       "en": "Make sure you have these materials in your Inventory:",
-      "cz": "Make sure you have these materials in your Inventory:",
+      "cz": "Ujisti se, že máš tyto věci u sebe v inventáři:",
       "source": "pre_existing",
       "original_cz": "Make sure you have these materials in your Inventory:"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group06_Step07_ConsumeItem01_StepDescription",
       "en": "Use the <ActivityItem>Enchanted Lens</ActivityItem> in your Inventory.",
-      "cz": "Use the <ActivityItem>Enchanted Lens</ActivityItem> in your Inventory.",
+      "cz": "Použij <ActivityItem>Očarovanou čočku</ActivityItem> ze svého inventáře.",
       "source": "pre_existing",
       "original_cz": "Use the <ActivityItem>Enchanted Lens</ActivityItem> in your Inventory."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group07_Step08_TakePicture02_StepDescription",
       "en": "Take a picture of the <ActivityItem>Broken Object</ActivityItem> in Minnie's House between 4 p.m. and midnight.",
-      "cz": "Take a picture of the <ActivityItem>Broken Object</ActivityItem> in Minnie's House between 4 p.m. and midnight.",
+      "cz": "Vyfoť ten <ActivityItem>Rozbitý předmět</ActivityItem> u Minnie doma mezi čtvrtou odpoledne a půlnocí.",
       "source": "pre_existing",
       "original_cz": "Take a picture of the <ActivityItem>Broken Object</ActivityItem> in Minnie's House between 4 p.m. and midnight."
     },
@@ -5866,98 +5866,98 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group08_Step09_TakePicture03_StepDescription",
       "en": "Goofy's new yellow bicycle.",
-      "cz": "Goofy's new yellow bicycle.",
+      "cz": "Goofyho nové žluté kolo.",
       "source": "pre_existing",
       "original_cz": "Goofy's new yellow bicycle."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group08_Step09_TakePicture04_StepDescription",
       "en": "Remy's new Espresso Machine.",
-      "cz": "Remy's new Espresso Machine.",
+      "cz": "Remyho nový kávovar na espresso.",
       "source": "pre_existing",
       "original_cz": "Remy's new Espresso Machine."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group08_Step09_TakePicture05_StepDescription",
       "en": "Olaf's parasol.",
-      "cz": "Olaf's parasol.",
+      "cz": "Olafův slunečník.",
       "source": "pre_existing",
       "original_cz": "Olaf's parasol."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group08_Step09_TakePicture06_StepDescription",
       "en": "Mother Gothel's mirror.",
-      "cz": "Mother Gothel's mirror.",
+      "cz": "Zrcadlo matky Gothel.",
       "source": "pre_existing",
       "original_cz": "Mother Gothel's mirror."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group08_StepDescription",
       "en": "Take a picture of the <ActivityItem>Transformed Objects</ActivityItem> in the Village between 4 p.m. and midnight.",
-      "cz": "Take a picture of the <ActivityItem>Transformed Objects</ActivityItem> in the Village between 4 p.m. and midnight.",
+      "cz": "Vyfoť si ty kouzelné <ActivityItem>Proměněné předměty</ActivityItem> v Údolí mezi čtvrtou odpoledne a půlnocí, drahoušku.",
       "source": "pre_existing",
       "original_cz": "Take a picture of the <ActivityItem>Transformed Objects</ActivityItem> in the Village between 4 p.m. and midnight."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group09_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do I need to do?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do I need to do?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Copak je potřeba udělat, má milá?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do I need to do?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group09_Step10_CookMeal01_StepDescription",
       "en": "Prepare some <ActivityItem>Peppermint Tea</ActivityItem> for Minnie.",
-      "cz": "Prepare some <ActivityItem>Peppermint Tea</ActivityItem> for Minnie.",
+      "cz": "Připrav pro Minnie trochu toho hřejivého <ActivityItem>Mátového čaje</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Prepare some <ActivityItem>Peppermint Tea</ActivityItem> for Minnie."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group01_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group04_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What's next?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What's next?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co dál?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What's next?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group05_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do you need?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do you need?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co potřebuješ?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do you need?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group06_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What's next?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What's next?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co dál?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What's next?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group07_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_Group08_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What am I looking for?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What am I looking for?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co hledám?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What am I looking for?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_030_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -5966,7 +5966,7 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Any_CompletedRequestDescription",
       "en": "Talk to the Fairy Godmother.",
-      "cz": "Talk to the Fairy Godmother.",
+      "cz": "Promluv si s Vílou kmotřičkou.",
       "source": "pre_existing",
       "original_cz": "Talk to the Fairy Godmother."
     },
@@ -5987,28 +5987,28 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_DisplayName",
       "en": "A Magical Moment",
-      "cz": "A Magical Moment",
+      "cz": "Kouzelný okamžik",
       "source": "pre_existing",
       "original_cz": "A Magical Moment"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group01_Step01_StepDescription",
       "en": "Talk to Merlin.",
-      "cz": "Talk to Merlin.",
+      "cz": "Promluv si s Merlinem.",
       "source": "pre_existing",
       "original_cz": "Talk to Merlin."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group02_Step02_Possess01_StepDescription",
       "en": "Cook {itemName}.",
-      "cz": "Cook {itemName}.",
+      "cz": "Uvař {itemName}, určitě se ti to náramně povede.",
       "source": "pre_existing",
       "original_cz": "Cook {itemName}."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group02_Step02_Possess02_StepDescription",
       "en": "Craft a {itemName}.",
-      "cz": "Craft a {itemName}.",
+      "cz": "Vyrob {itemName}, jsi tak šikovná.",
       "source": "pre_existing",
       "original_cz": "Craft a {itemName}."
     },
@@ -6022,14 +6022,14 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group02_Step03_TalkToCharacter02_StepDescription",
       "en": "Talk to Ursula.",
-      "cz": "Talk to Ursula.",
+      "cz": "Promluv si s Uršulou, snad bude mít dobrou náladu.",
       "source": "pre_existing",
       "original_cz": "Talk to Ursula."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group02_StepDescription",
       "en": "Gather the following materials:",
-      "cz": "Gather the following materials:",
+      "cz": "Nasbírej tyto věcičky, budou se nám hodit:",
       "source": "pre_existing",
       "original_cz": "Gather the following materials:"
     },
@@ -6043,21 +6043,21 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group03_StepDescription",
       "en": "Craft the <ActivityItem>Care Package</ActivityItem>.",
-      "cz": "Craft the <ActivityItem>Care Package</ActivityItem>.",
+      "cz": "Vyrob ten laskavý <ActivityItem>Balíček péče</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Craft the <ActivityItem>Care Package</ActivityItem>."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group04_Step05_BringItem01_StepDescription",
       "en": "Make sure you have the <ActivityItem>Care Package</ActivityItem> in your Inventory.",
-      "cz": "Make sure you have the <ActivityItem>Care Package</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš ten <ActivityItem>Balíček péče</ActivityItem> u sebe v inventáři.",
       "source": "pre_existing",
       "original_cz": "Make sure you have the <ActivityItem>Care Package</ActivityItem> in your Inventory."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group04_Step05_ReadyDescription",
       "en": "Bring the <ActivityItem>Care Package</ActivityItem> to the Fairy Godmother.",
-      "cz": "Bring the <ActivityItem>Care Package</ActivityItem> to the Fairy Godmother.",
+      "cz": "Přines ten <ActivityItem>Balíček péče</ActivityItem> své Víle kmotřičce.",
       "source": "pre_existing",
       "original_cz": "Bring the <ActivityItem>Care Package</ActivityItem> to the Fairy Godmother."
     },
@@ -6071,7 +6071,7 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group05_Step06_TalkToCharacter03_StepDescription",
       "en": "Talk to Merlin about the party.",
-      "cz": "Talk to Merlin about the party.",
+      "cz": "Popovídej si s Merlinem o té slavnosti.",
       "source": "pre_existing",
       "original_cz": "Talk to Merlin about the party."
     },
@@ -6099,42 +6099,42 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group06_Step07_Possess07_StepDescription",
       "en": "<ActivityItem>Yellow Daisies</ActivityItem>.",
-      "cz": "<ActivityItem>Yellow Daisies</ActivityItem>.",
+      "cz": "<ActivityItem>Žluté kopretiny</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Yellow Daisies</ActivityItem>."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group06_Step07_StepDescription",
       "en": "Gather the materials:",
-      "cz": "Gather the materials:",
+      "cz": "Nasbírej potřebné věci:",
       "source": "pre_existing",
       "original_cz": "Gather the materials:"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group07_Step08_CraftItem02_StepDescription",
       "en": "Craft the {itemName}.",
-      "cz": "Craft the {itemName}.",
+      "cz": "Vyrob {itemName}, zlatíčko.",
       "source": "pre_existing",
       "original_cz": "Craft the {itemName}."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group08_Step09_DressUp01_StepDescription",
       "en": "(Optional) Put on some <ActivityItem>Elegant</ActivityItem> clothing.",
-      "cz": "(Optional) Put on some <ActivityItem>Elegant</ActivityItem> clothing.",
+      "cz": "(Nepovinné) Obleč si něco krásného a <ActivityItem>Elegantního</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "(Optional) Put on some <ActivityItem>Elegant</ActivityItem> clothing."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group08_Step10_Decorate01_StepDescription",
       "en": "Place the <ActivityItem>Fairytale Gazebo</ActivityItem> on the Beach.",
-      "cz": "Place the <ActivityItem>Fairytale Gazebo</ActivityItem> on the Beach.",
+      "cz": "Postav ten <ActivityItem>Pohádkový altán</ActivityItem> na pláž.",
       "source": "pre_existing",
       "original_cz": "Place the <ActivityItem>Fairytale Gazebo</ActivityItem> on the Beach."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group09_Step11_Party01_StepDescription",
       "en": "Celebrate the Fairy Godmother with the Villagers.",
-      "cz": "Celebrate the Fairy Godmother with the Villagers.",
+      "cz": "Oslavuj s ostatními obyvateli Údolí, bude to krása.",
       "source": "pre_existing",
       "original_cz": "Celebrate the Fairy Godmother with the Villagers."
     },
@@ -6148,98 +6148,98 @@
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group10_Step12_TalkToCharacter04_StepDescription",
       "en": "Talk to the Fairy Godmother.",
-      "cz": "Talk to the Fairy Godmother.",
+      "cz": "Promluv si s Vílou kmotřičkou.",
       "source": "pre_existing",
       "original_cz": "Talk to the Fairy Godmother."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group11_Step13_FollowCharacter01_StepDescription",
       "en": "Follow the Fairy Godmother to the RIGHT location.",
-      "cz": "Follow the Fairy Godmother to the RIGHT location.",
+      "cz": "Následuj svou Vílu kmotřičku na to správné místo.",
       "source": "pre_existing",
       "original_cz": "Follow the Fairy Godmother to the RIGHT location."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group12_Step14_FollowCharacter02_StepDescription",
       "en": "Follow the Fairy Godmother to the Forgotten Lands.",
-      "cz": "Follow the Fairy Godmother to the Forgotten Lands.",
+      "cz": "Pojď se mnou do Zapomenutých zemí.",
       "source": "pre_existing",
       "original_cz": "Follow the Fairy Godmother to the Forgotten Lands."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group12_Step14_FollowCharacter02_TalkToDescription",
       "en": "Talk to the Fairy Godmother.",
-      "cz": "Talk to the Fairy Godmother.",
+      "cz": "Promluv si s Vílou kmotřičkou.",
       "source": "pre_existing",
       "original_cz": "Talk to the Fairy Godmother."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group01_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do you need?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do you need?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co potřebuješ?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do you need?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group02_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>I have an update for you...",
-      "cz": "<smallcaps>{title}</smallcaps><br>I have an update for you...",
+      "cz": "<smallcaps>{title}</smallcaps><br>Mám pro tebe novinku, má milá...",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>I have an update for you..."
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group03_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>I've got an update for you!",
-      "cz": "<smallcaps>{title}</smallcaps><br>I've got an update for you!",
+      "cz": "<smallcaps>{title}</smallcaps><br>Mám pro tebe radostnou zprávu!",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>I've got an update for you!"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group04_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Quick update for you!",
-      "cz": "<smallcaps>{title}</smallcaps><br>Quick update for you!",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jen malá novinka pro tebe!",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Quick update for you!"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group05_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Who should I talk to?",
-      "cz": "<smallcaps>{title}</smallcaps><br>Who should I talk to?",
+      "cz": "<smallcaps>{title}</smallcaps><br>S kým si mám promluvit?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Who should I talk to?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group06_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Quick update for you!",
-      "cz": "<smallcaps>{title}</smallcaps><br>Quick update for you!",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jen malá novinka pro tebe!",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Quick update for you!"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group07_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Quick update for you!",
-      "cz": "<smallcaps>{title}</smallcaps><br>Quick update for you!",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jen malá novinka pro tebe!",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Quick update for you!"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group08_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Quick update for you!",
-      "cz": "<smallcaps>{title}</smallcaps><br>Quick update for you!",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jen malá novinka pro tebe!",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Quick update for you!"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_Group09_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
     {
       "key": "Village!Cinderella!FairyGodMother!VLG_Fair_040_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }

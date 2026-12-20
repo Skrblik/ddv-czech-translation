@@ -6163,21 +6163,21 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_DisplayName",
       "en": "Back from the Bayou",
-      "cz": "Back from the Bayou",
+      "cz": "Zpátky z Bayou",
       "source": "pre_existing",
       "original_cz": "Back from the Bayou"
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group01_Step01_PlaceBuilding01_StepDescription",
       "en": "Place Tiana's Palace in the Valley.",
-      "cz": "Place Tiana's Palace in the Valley.",
+      "cz": "Umísti Tianin palác do Údolí.",
       "source": "pre_existing",
       "original_cz": "Place Tiana's Palace in the Valley."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group02_Step02_VisitArea01_StepDescription",
       "en": "Meet Tiana inside Tiana's Palace.",
-      "cz": "Meet Tiana inside Tiana's Palace.",
+      "cz": "Sejdi se s Tianou v jejím paláci.",
       "source": "pre_existing",
       "original_cz": "Meet Tiana inside Tiana's Palace."
     },
@@ -6226,21 +6226,21 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group05_Step05_CraftItem01_StepDescription",
       "en": "Craft {itemName}.",
-      "cz": "Craft {itemName}.",
+      "cz": "Vyrob {itemName}.",
       "source": "pre_existing",
       "original_cz": "Craft {itemName}."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group06_Step06_PlaceBuilding02_StepDescription",
       "en": "Place Tiana's Meal Stall in the Valley near her Palace.",
-      "cz": "Place Tiana's Meal Stall in the Valley near her Palace.",
+      "cz": "Umísti Tianin stánek s jídlem do Údolí poblíž jejího paláce.",
       "source": "pre_existing",
       "original_cz": "Place Tiana's Meal Stall in the Valley near her Palace."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group07_Step07_PurchaseItem01_StepDescription",
       "en": "Purchase the first meal from Tiana's Meal Stall.",
-      "cz": "Purchase the first meal from Tiana's Meal Stall.",
+      "cz": "Kup si první jídlo v Tianině stánku.",
       "source": "pre_existing",
       "original_cz": "Purchase the first meal from Tiana's Meal Stall."
     },
@@ -6254,7 +6254,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group08_Step08_TalkToCharacter02_StepDescription",
       "en": "Check back with {TargetNPC} about her Stall.",
-      "cz": "Check back with {TargetNPC} about her Stall.",
+      "cz": "Zastav se za {TargetNPC} a zeptej se, jak to jde s jejím stánkem.",
       "source": "pre_existing",
       "original_cz": "Check back with {TargetNPC} about her Stall."
     },
@@ -6289,14 +6289,14 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group10_Step11_VisitArea02_StepDescription",
       "en": "Head back into Tiana's Palace to check in on Tiana's progress.",
-      "cz": "Head back into Tiana's Palace to check in on Tiana's progress.",
+      "cz": "Vrať se do Tianina paláce a podívej se, jak jí jde práce od ruky.",
       "source": "pre_existing",
       "original_cz": "Head back into Tiana's Palace to check in on Tiana's progress."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group11_Step12_TalkToCharacter05_StepDescription",
       "en": "Talk to {TargetNPC}.",
-      "cz": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC}."
     },
@@ -6359,7 +6359,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group13_StepDescription",
       "en": "Craft the Outdoor Furnishings for Tiana.",
-      "cz": "Craft the Outdoor Furnishings for Tiana.",
+      "cz": "Vyrob pro Tianu venkovní vybavení.",
       "source": "pre_existing",
       "original_cz": "Craft the Outdoor Furnishings for Tiana."
     },
@@ -6380,7 +6380,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group14_Step15_Decorate03_StepDescription",
       "en": "Elegant Decorations.",
-      "cz": "Elegant Decorations.",
+      "cz": "Elegantní dekorace.",
       "source": "pre_existing",
       "original_cz": "Elegant Decorations."
     },
@@ -6394,14 +6394,14 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group15_Step16_VisitArea03_StepDescription",
       "en": "Head back inside Tiana's Palace.",
-      "cz": "Head back inside Tiana's Palace.",
+      "cz": "Vrať se do Tianina paláce.",
       "source": "pre_existing",
       "original_cz": "Head back inside Tiana's Palace."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_Group16_Step17_TalkToCharacter06_StepDescription",
       "en": "Talk to {TargetNPC}.",
-      "cz": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC}."
     },
@@ -6457,7 +6457,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_010_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -6487,42 +6487,42 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_DisplayName",
       "en": "Little Louis's Big Break",
-      "cz": "Little Louis's Big Break",
+      "cz": "Velká šance malého Louise",
       "source": "pre_existing",
       "original_cz": "Little Louis's Big Break"
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group01_Step01_FollowCharacter01_StepDescription",
       "en": "Follow Tiana into the Glade of Trust.",
-      "cz": "Follow Tiana into the Glade of Trust.",
+      "cz": "Následuj Tianu do Lokace důvěry.",
       "source": "pre_existing",
       "original_cz": "Follow Tiana into the Glade of Trust."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group01_Step01_FollowCharacter01_TalkToDescription",
       "en": "Talk to {TargetNPC} about Little Louis.",
-      "cz": "Talk to {TargetNPC} about Little Louis.",
+      "cz": "Promluv si s {TargetNPC} o malém Louisovi.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} about Little Louis."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group02_Step02_VisitArea01_StepDescription",
       "en": "Head inside the Giant Willow Tree to ask Mother Gothel about Little Louis.",
-      "cz": "Head inside the Giant Willow Tree to ask Mother Gothel about Little Louis.",
+      "cz": "Jdi do Obří vrby a zeptej se Matky Gothel na malého Louise.",
       "source": "pre_existing",
       "original_cz": "Head inside the Giant Willow Tree to ask Mother Gothel about Little Louis."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group02_StoryDescription",
       "en": "Tiana made friends with one of the crocs from the Glade of Trust, but he seems to have gone missing! Maybe Mother Gothel can shed some light on the situation...",
-      "cz": "Tiana made friends with one of the crocs from the Glade of Trust, but he seems to have gone missing! Maybe Mother Gothel can shed some light on the situation...",
+      "cz": "Tiana se spřátelila s jedním z krokodýlů z Lokace důvěry, ale zdá se, že se někam zatoulal! Možná by do toho Matka Gothel mohla vnést trochu světla...",
       "source": "pre_existing",
       "original_cz": "Tiana made friends with one of the crocs from the Glade of Trust, but he seems to have gone missing! Maybe Mother Gothel can shed some light on the situation..."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group03_Step03_TalkToCharacter01_StepDescription",
       "en": "Little Louis is caged?! Ask Mother Gothel why.",
-      "cz": "Little Louis is caged?! Ask Mother Gothel why.",
+      "cz": "Malý Louis je v kleci?! Zeptej se Matky Gothel, co se stalo.",
       "source": "pre_existing",
       "original_cz": "Little Louis is caged?! Ask Mother Gothel why."
     },
@@ -6557,14 +6557,14 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group04_StepDescription",
       "en": "Gather Materials for Mother Gothel's new garden.",
-      "cz": "Gather Materials for Mother Gothel's new garden.",
+      "cz": "Nasbírej materiály pro novou zahrádku Matky Gothel.",
       "source": "pre_existing",
       "original_cz": "Gather Materials for Mother Gothel's new garden."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group04_StoryDescription",
       "en": "Mother Gothel has imprisoned poor Little Louis for the crime of destroying her garden! If you make her a new one, maybe she'll be inclined to release the mischievous crocodile.",
-      "cz": "Mother Gothel has imprisoned poor Little Louis for the crime of destroying her garden! If you make her a new one, maybe she'll be inclined to release the mischievous crocodile.",
+      "cz": "Matka Gothel uvěznila chudáka malého Louise za to, že jí poničil zahradu! Když jí vytvoříš novou, možná bude ochotná toho nezbedného krokodýla propustit.",
       "source": "pre_existing",
       "original_cz": "Mother Gothel has imprisoned poor Little Louis for the crime of destroying her garden! If you make her a new one, maybe she'll be inclined to release the mischievous crocodile."
     },
@@ -6592,7 +6592,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group05_Step05_StepDescription",
       "en": "Replant the garden seeds.",
-      "cz": "Replant the garden seeds.",
+      "cz": "Znovu zasaď semínka do zahrady.",
       "source": "pre_existing",
       "original_cz": "Replant the garden seeds."
     },
@@ -6606,28 +6606,28 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group05_StepDescription",
       "en": "Rebuild Mother Gothel's Garden in the Glade of Trust.",
-      "cz": "Rebuild Mother Gothel's Garden in the Glade of Trust.",
+      "cz": "Znovu vybuduj zahradu Matky Gothel v Lokaci důvěry.",
       "source": "pre_existing",
       "original_cz": "Rebuild Mother Gothel's Garden in the Glade of Trust."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group06_Step07_TalkToCharacter02_StepDescription",
       "en": "See if {TargetNPC} likes her new garden enough to free Little Louis.",
-      "cz": "See if {TargetNPC} likes her new garden enough to free Little Louis.",
+      "cz": "Zjisti, jestli se {TargetNPC} nová zahrada líbí natolik, aby malého Louise osvobodila.",
       "source": "pre_existing",
       "original_cz": "See if {TargetNPC} likes her new garden enough to free Little Louis."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group07_Step08_Conditional01_StepDescription",
       "en": "Open the cage in Mother Gothel's House to free Little Louis.",
-      "cz": "Open the cage in Mother Gothel's House to free Little Louis.",
+      "cz": "Otevři klec v domě Matky Gothel a osvoboď malého Louise.",
       "source": "pre_existing",
       "original_cz": "Open the cage in Mother Gothel's House to free Little Louis."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group08_Step09_TalkToCharacter03_StepDescription",
       "en": "Little Louis ran for it! Talk to {TargetNPC} about the newly freed croc.",
-      "cz": "Little Louis ran for it! Talk to {TargetNPC} about the newly freed croc.",
+      "cz": "Malý Louis vzal nohy na ramena! Promluv si s {TargetNPC} o tom zachráněném krokodýlovi.",
       "source": "pre_existing",
       "original_cz": "Little Louis ran for it! Talk to {TargetNPC} about the newly freed croc."
     },
@@ -6683,7 +6683,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_Group10_Step11_CraftItem01_StepDescription",
       "en": "Craft a {itemName}.",
-      "cz": "Craft a {itemName}.",
+      "cz": "Vyrob {itemName}, jsi tak šikovná.",
       "source": "pre_existing",
       "original_cz": "Craft a {itemName}."
     },
@@ -6697,7 +6697,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_020_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -6727,7 +6727,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_DisplayName",
       "en": "Dreamlight Gastronomy",
-      "cz": "Dreamlight Gastronomy",
+      "cz": "Gastronomie Dreamlight",
       "source": "pre_existing",
       "original_cz": "Dreamlight Gastronomy"
     },
@@ -6776,56 +6776,56 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group02_Step02_VisitArea01_StepDescription",
       "en": "Go inside Remy's House.",
-      "cz": "Go inside Remy's House.",
+      "cz": "Jdi do Remyho domu.",
       "source": "pre_existing",
       "original_cz": "Go inside Remy's House."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group03_Step03_TalkToCharacter06_StepDescription",
       "en": "Talk to {TargetNPC}.",
-      "cz": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC}."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group04_Step04_RemoveBlocker01_StepDescription",
       "en": "Chop and gather Potatoes and Corn.",
-      "cz": "Chop and gather Potatoes and Corn.",
+      "cz": "Nakrájej a nasbírej brambory a kukuřici.",
       "source": "pre_existing",
       "original_cz": "Chop and gather Potatoes and Corn."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group04_Step05_Possess01_StepDescription",
       "en": "Wash and collect the Herbs.",
-      "cz": "Wash and collect the Herbs.",
+      "cz": "Omyj a nasbírej bylinky.",
       "source": "pre_existing",
       "original_cz": "Wash and collect the Herbs."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group04_Step06_CatchFish01_StepDescription",
       "en": "Crab.",
-      "cz": "Crab.",
+      "cz": "Krab.",
       "source": "pre_existing",
       "original_cz": "Crab."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group04_Step06_CatchFish02_StepDescription",
       "en": "Shrimp.",
-      "cz": "Shrimp.",
+      "cz": "Kreveta.",
       "source": "pre_existing",
       "original_cz": "Shrimp."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group04_Step06_CatchFish03_StepDescription",
       "en": "Lobster.",
-      "cz": "Lobster.",
+      "cz": "Humr.",
       "source": "pre_existing",
       "original_cz": "Lobster."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group04_Step06_StepDescription",
       "en": "Catch Seafood for the Boil.",
-      "cz": "Catch Seafood for the Boil.",
+      "cz": "Nalov mořské plody na hostinu.",
       "source": "pre_existing",
       "original_cz": "Catch Seafood for the Boil."
     },
@@ -6846,7 +6846,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group05_Step07_VisitArea02_StepDescription",
       "en": "Return to Remy's House.",
-      "cz": "Return to Remy's House.",
+      "cz": "Vrať se do Remyho domu.",
       "source": "pre_existing",
       "original_cz": "Return to Remy's House."
     },
@@ -6860,7 +6860,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group06_Step08_BringItem02_StepDescription",
       "en": "Clean {itemName}.",
-      "cz": "Clean {itemName}.",
+      "cz": "Očisti {itemName}.",
       "source": "pre_existing",
       "original_cz": "Clean {itemName}."
     },
@@ -6888,7 +6888,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group06_Step08_ReadyDescription",
       "en": "Bring the Seafood Boil Ingredients to Tiana.",
-      "cz": "Bring the Seafood Boil Ingredients to Tiana.",
+      "cz": "Přines ingredience na vařené mořské plody Tianě.",
       "source": "pre_existing",
       "original_cz": "Bring the Seafood Boil Ingredients to Tiana."
     },
@@ -6902,14 +6902,14 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group07_Step09_EatMeal01_StepDescription",
       "en": "Consume the Seafood Boil from your Inventory.",
-      "cz": "Consume the Seafood Boil from your Inventory.",
+      "cz": "Sněz ty vařené plody moře ze svého inventáře.",
       "source": "pre_existing",
       "original_cz": "Consume the Seafood Boil from your Inventory."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group08_Step10_TalkToCharacter07_StepDescription",
       "en": "Talk with {TargetNPC}.",
-      "cz": "Talk with {TargetNPC}.",
+      "cz": "Promluv si s {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Talk with {TargetNPC}."
     },
@@ -6958,21 +6958,21 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group10_Step12_CraftItem01_StepDescription",
       "en": "Craft a {itemName}.",
-      "cz": "Craft a {itemName}.",
+      "cz": "Vyrob {itemName}, jsi tak šikovná.",
       "source": "pre_existing",
       "original_cz": "Craft a {itemName}."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group11_Step13_VisitArea03_StepDescription",
       "en": "Return to Remy's House.",
-      "cz": "Return to Remy's House.",
+      "cz": "Vrať se do Remyho domu.",
       "source": "pre_existing",
       "original_cz": "Return to Remy's House."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group12_Step14_ReadyDescription",
       "en": "Bring the {itemName} to {TargetNPC}.",
-      "cz": "Bring the {itemName} to {TargetNPC}.",
+      "cz": "Dones {itemName} postavě {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Bring the {itemName} to {TargetNPC}."
     },
@@ -6986,42 +6986,42 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group13_Step15_TakePicture01_StepDescription",
       "en": "Take a picture of everyone with their meals.",
-      "cz": "Take a picture of everyone with their meals.",
+      "cz": "Vyfoť si všechny s jejich jídlem.",
       "source": "pre_existing",
       "original_cz": "Take a picture of everyone with their meals."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group15_Step17_EatMeal02_StepDescription",
       "en": "Mike's Okra Soup",
-      "cz": "Mike's Okra Soup",
+      "cz": "Mikeova polévka z okry",
       "source": "pre_existing",
       "original_cz": "Mike's Okra Soup"
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group15_Step17_EatMeal03_StepDescription",
       "en": "Anna's Fish Creole",
-      "cz": "Anna's Fish Creole",
+      "cz": "Annino rybí Creole",
       "source": "pre_existing",
       "original_cz": "Anna's Fish Creole"
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group15_Step17_EatMeal04_StepDescription",
       "en": "Kristoff's Beignets",
-      "cz": "Kristoff's Beignets",
+      "cz": "Kristoffovy beignety",
       "source": "pre_existing",
       "original_cz": "Kristoff's Beignets"
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group15_Step17_StepDescription",
       "en": "Pick up the meals from the table and have a taste of everyone's meal.",
-      "cz": "Pick up the meals from the table and have a taste of everyone's meal.",
+      "cz": "Seber jídla ze stolu a od každého trochu ochutnej.",
       "source": "pre_existing",
       "original_cz": "Pick up the meals from the table and have a taste of everyone's meal."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group15_Step18_Listen01_StepDescription",
       "en": "Listen to Remy and Tiana react to the contestants' meals.",
-      "cz": "Listen to Remy and Tiana react to the contestants' meals.",
+      "cz": "Poslechni si, jak Remy a Tiana hodnotí jídla soutěžících.",
       "source": "pre_existing",
       "original_cz": "Listen to Remy and Tiana react to the contestants' meals."
     },
@@ -7063,77 +7063,77 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group17_Step20_TalkToCharacter12_StepDescription",
       "en": "Talk to {TargetNPC} about the contestants' meals.",
-      "cz": "Talk to {TargetNPC} about the contestants' meals.",
+      "cz": "Promluv si s {TargetNPC} o jídlech soutěžících.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} about the contestants' meals."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group18_Step21_TalkToCharacter13_StepDescription",
       "en": "Talk to {TargetNPC} about her winning Fish Creole.",
-      "cz": "Talk to {TargetNPC} about her winning Fish Creole.",
+      "cz": "Promluv si s {TargetNPC} o jejím vítězném rybím Creole.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} about her winning Fish Creole."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group19_Step22_Decorate01_StepDescription",
       "en": "Place {itemName} outside of Tiana's Palace.",
-      "cz": "Place {itemName} outside of Tiana's Palace.",
+      "cz": "Umísti {itemName} ven před Tianin palác.",
       "source": "pre_existing",
       "original_cz": "Place {itemName} outside of Tiana's Palace."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group20_Step23_Listen02_StepDescription",
       "en": "Head near Tiana's Palace to listen to her congratulate Anna.",
-      "cz": "Head near Tiana's Palace to listen to her congratulate Anna.",
+      "cz": "Běž k Tianinu paláci a poslechni si, jak gratuluje Anně.",
       "source": "pre_existing",
       "original_cz": "Head near Tiana's Palace to listen to her congratulate Anna."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group21_Step24_TalkToCharacter14_StepDescription",
       "en": "Talk to {TargetNPC} about his winning Okra Soup.",
-      "cz": "Talk to {TargetNPC} about his winning Okra Soup.",
+      "cz": "Promluv si s {TargetNPC} o jeho vítězné polévce z okry.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} about his winning Okra Soup."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group22_Step25_Decorate02_StepDescription",
       "en": "Place {itemName} outside of Tiana's Palace.",
-      "cz": "Place {itemName} outside of Tiana's Palace.",
+      "cz": "Umísti {itemName} ven před Tianin palác.",
       "source": "pre_existing",
       "original_cz": "Place {itemName} outside of Tiana's Palace."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group23_Step26_Listen03_StepDescription",
       "en": "Head near Tiana's Palace to listen to her congratulate Mike.",
-      "cz": "Head near Tiana's Palace to listen to her congratulate Mike.",
+      "cz": "Běž k Tianinu paláci a poslechni si, jak gratuluje Mikeovi.",
       "source": "pre_existing",
       "original_cz": "Head near Tiana's Palace to listen to her congratulate Mike."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group24_Step27_TalkToCharacter15_StepDescription",
       "en": "Talk to {TargetNPC} about his winning Beignets.",
-      "cz": "Talk to {TargetNPC} about his winning Beignets.",
+      "cz": "Promluv si s {TargetNPC} o jeho vítězných beignetech.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} about his winning Beignets."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group25_Step28_Decorate03_StepDescription",
       "en": "Place {itemName} near Tiana's Palace.",
-      "cz": "Place {itemName} near Tiana's Palace.",
+      "cz": "Umísti {itemName} poblíž Tianina paláce.",
       "source": "pre_existing",
       "original_cz": "Place {itemName} near Tiana's Palace."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_Group26_Step29_Listen04_StepDescription",
       "en": "Head near Tiana's Palace to listen to her congratulate Kristoff.",
-      "cz": "Head near Tiana's Palace to listen to her congratulate Kristoff.",
+      "cz": "Běž k Tianinu paláci a poslechni si, jak gratuluje Kristoffovi.",
       "source": "pre_existing",
       "original_cz": "Head near Tiana's Palace to listen to her congratulate Kristoff."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_030_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -7170,7 +7170,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group01_Step01_TalkToCharacter01_StepDescription",
       "en": "Ask {TargetNPC} about a Parade Float Mask.",
-      "cz": "Ask {TargetNPC} about a Parade Float Mask.",
+      "cz": "Zeptej se {TargetNPC} na masku na alegorický vůz.",
       "source": "pre_existing",
       "original_cz": "Ask {TargetNPC} about a Parade Float Mask."
     },
@@ -7219,14 +7219,14 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group03_Step03_CraftItem01_StepDescription",
       "en": "Craft a {itemName}.",
-      "cz": "Craft a {itemName}.",
+      "cz": "Vyrob {itemName}, jsi tak šikovná.",
       "source": "pre_existing",
       "original_cz": "Craft a {itemName}."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group04_Step04_TalkToCharacter02_StepDescription",
       "en": "Return to {TargetNPC} with the New Orleans Parade Arch.",
-      "cz": "Return to {TargetNPC} with the New Orleans Parade Arch.",
+      "cz": "Vrať se k {TargetNPC} s přehlídkovým obloukem z New Orleans.",
       "source": "pre_existing",
       "original_cz": "Return to {TargetNPC} with the New Orleans Parade Arch."
     },
@@ -7240,7 +7240,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group05_Step05_FollowCharacter01_TalkToDescription",
       "en": "Check in with {TargetNPC}.",
-      "cz": "Check in with {TargetNPC}.",
+      "cz": "Zastav se za postavou {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Check in with {TargetNPC}."
     },
@@ -7261,7 +7261,7 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group06_Step06_DressUp02_StepDescription",
       "en": "Quirky or Bold clothes.",
-      "cz": "Quirky or Bold clothes.",
+      "cz": "Neotřelé nebo odvážné oblečení.",
       "source": "pre_existing",
       "original_cz": "Quirky or Bold clothes."
     },
@@ -7282,63 +7282,63 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group07_Step08_VisitArea01_StepDescription",
       "en": "Go to the Arch on the Beach near Skull Rock to start the parade with Tiana.",
-      "cz": "Go to the Arch on the Beach near Skull Rock to start the parade with Tiana.",
+      "cz": "Běž k oblouku na pláži u Lebkové skály a zahaj s Tianou průvod.",
       "source": "pre_existing",
       "original_cz": "Go to the Arch on the Beach near Skull Rock to start the parade with Tiana."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group08_Step09_FollowCharacter02_StepDescription",
       "en": "Follow Tiana as she leads the New Orleans Parade.",
-      "cz": "Follow Tiana as she leads the New Orleans Parade.",
+      "cz": "Následuj Tianu, zatímco vede průvod v duchu New Orleans.",
       "source": "pre_existing",
       "original_cz": "Follow Tiana as she leads the New Orleans Parade."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group09_Step11_Possess05_StepDescription",
       "en": "Quick — collect the Parade Throws!",
-      "cz": "Quick — collect the Parade Throws!",
+      "cz": "Rychle – posbírej dárky z průvodu!",
       "source": "pre_existing",
       "original_cz": "Quick — collect the Parade Throws!"
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group10_Step13_FollowCharacter03_StepDescription",
       "en": "Follow Tiana as she leads the Parade through the Plaza.",
-      "cz": "Follow Tiana as she leads the Parade through the Plaza.",
+      "cz": "Následuj Tianu, jak vede průvod přes Plaza.",
       "source": "pre_existing",
       "original_cz": "Follow Tiana as she leads the Parade through the Plaza."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group11_Step15_Possess06_StepDescription",
       "en": "Collect the Parade Throws in the Plaza.",
-      "cz": "Collect the Parade Throws in the Plaza.",
+      "cz": "Posbírej dárky z průvodu na Plaza.",
       "source": "pre_existing",
       "original_cz": "Collect the Parade Throws in the Plaza."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group12_Step17_FollowCharacter04_StepDescription",
       "en": "Follow Tiana as she leads the Parade through the Peaceful Meadow.",
-      "cz": "Follow Tiana as she leads the Parade through the Peaceful Meadow.",
+      "cz": "Následuj Tianu, jak vede průvod přes Poklidnou louku.",
       "source": "pre_existing",
       "original_cz": "Follow Tiana as she leads the Parade through the Peaceful Meadow."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group13_Step19_Possess07_StepDescription",
       "en": "Collect the throws in the Peaceful Meadow.",
-      "cz": "Collect the throws in the Peaceful Meadow.",
+      "cz": "Posbírej dárky na Poklidné louce.",
       "source": "pre_existing",
       "original_cz": "Collect the throws in the Peaceful Meadow."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group14_Step21_FollowCharacter05_StepDescription",
       "en": "Follow Tiana back to where the parade started.",
-      "cz": "Follow Tiana back to where the parade started.",
+      "cz": "Následuj Tianu zpátky tam, kde průvod začal.",
       "source": "pre_existing",
       "original_cz": "Follow Tiana back to where the parade started."
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group15_Step23_ReadyDescription",
       "en": "Bring the Parade Throws to {TargetNPC}.",
-      "cz": "Bring the Parade Throws to {TargetNPC}.",
+      "cz": "Přines dárky z průvodu postavě {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Bring the Parade Throws to {TargetNPC}."
     },
@@ -7366,14 +7366,14 @@
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_Group17_Step25_Party01_StepDescription",
       "en": "Have fun!",
-      "cz": "Have fun!",
+      "cz": "Dobře se bav!",
       "source": "pre_existing",
       "original_cz": "Have fun!"
     },
     {
       "key": "Village!PrincessFrog!Tiana!VLG_Tian_040_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }

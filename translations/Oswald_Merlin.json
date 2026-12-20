@@ -413,7 +413,7 @@
     {
       "key": "Player_005_choice_000_f",
       "en": "Scrooge McDuck?",
-      "cz": "Scrooge McDuck?",
+      "cz": "Držgrešle?",
       "source": "pre_existing",
       "original_cz": "Scrooge McDuck?"
     },
@@ -849,9 +849,33 @@
       "original_cz": "Tohle kouzlo není nebezpečné, že ne?"
     },
     {
+      "key": "Player_000_choice_003_f",
+      "en": "If only I could swim like a mermaid.",
+      "cz": "Kdybych tak mohl plavat jako mořská panna.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_003_m",
+      "en": "If only I could swim like a merman.",
+      "cz": "Kdybych tak mohl plavat jako mořský muž.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_004_f",
+      "en": "If only I could swim like a mermaid here.",
+      "cz": "Kdybych tu tak mohl plavat jako mořská panna.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_004_m",
+      "en": "If only I could swim like a merman here.",
+      "cz": "Kdybych tu tak mohl plavat jako mořský muž.",
+      "source": "our_translation"
+    },
+    {
       "key": "Player_000_choice_002_f",
-      "en": "If only I could swim like a mermaid...",
-      "cz": "Kdybych tak uměla plavat jako mořská panna...",
+      "en": "If only I could fly like a bird.",
+      "cz": "Kdybych tak mohl létat jako pták.",
       "source": "pre_existing",
       "original_cz": "Kdybych tak uměla plavat jako mořská panna..."
     },
@@ -938,6 +962,12 @@
       "cz": "No, ehm... zasahování do času má vždycky svá nebezpečí. Ale co se týče těchto věcí, kouzlo by mělo být docela bezpečné.",
       "source": "pre_existing",
       "original_cz": "No, ehm... zasahování do času má vždycky svá nebezpečí. Ale co se týče těchto věcí, kouzlo by mělo být docela bezpečné."
+    },
+    {
+      "key": "Merlin_008_f",
+      "en": "Unfortunately, not every place can be like the Keepsake Sea!",
+      "cz": "Bohužel ne každé místo může být jako Keepsake Sea!",
+      "source": "our_translation"
     },
     {
       "key": "Merlin_012_f",

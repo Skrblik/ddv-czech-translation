@@ -17,7 +17,7 @@
     {
       "key": "Secret!Mickey!Goofy!010_Secret_Goof__Group02_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do I need?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do I need?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co potřebuju?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do I need?"
     },
@@ -30,14 +30,14 @@
     {
       "key": "Secret!Mickey!Goofy!010_Secret_Goof__Group03_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What should I do next?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What should I do next?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co mám dělat dál?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What should I do next?"
     },
     {
       "key": "Secret!Mickey!Goofy!010_Secret_Goof__Group04_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What should I do now?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What should I do now?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co mám dělat teď?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What should I do now?"
     }
@@ -1770,266 +1770,266 @@
     {
       "key": "Goofy_006_f",
       "en": "Gawrsh, it's somebody new!",
-      "cz": "Gawrsh, it's somebody new!",
+      "cz": "Teda, někdo nový!",
       "source": "pre_existing",
       "original_cz": "Gawrsh, it's somebody new!"
     },
     {
       "key": "Goofy_007_f",
       "en": "Say... you're not the scary kind of stranger, are ya? You're just a friend I haven't met yet, right?",
-      "cz": "Say... you're not the scary kind of stranger, are ya? You're just a friend I haven't met yet, right?",
+      "cz": "Řekni... nejsi ten strašidelný typ cizince, že ne? Jsi jen kamarád, kterého jsem ještě nepotkal, že jo?",
       "source": "pre_existing",
       "original_cz": "Say... you're not the scary kind of stranger, are ya? You're just a friend I haven't met yet, right?"
     },
     {
       "key": "Player_000_choice_000_f",
       "en": "Of course I'm a friend!",
-      "cz": "Of course I'm a friend!",
+      "cz": "Samozřejmě, že jsem kamarád!",
       "source": "pre_existing",
       "original_cz": "Of course I'm a friend!"
     },
     {
       "key": "Player_000_choice_001_f",
       "en": "I guess I can be a little scary.",
-      "cz": "I guess I can be a little scary.",
+      "cz": "Asi umím být trochu strašidelný.",
       "source": "pre_existing",
       "original_cz": "I guess I can be a little scary."
     },
     {
       "key": "Player_000_choice_002_f",
       "en": "I'm here to help. Are you okay?",
-      "cz": "I'm here to help. Are you okay?",
+      "cz": "Jsem tu, abych pomohl. Jsi v pořádku?",
       "source": "pre_existing",
       "original_cz": "I'm here to help. Are you okay?"
     },
     {
       "key": "Goofy_008_f",
       "en": "Phew! That's reassurin'. It's been a real long time since I've seen anybody else.",
-      "cz": "Phew! That's reassurin'. It's been a real long time since I've seen anybody else.",
+      "cz": "Uf! To mě uklidnilo. Už je to vážně dlouho, co jsem viděl někoho jiného.",
       "source": "pre_existing",
       "original_cz": "Phew! That's reassurin'. It's been a real long time since I've seen anybody else."
     },
     {
       "key": "Goofy_001_f",
       "en": "Thanks, {PlayerName}! Here, let me see...",
-      "cz": "Thanks, {PlayerName}! Here, let me see...",
+      "cz": "Díky, {PlayerName}! Tak schválně, ukaž...",
       "source": "pre_existing",
       "original_cz": "Thanks, {PlayerName}! Here, let me see..."
     },
     {
       "key": "Goofy_015_f",
       "en": "Aw, it was just jammed up with seaweed. But it's all fixed now!",
-      "cz": "Aw, it was just jammed up with seaweed. But it's all fixed now!",
+      "cz": "Ále, byla jenom ucpaná řasami. Ale už je to spravené!",
       "source": "pre_existing",
       "original_cz": "Aw, it was just jammed up with seaweed. But it's all fixed now!"
     },
     {
       "key": "Goofy_000_f",
       "en": "Tell ya what, now that I have my Lucky Fishing Rod back, I'll give ya this one I found after the Forgetting so we can fish together.",
-      "cz": "Tell ya what, now that I have my Lucky Fishing Rod back, I'll give ya this one I found after the Forgetting so we can fish together.",
+      "cz": "Víš co, teď když mám svůj Šťastný rybářský prut zpátky, dám ti tenhle, co jsem našel po Zapomnění, abychom mohli rybařit spolu.",
       "source": "pre_existing",
       "original_cz": "Tell ya what, now that I have my Lucky Fishing Rod back, I'll give ya this one I found after the Forgetting so we can fish together."
     },
     {
       "key": "Goofy_002_f",
       "en": "I think it belonged to our old Ruler... Hey, look! It seems to like you!",
-      "cz": "I think it belonged to our old Ruler... Hey, look! It seems to like you!",
+      "cz": "Myslím, že patřil našemu starému Vládci... Hele, koukej! Vypadá to, že tě má rád!",
       "source": "pre_existing",
       "original_cz": "I think it belonged to our old Ruler... Hey, look! It seems to like you!"
     },
     {
       "key": "Player_000_choice_003_f",
       "en": "Because I'm so magical!",
-      "cz": "Because I'm so magical!",
+      "cz": "Protože jsem tak kouzelný!",
       "source": "pre_existing",
       "original_cz": "Because I'm so magical!"
     },
     {
       "key": "Player_000_choice_004_f",
       "en": "Because I'm great at fishing.",
-      "cz": "Because I'm great at fishing.",
+      "cz": "Protože mi jde skvěle rybaření.",
       "source": "pre_existing",
       "original_cz": "Because I'm great at fishing."
     },
     {
       "key": "Player_000_choice_005_f",
       "en": "That's weird. I'm not special.",
-      "cz": "That's weird. I'm not special.",
+      "cz": "To je divné. Nejsem ničím výjimečný.",
       "source": "pre_existing",
       "original_cz": "That's weird. I'm not special."
     },
     {
       "key": "Goofy_009_f",
       "en": "I've been waitin' for somebody to come along ever since the sky got dark and the Night Thorns crept in.",
-      "cz": "I've been waitin' for somebody to come along ever since the sky got dark and the Night Thorns crept in.",
+      "cz": "Čekal jsem, až se někdo objeví, už od té doby, co obloha ztemněla a připlížilo se Noční trní.",
       "source": "pre_existing",
       "original_cz": "I've been waitin' for somebody to come along ever since the sky got dark and the Night Thorns crept in."
     },
     {
       "key": "Goofy_021_f",
       "en": "But now you're here!",
-      "cz": "But now you're here!",
+      "cz": "Ale teď jsi tady ty!",
       "source": "pre_existing",
       "original_cz": "But now you're here!"
     },
     {
       "key": "Goofy_011_f",
       "en": "We're gonna be good pals; I just know it. Uh, if that ain't too forward, a-hyuck!",
-      "cz": "We're gonna be good pals; I just know it. Uh, if that ain't too forward, a-hyuck!",
+      "cz": "Budeme skvělí parťáci, to prostě vím. Eh, jestli to není moc troufalé, hyuk!",
       "source": "pre_existing",
       "original_cz": "We're gonna be good pals; I just know it. Uh, if that ain't too forward, a-hyuck!"
     },
     {
       "key": "Goofy_012_f",
       "en": "Gee, there's so much I wanna show ya...",
-      "cz": "Gee, there's so much I wanna show ya...",
+      "cz": "Páni, je toho tolik, co ti chci ukázat...",
       "source": "pre_existing",
       "original_cz": "Gee, there's so much I wanna show ya..."
     },
     {
       "key": "Goofy_013_f",
       "en": "There's my Stall... we'll have to clean it up, though. And we can go fishin'... 'course I have to find my lucky Fishing Rod...",
-      "cz": "There's my Stall... we'll have to clean it up, though. And we can go fishin'... 'course I have to find my lucky Fishing Rod...",
+      "cz": "Támhle je můj stánek... budeme ho ale muset trochu poklidit. A taky můžeme vyrazit na ryby... teda až najdu svůj šťastný rybářský prut...",
       "source": "pre_existing",
       "original_cz": "There's my Stall... we'll have to clean it up, though. And we can go fishin'... 'course I have to find my lucky Fishing Rod..."
     },
     {
       "key": "Goofy_003_f",
       "en": "Slow down, Goofy... I think I already found your Fishing Rod!",
-      "cz": "Slow down, Goofy... I think I already found your Fishing Rod!",
+      "cz": "Zpomal, Goofy... myslím, že tvůj rybářský prut už jsem našel!",
       "source": "pre_existing",
       "original_cz": "Slow down, Goofy... I think I already found your Fishing Rod!"
     },
     {
       "key": "Goofy_014_f",
       "en": "Only one problem... It seems to be broken.",
-      "cz": "Only one problem... It seems to be broken.",
+      "cz": "Má to jen jeden háček... vypadá to, že je rozbitý.",
       "source": "pre_existing",
       "original_cz": "Only one problem... It seems to be broken."
     },
     {
       "key": "Goofy_016_f",
       "en": "That must be it! You do seem pretty magical.",
-      "cz": "That must be it! You do seem pretty magical.",
+      "cz": "To bude ono! Vypadáš vážně kouzelně.",
       "source": "pre_existing",
       "original_cz": "That must be it! You do seem pretty magical."
     },
     {
       "key": "Goofy_024_f",
       "en": "Well, here you go. It's all yours.",
-      "cz": "Well, here you go. It's all yours.",
+      "cz": "No, tak tady ho máš. Je tvůj.",
       "source": "pre_existing",
       "original_cz": "Well, here you go. It's all yours."
     },
     {
       "key": "Goofy_004_f",
       "en": "And here's a groovy hat so you can look like a real angler!",
-      "cz": "And here's a groovy hat so you can look like a real angler!",
+      "cz": "A tady máš parádní klobouk, ať vypadáš jako opravdový rybář!",
       "source": "pre_existing",
       "original_cz": "And here's a groovy hat so you can look like a real angler!"
     },
     {
       "key": "Goofy_025_f",
       "en": "Whaddaya think of the hat? Pretty spiffy, huh?",
-      "cz": "Whaddaya think of the hat? Pretty spiffy, huh?",
+      "cz": "Co na ten klobouk říkáš? Sekne ti, co?",
       "source": "pre_existing",
       "original_cz": "Whaddaya think of the hat? Pretty spiffy, huh?"
     },
     {
       "key": "Player_001_choice_000_f",
       "en": "It's so stylish!",
-      "cz": "It's so stylish!",
+      "cz": "Je hrozně stylový!",
       "source": "pre_existing",
       "original_cz": "It's so stylish!"
     },
     {
       "key": "Player_001_choice_001_f",
       "en": "It's nice.",
-      "cz": "It's nice.",
+      "cz": "Je pěkný.",
       "source": "pre_existing",
       "original_cz": "It's nice."
     },
     {
       "key": "Player_001_choice_002_f",
       "en": "It's a bit... goofy.",
-      "cz": "It's a bit... goofy.",
+      "cz": "Je trochu... praštěný.",
       "source": "pre_existing",
       "original_cz": "It's a bit... goofy."
     },
     {
       "key": "Goofy_026_f",
       "en": "It sure is. Say, maybe I could start my own line of \"Goofwear\"...",
-      "cz": "It sure is. Say, maybe I could start my own line of \"Goofwear\"...",
+      "cz": "To si piš! Hele, možná bych mohl založit vlastní značku „Goofwear“...",
       "source": "pre_existing",
       "original_cz": "It sure is. Say, maybe I could start my own line of \"Goofwear\"..."
     },
     {
       "key": "Goofy_027_f",
       "en": "I could give Uncle Scrooge some competition. A-hyuck!",
-      "cz": "I could give Uncle Scrooge some competition. A-hyuck!",
+      "cz": "Mohl bych strýčkovi Držgrošovi trochu konkurovat. A-hyuk!",
       "source": "pre_existing",
       "original_cz": "I could give Uncle Scrooge some competition. A-hyuck!"
     },
     {
       "key": "Goofy_005_f",
       "en": "All righty, let me show ya how to use your new Fishing Rod.",
-      "cz": "All righty, let me show ya how to use your new Fishing Rod.",
+      "cz": "Tak jo, ukážu ti, jak ten nový rybářský prut používat.",
       "source": "pre_existing",
       "original_cz": "All righty, let me show ya how to use your new Fishing Rod."
     },
     {
       "key": "Goofy_028_f",
       "en": "Aw shucks, glad ya like it!",
-      "cz": "Aw shucks, glad ya like it!",
+      "cz": "Ale jdi, jsem rád, že se ti líbí!",
       "source": "pre_existing",
       "original_cz": "Aw shucks, glad ya like it!"
     },
     {
       "key": "Goofy_029_f",
       "en": "A-hyuk! That's what's so great about it!",
-      "cz": "A-hyuk! That's what's so great about it!",
+      "cz": "A-hyuk! Právě proto je tak skvělý!",
       "source": "pre_existing",
       "original_cz": "A-hyuk! That's what's so great about it!"
     },
     {
       "key": "Goofy_017_f",
       "en": "Oh boy! I've been waitin' for a fishing buddy!",
-      "cz": "Oh boy! I've been waitin' for a fishing buddy!",
+      "cz": "Páni! Už dlouho jsem čekal na parťáka na ryby!",
       "source": "pre_existing",
       "original_cz": "Oh boy! I've been waitin' for a fishing buddy!"
     },
     {
       "key": "Goofy_023_f",
       "en": "Gawrsh, you seem pretty special to me.",
-      "cz": "Gawrsh, you seem pretty special to me.",
+      "cz": "Týjo, mně připadáš vážně výjimečný.",
       "source": "pre_existing",
       "original_cz": "Gawrsh, you seem pretty special to me."
     },
     {
       "key": "Goofy_018_f",
       "en": "Aw, you sure don't seem scary to me compared to the Valley since the sky went dark...",
-      "cz": "Aw, you sure don't seem scary to me compared to the Valley since the sky went dark...",
+      "cz": "Ale, ty mi rozhodně nepřipadáš strašidelný ve srovnání s tím, jaké je Údolí od té doby, co obloha ztemněla...",
       "source": "pre_existing",
       "original_cz": "Aw, you sure don't seem scary to me compared to the Valley since the sky went dark..."
     },
     {
       "key": "Goofy_019_f",
       "en": "...and the Night Thorns crept in. It's felt more like a nightmare than a dream.",
-      "cz": "...and the Night Thorns crept in. It's felt more like a nightmare than a dream.",
+      "cz": "...a rozrostlo se Noční trní. Je to spíš jako noční můra než sen.",
       "source": "pre_existing",
       "original_cz": "...and the Night Thorns crept in. It's felt more like a nightmare than a dream."
     },
     {
       "key": "Goofy_020_f",
       "en": "See, I was alone here for... well, longer than I can remember.",
-      "cz": "See, I was alone here for... well, longer than I can remember.",
+      "cz": "Víš, byl jsem tu sám... no, déle, než si pamatuju.",
       "source": "pre_existing",
       "original_cz": "See, I was alone here for... well, longer than I can remember."
     },
     {
       "key": "Goofy_022_f",
       "en": "Sure I am. But it got a little scary when the sky went dark and a bunch of my friends left.",
-      "cz": "Sure I am. But it got a little scary when the sky went dark and a bunch of my friends left.",
+      "cz": "To si piš. Ale začalo to být trochu strašidelné, když obloha ztemněla a spousta mých kamarádů odešla.",
       "source": "pre_existing",
       "original_cz": "Sure I am. But it got a little scary when the sky went dark and a bunch of my friends left."
     }
@@ -4943,14 +4943,14 @@
     {
       "key": "Secret!Mickey!Goofy!SEC_Goof_010_Group05_Step05_TalkToCharacter01_StepDescription",
       "en": "Talk to Goofy.",
-      "cz": "Talk to Goofy.",
+      "cz": "Promluv si s Goofym.",
       "source": "pre_existing",
       "original_cz": "Talk to Goofy."
     },
     {
       "key": "Secret!Mickey!Goofy!SEC_Goof_010_Group06_Step06_TalkToCharacter02_StepDescription",
       "en": "Talk to Goofy.",
-      "cz": "Talk to Goofy.",
+      "cz": "Promluv si s Goofym.",
       "source": "pre_existing",
       "original_cz": "Talk to Goofy."
     }
@@ -4980,21 +4980,21 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_010_DisplayName",
       "en": "A Warm Welcome",
-      "cz": "A Warm Welcome",
+      "cz": "Vřelé přivítání",
       "source": "pre_existing",
       "original_cz": "A Warm Welcome"
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_010_Group01_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do I need to find?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do I need to find?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co musím najít?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do I need to find?"
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_010_Group01_Step01_Possess01_StepDescription",
       "en": "<ActivityItem>Basil</ActivityItem>.",
-      "cz": "<ActivityItem>Basil</ActivityItem>.",
+      "cz": "<ActivityItem>Bazalka</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Basil</ActivityItem>."
     },
@@ -5022,14 +5022,14 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_010_Group02_Step02_TalkToCharacter01_StepDescription",
       "en": "Talk to Goofy.",
-      "cz": "Talk to Goofy.",
+      "cz": "Promluv si s Goofym.",
       "source": "pre_existing",
       "original_cz": "Talk to Goofy."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_010_Group03_Step03_CookMeal01_StepDescription",
       "en": "Cook a meal using <ActivityItem>Basil</ActivityItem> or <ActivityItem>Oregano</ActivityItem>.",
-      "cz": "Cook a meal using <ActivityItem>Basil</ActivityItem> or <ActivityItem>Oregano</ActivityItem>.",
+      "cz": "Uvař jídlo s použitím <ActivityItem>bazalky</ActivityItem> nebo <ActivityItem>oregana</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Cook a meal using <ActivityItem>Basil</ActivityItem> or <ActivityItem>Oregano</ActivityItem>."
     },
@@ -5043,7 +5043,7 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_010_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -5059,7 +5059,7 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Choice1_CompletedRequestDescription",
       "en": "Return to Goofy to show him your photos!",
-      "cz": "Return to Goofy to show him your photos!",
+      "cz": "Vrať se za Goofym a ukaž mu své fotky!",
       "source": "pre_existing",
       "original_cz": "Return to Goofy to show him your photos!"
     },
@@ -5087,35 +5087,35 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_DisplayName",
       "en": "Photographic Memory",
-      "cz": "Photographic Memory",
+      "cz": "Fotografická paměť",
       "source": "pre_existing",
       "original_cz": "Photographic Memory"
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group01_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do I need to do?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do I need to do?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Copak je potřeba udělat, má milá?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do I need to do?"
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group01_Step01_TakePicture01_StepDescription",
       "en": "<ActivityItem>Apple Tree</ActivityItem>.",
-      "cz": "<ActivityItem>Apple Tree</ActivityItem>.",
+      "cz": "<ActivityItem>Jabloň</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Apple Tree</ActivityItem>."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group01_Step01_TakePicture04_StepDescription",
       "en": "<ActivityItem>Raspberry Bush</ActivityItem>.",
-      "cz": "<ActivityItem>Raspberry Bush</ActivityItem>.",
+      "cz": "<ActivityItem>Keř maliníku</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Raspberry Bush</ActivityItem>."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group01_Step01_TakePicture05_StepDescription",
       "en": "<ActivityItem>Banana Tree</ActivityItem>.",
-      "cz": "<ActivityItem>Banana Tree</ActivityItem>.",
+      "cz": "<ActivityItem>Banánovník</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Banana Tree</ActivityItem>."
     },
@@ -5136,21 +5136,21 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group02_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do I need to do?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do I need to do?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Copak je potřeba udělat, má milá?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do I need to do?"
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group02_Step02_TakePicture02_StepDescription",
       "en": "Squirrel.",
-      "cz": "Squirrel.",
+      "cz": "Veverka.",
       "source": "pre_existing",
       "original_cz": "Squirrel."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group02_Step02_TakePicture06_StepDescription",
       "en": "Rabbit.",
-      "cz": "Rabbit.",
+      "cz": "Králík.",
       "source": "pre_existing",
       "original_cz": "Rabbit."
     },
@@ -5164,28 +5164,28 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group03_Step03_TakePicture03_StepDescription",
       "en": "<ActivityItem>Red Daisy</ActivityItem>.",
-      "cz": "<ActivityItem>Red Daisy</ActivityItem>.",
+      "cz": "<ActivityItem>Červená sedmikráska</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Red Daisy</ActivityItem>."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group03_Step03_TakePicture07_StepDescription",
       "en": "<ActivityItem>Green Rising Penstemon</ActivityItem>.",
-      "cz": "<ActivityItem>Green Rising Penstemon</ActivityItem>.",
+      "cz": "<ActivityItem>Zelený vzpřímený dračík</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Green Rising Penstemon</ActivityItem>."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group03_Step03_TakePicture08_StepDescription",
       "en": "<ActivityItem>White & Pink Falling Penstemon</ActivityItem>.",
-      "cz": "<ActivityItem>White & Pink Falling Penstemon</ActivityItem>.",
+      "cz": "<ActivityItem>Bílo-růžový převislý dračík</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>White & Pink Falling Penstemon</ActivityItem>."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group03_Step03_TakePicture09_StepDescription",
       "en": "<ActivityItem>Dandelion</ActivityItem>.",
-      "cz": "<ActivityItem>Dandelion</ActivityItem>.",
+      "cz": "<ActivityItem>Pampeliška</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Dandelion</ActivityItem>."
     },
@@ -5199,21 +5199,21 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group04_Step04_TalkToCharacter01_StepDescription",
       "en": "Talk to Goofy.",
-      "cz": "Talk to Goofy.",
+      "cz": "Promluv si s Goofym.",
       "source": "pre_existing",
       "original_cz": "Talk to Goofy."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_Group05_Step05_TalkToCharacter02_StepDescription",
       "en": "Talk to Goofy.",
-      "cz": "Talk to Goofy.",
+      "cz": "Promluv si s Goofym.",
       "source": "pre_existing",
       "original_cz": "Talk to Goofy."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_030_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -5236,21 +5236,21 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_040_Group01_Step01_CatchFish02_StepDescription",
       "en": "<ActivityItem>Shrimp</ActivityItem>.",
-      "cz": "<ActivityItem>Shrimp</ActivityItem>.",
+      "cz": "<ActivityItem>Kreveta</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Shrimp</ActivityItem>."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_040_Group01_Step04_Possess01_StepDescription",
       "en": "Pick up <ActivityItem>Clams</ActivityItem>.",
-      "cz": "Pick up <ActivityItem>Clams</ActivityItem>.",
+      "cz": "Seber <ActivityItem>škeble</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Pick up <ActivityItem>Clams</ActivityItem>."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_040_Group01_Step04_Possess02_StepDescription",
       "en": "Pick up <ActivityItem>Scallops</ActivityItem>.",
-      "cz": "Pick up <ActivityItem>Scallops</ActivityItem>.",
+      "cz": "Seber <ActivityItem>hřebenatky</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Pick up <ActivityItem>Scallops</ActivityItem>."
     },
@@ -5271,7 +5271,7 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_040_Group02_Step02_CookMeal01_StepDescription",
       "en": "Cook <ActivityItem>Bouillabaisses</ActivityItem>.",
-      "cz": "Cook <ActivityItem>Bouillabaisses</ActivityItem>.",
+      "cz": "Uvař <ActivityItem>bujabézy</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Cook <ActivityItem>Bouillabaisses</ActivityItem>."
     },
@@ -5285,7 +5285,7 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_040_Group03_Step03_TalkToCharacter01_StepDescription",
       "en": "Talk to Goofy.",
-      "cz": "Talk to Goofy.",
+      "cz": "Promluv si s Goofym.",
       "source": "pre_existing",
       "original_cz": "Talk to Goofy."
     },
@@ -5299,14 +5299,14 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_040_Group05_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What did you want?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What did you want?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co jsi potřeboval?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What did you want?"
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_040_Group05_StepDescription",
       "en": "Bring the <ActivityItem>Bouillabaisse</ActivityItem> to Goofy.",
-      "cz": "Bring the <ActivityItem>Bouillabaisse</ActivityItem> to Goofy.",
+      "cz": "Dones <ActivityItem>bujabézu</ActivityItem> Goofymu.",
       "source": "pre_existing",
       "original_cz": "Bring the <ActivityItem>Bouillabaisse</ActivityItem> to Goofy."
     },
@@ -5320,7 +5320,7 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_040_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -5364,42 +5364,42 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_DisplayName",
       "en": "Photo Fervor",
-      "cz": "Photo Fervor",
+      "cz": "Fotografické nadšení",
       "source": "pre_existing",
       "original_cz": "Photo Fervor"
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group01_Step01_TalkToCharacter01_StepDescription",
       "en": "Talk to Goofy.",
-      "cz": "Talk to Goofy.",
+      "cz": "Promluv si s Goofym.",
       "source": "pre_existing",
       "original_cz": "Talk to Goofy."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group02_Step02_TakePicture06_StepDescription",
       "en": "Pillar of Friendship (Peaceful Meadow).",
-      "cz": "Pillar of Friendship (Peaceful Meadow).",
+      "cz": "Pilíř přátelství (Klidná louka).",
       "source": "pre_existing",
       "original_cz": "Pillar of Friendship (Peaceful Meadow)."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group02_Step02_TakePicture07_StepDescription",
       "en": "Pillar of Power (Dazzle Beach).",
-      "cz": "Pillar of Power (Dazzle Beach).",
+      "cz": "Pilíř moci (Zářivá pláž).",
       "source": "pre_existing",
       "original_cz": "Pillar of Power (Dazzle Beach)."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group02_Step02_TakePicture08_StepDescription",
       "en": "Pillar of Courage (Forest of Valor).",
-      "cz": "Pillar of Courage (Forest of Valor).",
+      "cz": "Pilíř odvahy (Les udatnosti).",
       "source": "pre_existing",
       "original_cz": "Pillar of Courage (Forest of Valor)."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group02_Step02_TakePicture09_StepDescription",
       "en": "Pillar of Trust (Glade of Trust).",
-      "cz": "Pillar of Trust (Glade of Trust).",
+      "cz": "Pilíř důvěry (Slatina důvěry).",
       "source": "pre_existing",
       "original_cz": "Pillar of Trust (Glade of Trust)."
     },
@@ -5413,42 +5413,42 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group03_Step03_TalkToCharacter02_StepDescription",
       "en": "Talk to Goofy.",
-      "cz": "Talk to Goofy.",
+      "cz": "Promluv si s Goofym.",
       "source": "pre_existing",
       "original_cz": "Talk to Goofy."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group04_Step04_TakePicture01_StepDescription",
       "en": "The Glade of Trust's Giant Willow Tree.",
-      "cz": "The Glade of Trust's Giant Willow Tree.",
+      "cz": "Obří vrba ve Slatině důvěry.",
       "source": "pre_existing",
       "original_cz": "The Glade of Trust's Giant Willow Tree."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group04_Step04_TakePicture02_StepDescription",
       "en": "The Sunlit Plateau's Elephant Graveyard.",
-      "cz": "The Sunlit Plateau's Elephant Graveyard.",
+      "cz": "Sloní hřbitov na Sluneční planině.",
       "source": "pre_existing",
       "original_cz": "The Sunlit Plateau's Elephant Graveyard."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group04_Step04_TakePicture03_StepDescription",
       "en": "Scrooge's Store.",
-      "cz": "Scrooge's Store.",
+      "cz": "Skrblíkův obchod.",
       "source": "pre_existing",
       "original_cz": "Scrooge's Store."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group04_Step04_TakePicture04_StepDescription",
       "en": "Remy's Restaurant.",
-      "cz": "Remy's Restaurant.",
+      "cz": "Remyho restaurace.",
       "source": "pre_existing",
       "original_cz": "Remy's Restaurant."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group04_Step04_TakePicture05_StepDescription",
       "en": "Dream Castle.",
-      "cz": "Dream Castle.",
+      "cz": "Zámek snů.",
       "source": "pre_existing",
       "original_cz": "Dream Castle."
     },
@@ -5469,7 +5469,7 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group05_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What should I wear?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What should I wear?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co si mám vzít na sebe?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What should I wear?"
     },
@@ -5490,14 +5490,14 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_Group06_Step06_TakePicture10_StepDescription",
       "en": "Take a selfie with Goofy!",
-      "cz": "Take a selfie with Goofy!",
+      "cz": "Udělej si selfie s Goofym!",
       "source": "pre_existing",
       "original_cz": "Take a selfie with Goofy!"
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_050_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -5506,7 +5506,7 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_070_Any_CompletedRequestDescription",
       "en": "Go talk to Goofy.",
-      "cz": "Go talk to Goofy.",
+      "cz": "Jdi si promluvit s Goofym.",
       "source": "pre_existing",
       "original_cz": "Go talk to Goofy."
     },
@@ -5527,7 +5527,7 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_070_DisplayName",
       "en": "Scrapbook Blitz",
-      "cz": "Scrapbook Blitz",
+      "cz": "Scrapbooková smršť",
       "source": "pre_existing",
       "original_cz": "Scrapbook Blitz"
     },
@@ -5583,14 +5583,14 @@
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_070_Group07_Step07_TalkToCharacter01_StepDescription",
       "en": "Return to Goofy.",
-      "cz": "Return to Goofy.",
+      "cz": "Vrať se za Goofym.",
       "source": "pre_existing",
       "original_cz": "Return to Goofy."
     },
     {
       "key": "Village!Mickey!Goofy!VLG_Goof_070_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }

@@ -1,9 +1,9 @@
 {
-  "total_keys": 158373,
-  "pre_existing": 146672,
-  "our_translation": 10266,
-  "untranslated": 320,
-  "do_not_translate": 1115,
+  "total_keys": 161509,
+  "pre_existing": 146547,
+  "our_translation": 13368,
+  "untranslated": 467,
+  "do_not_translate": 1127,
   "categories": {
     "Aladdin_Aladdin": {
       "files": 222,
@@ -2176,9 +2176,9 @@
     },
     "DesignChallenges_Vanellope": {
       "files": 136,
-      "total": 1141,
+      "total": 1143,
       "pre_existing": 1123,
-      "our_translation": 0,
+      "our_translation": 2,
       "untranslated": 0,
       "do_not_translate": 18,
       "translated_pct": 100.0
@@ -3184,9 +3184,9 @@
     },
     "Expansion04Main_CaptJackSparrow": {
       "files": 4,
-      "total": 129,
+      "total": 131,
       "pre_existing": 0,
-      "our_translation": 123,
+      "our_translation": 125,
       "untranslated": 0,
       "do_not_translate": 6,
       "translated_pct": 100.0
@@ -3213,19 +3213,19 @@
       "files": 51,
       "total": 328,
       "pre_existing": 0,
-      "our_translation": 321,
-      "untranslated": 7,
+      "our_translation": 323,
+      "untranslated": 5,
       "do_not_translate": 0,
-      "translated_pct": 97.9
+      "translated_pct": 98.5
     },
     "Expansion04Main_Expansion04": {
       "files": 25,
-      "total": 627,
+      "total": 646,
       "pre_existing": 0,
-      "our_translation": 586,
-      "untranslated": 23,
+      "our_translation": 606,
+      "untranslated": 22,
       "do_not_translate": 18,
-      "translated_pct": 96.2
+      "translated_pct": 96.5
     },
     "Expansion04Main_Flounder": {
       "files": 40,
@@ -3355,9 +3355,9 @@
     },
     "Expansion04Main_Megara": {
       "files": 217,
-      "total": 1117,
+      "total": 1115,
       "pre_existing": 0,
-      "our_translation": 1094,
+      "our_translation": 1092,
       "untranslated": 14,
       "do_not_translate": 9,
       "translated_pct": 98.7
@@ -3382,12 +3382,12 @@
     },
     "Expansion04Main_Milo": {
       "files": 224,
-      "total": 1081,
+      "total": 1071,
       "pre_existing": 0,
-      "our_translation": 1060,
-      "untranslated": 5,
+      "our_translation": 1052,
+      "untranslated": 3,
       "do_not_translate": 16,
-      "translated_pct": 99.5
+      "translated_pct": 99.7
     },
     "Expansion04Main_Moana": {
       "files": 1,
@@ -3508,12 +3508,12 @@
     },
     "Expansion04Main_Wendy": {
       "files": 239,
-      "total": 1284,
+      "total": 1286,
       "pre_existing": 0,
-      "our_translation": 1272,
-      "untranslated": 6,
+      "our_translation": 1275,
+      "untranslated": 5,
       "do_not_translate": 6,
-      "translated_pct": 99.5
+      "translated_pct": 99.6
     },
     "ExpansionMain_Anna": {
       "files": 3,
@@ -3821,15 +3821,6 @@
       "do_not_translate": 0,
       "translated_pct": 100.0
     },
-    "FloatingFestival20_EventQuizz": {
-      "files": 2,
-      "total": 45,
-      "pre_existing": 45,
-      "our_translation": 0,
-      "untranslated": 0,
-      "do_not_translate": 0,
-      "translated_pct": 100.0
-    },
     "FloatingFestival22_SpringFFFlower": {
       "files": 3,
       "total": 38,
@@ -3865,6 +3856,24 @@
       "untranslated": 0,
       "do_not_translate": 0,
       "translated_pct": 100.0
+    },
+    "FloatingFestival25_EFI_Winter_QuizCharacter": {
+      "files": 1,
+      "total": 38,
+      "pre_existing": 0,
+      "our_translation": 31,
+      "untranslated": 7,
+      "do_not_translate": 0,
+      "translated_pct": 81.6
+    },
+    "FloatingFestival26_EFI_Winter_TeddyQuizCharacter": {
+      "files": 1,
+      "total": 34,
+      "pre_existing": 0,
+      "our_translation": 31,
+      "untranslated": 3,
+      "do_not_translate": 0,
+      "translated_pct": 91.2
     },
     "FloatingIslandMiniEvent_EventQuizz": {
       "files": 2,
@@ -4219,12 +4228,12 @@
     },
     "JackSkellington_JackSkellington": {
       "files": 122,
-      "total": 977,
+      "total": 979,
       "pre_existing": 970,
-      "our_translation": 0,
-      "untranslated": 0,
+      "our_translation": 1,
+      "untranslated": 1,
       "do_not_translate": 7,
-      "translated_pct": 100.0
+      "translated_pct": 99.9
     },
     "JackSkellington_Merlin": {
       "files": 6,
@@ -4621,6 +4630,132 @@
       "untranslated": 0,
       "do_not_translate": 0,
       "translated_pct": 100.0
+    },
+    "Lilo_Beast": {
+      "files": 2,
+      "total": 27,
+      "pre_existing": 0,
+      "our_translation": 27,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Belle": {
+      "files": 2,
+      "total": 17,
+      "pre_existing": 0,
+      "our_translation": 17,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Elsa": {
+      "files": 1,
+      "total": 19,
+      "pre_existing": 0,
+      "our_translation": 19,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Goofy": {
+      "files": 3,
+      "total": 45,
+      "pre_existing": 0,
+      "our_translation": 45,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Lilo": {
+      "files": 135,
+      "total": 677,
+      "pre_existing": 0,
+      "our_translation": 663,
+      "untranslated": 6,
+      "do_not_translate": 8,
+      "translated_pct": 99.1
+    },
+    "Lilo_Maui": {
+      "files": 2,
+      "total": 22,
+      "pre_existing": 0,
+      "our_translation": 22,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Merlin": {
+      "files": 3,
+      "total": 44,
+      "pre_existing": 0,
+      "our_translation": 44,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Mickey": {
+      "files": 2,
+      "total": 24,
+      "pre_existing": 0,
+      "our_translation": 24,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Mirabel": {
+      "files": 4,
+      "total": 36,
+      "pre_existing": 0,
+      "our_translation": 34,
+      "untranslated": 2,
+      "do_not_translate": 0,
+      "translated_pct": 94.4
+    },
+    "Lilo_Moana": {
+      "files": 1,
+      "total": 14,
+      "pre_existing": 0,
+      "our_translation": 14,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Olaf": {
+      "files": 2,
+      "total": 14,
+      "pre_existing": 0,
+      "our_translation": 14,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Remy": {
+      "files": 1,
+      "total": 15,
+      "pre_existing": 0,
+      "our_translation": 15,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Scar": {
+      "files": 2,
+      "total": 34,
+      "pre_existing": 0,
+      "our_translation": 34,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "Lilo_Stitch": {
+      "files": 107,
+      "total": 543,
+      "pre_existing": 0,
+      "our_translation": 537,
+      "untranslated": 4,
+      "do_not_translate": 2,
+      "translated_pct": 99.3
     },
     "LionKing": {
       "files": 11,
@@ -5756,6 +5891,42 @@
       "do_not_translate": 0,
       "translated_pct": 100.0
     },
+    "MiniEvent26_Christmas": {
+      "files": 3,
+      "total": 21,
+      "pre_existing": 0,
+      "our_translation": 21,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "MiniEvent26_Daisy": {
+      "files": 4,
+      "total": 12,
+      "pre_existing": 0,
+      "our_translation": 12,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "MiniEvent26_Mickey": {
+      "files": 3,
+      "total": 9,
+      "pre_existing": 0,
+      "our_translation": 9,
+      "untranslated": 0,
+      "do_not_translate": 0,
+      "translated_pct": 100.0
+    },
+    "MiniEvent26_Stitch": {
+      "files": 4,
+      "total": 23,
+      "pre_existing": 0,
+      "our_translation": 22,
+      "untranslated": 1,
+      "do_not_translate": 0,
+      "translated_pct": 95.7
+    },
     "Minnie": {
       "files": 69,
       "total": 530,
@@ -6100,9 +6271,9 @@
     },
     "Oswald_Merlin": {
       "files": 36,
-      "total": 246,
+      "total": 251,
       "pre_existing": 246,
-      "our_translation": 0,
+      "our_translation": 5,
       "untranslated": 0,
       "do_not_translate": 0,
       "translated_pct": 100.0
@@ -6406,8 +6577,8 @@
     },
     "Pocahontas_Merlin": {
       "files": 7,
-      "total": 89,
-      "pre_existing": 89,
+      "total": 79,
+      "pre_existing": 79,
       "our_translation": 0,
       "untranslated": 0,
       "do_not_translate": 0,
@@ -6477,13 +6648,13 @@
       "translated_pct": 100.0
     },
     "ProtoDB": {
-      "files": 420,
-      "total": 1036,
+      "files": 430,
+      "total": 1095,
       "pre_existing": 918,
-      "our_translation": 117,
-      "untranslated": 1,
+      "our_translation": 175,
+      "untranslated": 2,
       "do_not_translate": 0,
-      "translated_pct": 99.9
+      "translated_pct": 99.8
     },
     "RajahBundle_Aladdin": {
       "files": 13,
@@ -7017,13 +7188,13 @@
       "translated_pct": 100.0
     },
     "Root": {
-      "files": 78,
-      "total": 32880,
-      "pre_existing": 30360,
-      "our_translation": 2257,
-      "untranslated": 247,
-      "do_not_translate": 16,
-      "translated_pct": 99.2
+      "files": 80,
+      "total": 34324,
+      "pre_existing": 30290,
+      "our_translation": 3641,
+      "untranslated": 375,
+      "do_not_translate": 18,
+      "translated_pct": 98.9
     },
     "Sally_Daisy": {
       "files": 3,

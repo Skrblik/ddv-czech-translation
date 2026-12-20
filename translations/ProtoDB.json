@@ -870,7 +870,7 @@
     {
       "key": "SubSectionName_013",
       "en": "Dazzle Beach Gems",
-      "cz": "Dazzle Beach Gems",
+      "cz": "Drahokamy z Pláže oslnění",
       "source": "pre_existing",
       "original_cz": "Dazzle Beach Gems"
     },
@@ -989,7 +989,7 @@
     {
       "key": "SubSectionName_030",
       "en": "Self Abs-ORB-ed",
-      "cz": "Self Abs-ORB-ed",
+      "cz": "Sféro-středný",
       "source": "pre_existing",
       "original_cz": "Self Abs-ORB-ed"
     },
@@ -1003,7 +1003,7 @@
     {
       "key": "SubSectionName_032",
       "en": "Glade of Trust Food",
-      "cz": "Glade of Trust Food",
+      "cz": "Jídlo z Lokality důvěry",
       "source": "pre_existing",
       "original_cz": "Glade of Trust Food"
     },
@@ -1723,6 +1723,54 @@
       "cz": "Květinový truhlík",
       "source": "pre_existing",
       "original_cz": "Květinový truhlík"
+    }
+  ],
+  "ProtoDB/EventFloatingIsland_EFI_Winter_ChristmasTree_Blueprint.locbin": [
+    {
+      "key": "Description",
+      "en": "This could use a festive touch...",
+      "cz": "Tohle by chtělo sváteční nádech...",
+      "source": "our_translation"
+    }
+  ],
+  "ProtoDB/EventFloatingIsland_EFI_Winter_Clock_Blueprint.locbin": [
+    {
+      "key": "Description",
+      "en": "This could use a festive touch...",
+      "cz": "Tohle by chtělo sváteční nádech...",
+      "source": "our_translation"
+    }
+  ],
+  "ProtoDB/EventFloatingIsland_EFI_Winter_Gazebo_Blueprint.locbin": [
+    {
+      "key": "Description",
+      "en": "My beautiful gazebo is almost finished!<br>It just needs some special flowers and a few other things...<br>—Minnie Mouse",
+      "cz": "Můj krásný altán je skoro hotový!<br>Potřebuje už jen pár speciálních květin a několik dalších věcí...<br>—Minnie Mouse",
+      "source": "our_translation"
+    }
+  ],
+  "ProtoDB/EventFloatingIsland_EFI_Winter_Lamppost_Blueprint.locbin": [
+    {
+      "key": "Description",
+      "en": "This could use a festive touch...",
+      "cz": "Tohle by chtělo sváteční nádech...",
+      "source": "our_translation"
+    }
+  ],
+  "ProtoDB/EventFloatingIsland_EFI_Winter_Mailbox_Blueprint.locbin": [
+    {
+      "key": "Description",
+      "en": "This could use a festive touch...",
+      "cz": "Tohle by chtělo sváteční nádech...",
+      "source": "our_translation"
+    }
+  ],
+  "ProtoDB/EventFloatingIsland_EFI_Winter_WaterTower_Blueprint.locbin": [
+    {
+      "key": "Description",
+      "en": "This could use a festive touch...",
+      "cz": "Tohle by chtělo sváteční nádech...",
+      "source": "our_translation"
     }
   ],
   "ProtoDB/EventFloatingIsland_Halloween2025_Puzzle03_CursedTree.locbin": [
@@ -2920,6 +2968,12 @@
       "cz": "Rozšiřte svou cestu na Eternity Isle, kde na vás čekají další dobrodružství! Disney Dreamlight Valley: A Rift in Time, nový Expansion Pass, nabízí nové příběhové oblouky, postavy, biomy a celou řadu překvapení.",
       "source": "pre_existing",
       "original_cz": "Rozšiřte svou cestu na Eternity Isle, kde na vás čekají další dobrodružství! Disney Dreamlight Valley: A Rift in Time, nový Expansion Pass, nabízí nové příběhové oblouky, postavy, biomy a celou řadu překvapení."
+    },
+    {
+      "key": "OwnedDescription",
+      "en": "Head to the mysterious Eternity Isle, where more adventures await! Unlock a new Royal Tool, new Villagers and decor, and solve some of the Valley's most ancient mysteries.",
+      "cz": "Vydej se na tajemný Ostrov věčnosti, kde na tebe čekají další dobrodružství! Odemkni nový královský nástroj, nové vesničany a dekorace a vyřeš nejstarší záhady Údolí.",
+      "source": "our_translation"
     }
   ],
   "ProtoDB/ExpansionData_Expansion02.locbin": [
@@ -2949,6 +3003,12 @@
       "cz": "Vydejte se do nového světa a zachyťte cenné příběhy, abyste odhalili oblíbené příběhy od Disneyho a Pixaru! Kouzelná edice Storybook Vale obsahuje 10 000 měsíčních kamenů a exkluzivní digitální předměty.",
       "source": "pre_existing",
       "original_cz": "Vydejte se do nového světa a zachyťte cenné příběhy, abyste odhalili oblíbené příběhy od Disneyho a Pixaru! Kouzelná edice Storybook Vale obsahuje 10 000 měsíčních kamenů a exkluzivní digitální předměty."
+    },
+    {
+      "key": "OwnedDescription",
+      "en": "A new land to explore! Step into Storybook Vale and discover a land made up of myths and fairy tales come to life, comprised of 3 stunning and expansive new Biomes: the Bind, Everafter, and Mythopia.",
+      "cz": "Nová země k prozkoumání! Vstup do Storybook Vale a objev svět mýtů a oživlých pohádek, který se skládá ze 3 úžasných a rozlehlých biomů: Bind, Everafter a Mythopia.",
+      "source": "our_translation"
     }
   ],
   "ProtoDB/ExpansionData_Expansion03.locbin": [
@@ -2978,6 +3038,12 @@
       "cz": "Přestavte si ranč svých snů, navažte pouta se svými koňmi a spřátelte se s novými vesničany, zatímco se vydáváte na nové Disney dobrodružství! Součástí je 5 000 měsíčních kamenů.",
       "source": "pre_existing",
       "original_cz": "Přestavte si ranč svých snů, navažte pouta se svými koňmi a spřátelte se s novými vesničany, zatímco se vydáváte na nové Disney dobrodružství! Součástí je 5 000 měsíčních kamenů."
+    },
+    {
+      "key": "OwnedDescription",
+      "en": "It's time to saddle up and explore Wishblossom Ranch! Though long abandoned and tangled with runaway Wishblossom Magic, Wishblossom Ranch holds a spark of serenity, waiting for you to bring it back to life!",
+      "cz": "Je čas osedlat koně a prozkoumat Wishblossom Ranch! Přestože je dávno opuštěný a propletený divokou magií Wishblossom, skrývá v sobě jiskru klidu a čeká, až ho znovu probudíš k životu!",
+      "source": "our_translation"
     }
   ],
   "ProtoDB/ExpansionData_Expansion04.locbin": [
@@ -3004,6 +3070,12 @@
       "en": "Become a magical merfolk and plunge into the waters of the Keepsake Sea! Uncover what secrets lie beneath the waves and embark on a thrilling new ocean adventure. Includes 5,000 Moonstones.",
       "cz": "Staň se kouzelnou mořskou bytostí a ponoř se do vod Moře vzpomínek! Odhal tajemství skrytá pod hladinou a vydej se na vzrušující nové oceánské dobrodružství. Obsahuje 5 000 měsíčních kamenů.",
       "source": "our_translation"
+    },
+    {
+      "key": "OwnedDescription",
+      "en": "It's time to dive into an ocean of adventure! Transform into a magical merfolk to explore the Keepsake Sea. There you'll search for a long-lost kingdom, proving yourself to magical Guardians on your path to reach it.",
+      "cz": "Je čas ponořit se do oceánu dobrodružství! Proměň se v kouzelnou mořskou bytost a prozkoumej Keepsake Sea. Budeš tam hledat dávno ztracené království a cestou k němu se budeš muset osvědčit před magickými strážci.",
+      "source": "our_translation"
     }
   ],
   "ProtoDB/ExpansionData_WinnieDLC.locbin": [
@@ -3020,6 +3092,12 @@
       "cz": "Prozkoumej Medový les a znovu se setkej s Disneyho Medvídkem Pú, Íjáčkem a Prasátkem v zbrusu novém balíčku dobrodružství! Obsahuje 2 000 měsíčních kamenů.",
       "source": "pre_existing",
       "original_cz": "Prozkoumej Medový les a znovu se setkej s Disneyho Medvídkem Pú, Íjáčkem a Prasátkem v zbrusu novém balíčku dobrodružství! Obsahuje 2 000 měsíčních kamenů."
+    },
+    {
+      "key": "OwnedDescription",
+      "en": "A brand-new cozy chapter begins as you step through a magical gateway into the Honeyglow Woods, a forgotten land where childhood memories, beloved friends, and the gentle magic of honey linger just beyond the fog.",
+      "cz": "Začíná zbrusu nová pohodová kapitola. Projdi magickou bránou do Honeyglow Woods, zapomenutého kraje, kde se v mlze vznášejí vzpomínky na dětství, milovaní přátelé a jemná medová magie.",
+      "source": "our_translation"
     }
   ],
   "ProtoDB/GrandExhibition_Beach_Aquarium.locbin": [
@@ -3920,7 +3998,7 @@
     {
       "key": "MenuTitleLocIDOverride",
       "en": "Self Abs-ORB-ed",
-      "cz": "Self Abs-ORB-ed",
+      "cz": "Sféro-středný",
       "source": "pre_existing",
       "original_cz": "Self Abs-ORB-ed"
     }
@@ -4187,6 +4265,14 @@
       "cz": "Tabulka dat",
       "source": "pre_existing",
       "original_cz": "Tabulka dat"
+    }
+  ],
+  "ProtoDB/LiloStitch_SEC_Stit_Stitchmas_010_StitchmasTreeKeyhole.locbin": [
+    {
+      "key": "MenuTitleLocIDOverride",
+      "en": "Stitchmas tree decor.",
+      "cz": "Dekorace na stromeček Stitchmas.",
+      "source": "our_translation"
     }
   ],
   "ProtoDB/MegaEvent_FakeMegaEvent.locbin": [
@@ -5147,7 +5233,7 @@
     {
       "key": "Title_Mirage",
       "en": "Mirage",
-      "cz": "Mirage",
+      "cz": "Přelud",
       "source": "pre_existing",
       "original_cz": "Mirage"
     },
@@ -7335,7 +7421,7 @@
     {
       "key": "Title",
       "en": "Eggstravaganza",
-      "cz": "Eggstravaganza",
+      "cz": "Vajíčkobraní",
       "source": "pre_existing",
       "original_cz": "Eggstravaganza"
     }
@@ -7544,7 +7630,7 @@
     {
       "key": "Title_000",
       "en": "Regal Collection",
-      "cz": "Regal Collection",
+      "cz": "Královská sbírka",
       "source": "pre_existing",
       "original_cz": "Regal Collection"
     }
@@ -7950,6 +8036,20 @@
       "original_cz": "Halloweenská koleda"
     }
   ],
+  "ProtoDB/Update26_TheGiftOfGiving_UI_2026.locbin": [
+    {
+      "key": "Description",
+      "en": "It's time to celebrate the Gift of Giving from December 16 to December 31.\nDuring this special time, you'll be able to craft special gifts to give Villagers, complete daily quests, build a snowman, and find special packages hidden around the Valley for special Touch of Magic rewards!\nAs always, keep an eye out on December 25 for a surprise!",
+      "cz": "Je čas oslavit událost Gift of Giving od 16. do 31. prosince.\nBěhem tohoto speciálního období budeš moci vyrábět dárky pro vesničany, plnit denní úkoly, stavět sněhuláka a hledat balíčky ukryté po celém Údolí, za které získáš speciální odměny Touch of Magic!\nJako vždy se 25. prosince těš na překvapení!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title",
+      "en": "The Gift of Giving Event",
+      "cz": "Událost Gift of Giving",
+      "source": "our_translation"
+    }
+  ],
   "ProtoDB/Wendy_VLG_Wend_020_CandyClamKeyhole.locbin": [
     {
       "key": "MenuTitleLocIDOverride",
@@ -7969,6 +8069,280 @@
       "key": "MenuTitleLocIDOverride",
       "en": "Throne Room Wall",
       "cz": "Stěna v trůnním sále",
+      "source": "our_translation"
+    }
+  ],
+  "ProtoDB/YearlyWrapUp_Global.locbin": [
+    {
+      "key": "Feature_DreamTeams",
+      "en": "DreamTeams",
+      "cz": "",
+      "source": "untranslated"
+    },
+    {
+      "key": "Feature_GrandExhibition",
+      "en": "Olaf's Grand Exhibition",
+      "cz": "Olafova velká výstava",
+      "source": "our_translation"
+    },
+    {
+      "key": "Feature_Mermaids",
+      "en": "Merfolk",
+      "cz": "Mořští lidé",
+      "source": "our_translation"
+    },
+    {
+      "key": "Feature_PirateShips",
+      "en": "Pirate Ships",
+      "cz": "Pirátské lodě",
+      "source": "our_translation"
+    }
+  ],
+  "ProtoDB/YearlyWrapUp_YearlyWrapUp_2026.locbin": [
+    {
+      "key": "NarratorQuote_000",
+      "en": "Our Valley's had quite a year, {PlayerName}. I'd rather enjoy reminiscing about our accomplishments, wouldn't you?",
+      "cz": "Naše Údolí má za sebou pořádný rok, {PlayerName}. Rád bych si zavzpomínal na naše úspěchy, co ty na to?",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_001",
+      "en": "So many new faces and additions. I'd say the Valley has grown quite marvelously this year!",
+      "cz": "Tolik nových tváří a přírůstků. Řekl bych, že se Údolí letos rozrostlo naprosto úžasně!",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_002",
+      "en": "Every festival, every blossom, every lamp — crafted with care just for you.",
+      "cz": "Každý festival, každý květ, každá lampa – vyrobeno s péčí přímo pro tebe.",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_003",
+      "en": "My prognostications certainly couldn't have predicted this much excitement!",
+      "cz": "Moje předpovědi rozhodně takové vzrušení nečekaly!",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_004",
+      "en": "Take it from a wizard: Community is where true magic lies.",
+      "cz": "Věř čaroději: Skutečná magie spočívá v komunitě.",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_005",
+      "en": "Have you ever considered pumpkin farmer as a vocation, {PlayerName}?",
+      "cz": "Přemýšlel jsi někdy o povolání pěstitele dýní, {PlayerName}?",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_006",
+      "en": "As I always say, time spent with friends is time well spent!",
+      "cz": "Jak vždycky říkám, čas strávený s přáteli je čas strávený nejlépe!",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_007",
+      "en": "Directive? Woohoo!",
+      "cz": "Direktiva? Juchů!",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_008",
+      "en": "Wow, you must be tired! I hope you took a nap.",
+      "cz": "Páni, musíš být unavený! Doufám, že sis zdřímnul.",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_009",
+      "en": "Wowee! That's FIN-tastic! A-hyuck!",
+      "cz": "Páni! To je PLOUT-astické! A-hyuck!",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_010",
+      "en": "My compliments to the chef!",
+      "cz": "Poklona šéfkuchaři!",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_011",
+      "en": "You sure make the Valley special, {PlayerName}!",
+      "cz": "Údolí je díky tobě opravdu výjimečné, {PlayerName}!",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_012",
+      "en": "We are quite grateful for you, you know.",
+      "cz": "Jsme ti opravdu vděční, víš?",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_013",
+      "en": "Aye, and it were money well spent, weren't it?",
+      "cz": "Jo, a byly to dobře utracené peníze, že?",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_014",
+      "en": "Okay, I'm impressed. How'd you get so good at this stuff, anyway?",
+      "cz": "Dobře, to mě ohromilo. Jak ses v tomhle vlastně tak zlepšil?",
+      "source": "our_translation"
+    },
+    {
+      "key": "NarratorQuote_016",
+      "en": "It's my honor to bestow on you a special title...",
+      "cz": "Je mi ctí udělit ti speciální titul...",
+      "source": "our_translation"
+    },
+    {
+      "key": "OverTitle_000",
+      "en": "Dreamlight Valley presents...",
+      "cz": "Dreamlight Valley uvádí...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Quote_000",
+      "en": "Have you assembled yours?",
+      "cz": "Už jsi sestavil ten svůj?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Quote_001",
+      "en": "Did you want to build a collection? (Seems like you did!)",
+      "cz": "Chtěl jsi vybudovat sbírku? (Vypadá to, že ano!)",
+      "source": "our_translation"
+    },
+    {
+      "key": "Quote_002",
+      "en": "Sailing the Keepsake Sea",
+      "cz": "Plavba po Moři vzpomínek",
+      "source": "our_translation"
+    },
+    {
+      "key": "Quote_003",
+      "en": "There's more magic underwater!",
+      "cz": "Pod vodou je ještě víc kouzel!",
+      "source": "our_translation"
+    },
+    {
+      "key": "SubTitle_000",
+      "en": "A year of magical memories, starring you!",
+      "cz": "Rok kouzelných vzpomínek s tebou v hlavní roli!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title",
+      "en": "My Valley Year",
+      "cz": "Můj rok v Údolí",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_000",
+      "en": "My Valley Year",
+      "cz": "Můj rok v Údolí",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_001",
+      "en": "Your Valley Grew...",
+      "cz": "Tvé Údolí se rozrostlo...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_002",
+      "en": "Always Changing...",
+      "cz": "Stále se mění...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_003",
+      "en": "Always Changing...",
+      "cz": "Stále se mění...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_004",
+      "en": "Your Valley, Your Community",
+      "cz": "Tvé Údolí, tvá komunita",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_005",
+      "en": "Your Valley, Your Community",
+      "cz": "Tvé Údolí, tvá komunita",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_006",
+      "en": "Home Sweet Valley",
+      "cz": "Domove, sladké Údolí",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_007",
+      "en": "Green Thumb",
+      "cz": "Zahradnický talent",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_008",
+      "en": "Ooh, Shiny!",
+      "cz": "Ó, to se blýská!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_009",
+      "en": "All-Star Cast",
+      "cz": "Hvězdné obsazení",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_010",
+      "en": "Let 'Em Cook!",
+      "cz": "Ať vaří!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_011",
+      "en": "Friends Forever",
+      "cz": "Přátelé navždy",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_012",
+      "en": "A Year of Celebrations",
+      "cz": "Rok oslav",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_013",
+      "en": "Scrooge McDuck's Ledger",
+      "cz": "Účetní kniha strýčka Skrblíka",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_014",
+      "en": "Picture Perfect",
+      "cz": "Dokonalý snímek",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_016",
+      "en": "Your Valley Style",
+      "cz": "Tvůj styl Údolí",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_017",
+      "en": "My Valley Year 2026",
+      "cz": "Moje Údolí 2026",
+      "source": "our_translation"
+    },
+    {
+      "key": "Title_018",
+      "en": "Keep This Memory",
+      "cz": "Uchovat tuto vzpomínku",
       "source": "our_translation"
     }
   ]

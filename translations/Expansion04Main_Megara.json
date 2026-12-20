@@ -4026,8 +4026,8 @@
     },
     {
       "key": "Player_002_choice_000_f",
-      "en": "She's underwater all the time!",
-      "cz": "Ta je pod vodou pořád!",
+      "en": "She spends a lot of time underwater!",
+      "cz": "Tráví pod vodou až podezřele moc času, nemyslíš?",
       "source": "our_translation"
     },
     {
@@ -4126,8 +4126,8 @@
     },
     {
       "key": "Megara_006_f",
-      "en": "{PlayerName}, Wendy just saw some of those magical, swimming letters we need to catch.",
-      "cz": "{{PlayerName}}, Wendy zrovna viděla pár těch kouzelných plavajících písmen, která musíme chytit.",
+      "en": "{PlayerName}, Wendy just saw some of those magical swimming letters we need to catch.",
+      "cz": "{PlayerName}, Wendy zrovna zahlédla pár těch kouzelných plavajících písmen, co musíme ulovit. To bude jistě... vzrušující.",
       "source": "our_translation"
     },
     {
@@ -4270,16 +4270,16 @@
   "Expansion04Main_Megara/Megara_VLG_Mega_020_VLG_Mega_020_Ongoing09.locbin": [
     {
       "key": "Megara_000_f",
-      "en": "I'll dock at Stonecutter Island like Captain Sparrow suggested. We can look for the <ActivityItem>Magical Letters</ActivityItem> on shore.",
-      "cz": "Zakotvím u Stonecutter Island, přesně jak pan Sparrow radil. Můžeme se po těch <ActivityItem>Magical Letters</ActivityItem> podívat na břehu.",
+      "en": "Sparrow was right. There is a puzzle. Hmm... Think the statues <Lore>turn</Lore>? Maybe that book over there has a clue.",
+      "cz": "Sparrow měl pravdu. Je tu hádanka. Hmm... Myslíš, že se ty sochy <Lore>otáčejí</Lore>? Možná v té knize támhle bude nějaké vodítko.",
       "source": "our_translation"
     }
   ],
   "Expansion04Main_Megara/Megara_VLG_Mega_020_VLG_Mega_020_Ongoing10.locbin": [
     {
       "key": "Megara_000_f",
-      "en": "Sparrow was right. There is a puzzle. Hmm... Think the statues <Lore>turn</Lore>? Maybe that book over there has a clue.",
-      "cz": "Sparrow měl pro jednou pravdu. Je to hádanka. Hmm... Myslíš, že se ty sochy <Lore>otáčejí</Lore>? Možná v té knize tamhle najdeme nějaké moudro.",
+      "en": "More <ActivityItem>Magical Letters</ActivityItem>! I'll catch them!",
+      "cz": "Další <ActivityItem>Magická písmena</ActivityItem>! Já je chytím.",
       "source": "our_translation"
     }
   ],
@@ -4318,8 +4318,8 @@
   "Expansion04Main_Megara/Megara_VLG_Mega_020_VLG_Mega_020_Ongoing15.locbin": [
     {
       "key": "Megara_000_f",
-      "en": "More <ActivityItem>Magical Letters</ActivityItem>! I'll catch them!",
-      "cz": "Další <ActivityItem>Magical Letters</ActivityItem>! O ty se postarám!",
+      "en": "Let's talk about the letters I caught...",
+      "cz": "Pojďme si promluvit o těch písmenech, co jsem chytila...",
       "source": "our_translation"
     }
   ],
@@ -4826,8 +4826,8 @@
     },
     {
       "key": "Megara_008_f",
-      "en": "It was only AFTER I signed onto his crew that I realized Captain Hook had lied. But by then I was trapped with no way out. So I hid the contract inside the little box on the <Lore>statue</Lore>.",
-      "cz": "Až POTÉ, co jsem se upsala jeho posádce, mi došlo, že kapitán Hook lhal. Ale to už jsem byla v pasti a nebylo cesty ven. Tak jsem tu smlouvu schovala do té krabičky na <Lore>soše</Lore>.",
+      "en": "It was only AFTER I signed on to his crew that I realized Captain Hook had lied. But by then I was trapped with no way out. So I hid the contract inside the little box on the <Lore>statue</Lore>.",
+      "cz": "Až POTÉ, co jsem se upsala jeho posádce, mi došlo, že kapitán Hook lhal. Ale to už jsem v tom vězela a nebylo cesty ven. Tak jsem tu smlouvu schovala do té malé skříňky na <Lore>soše</Lore>.",
       "source": "our_translation"
     },
     {
@@ -5044,8 +5044,8 @@
   "Expansion04Main_Megara/Megara_VLG_Mega_030_VLG_Mega_030_Ongoing16.locbin": [
     {
       "key": "Megara_000_f",
-      "en": "It's no use. The contract can't be broken. Could you grab it? We need to hold onto it while I think of another plan.",
-      "cz": "Je to marný. Ta smlouva se prostě nedá zlomit. Seber ji, budeme ji hlídat, než vymyslím jiný plán.",
+      "en": "It's no use. The contract can't be broken. Could you grab it? We need to hold on to it while I think of another plan.",
+      "cz": "Nemá to cenu. Ta smlouva se nedá zrušit. Můžeš ji vzít? Musíme ji mít u sebe, zatímco budu vymýšlet jiný plán.",
       "source": "our_translation"
     }
   ],
@@ -6308,14 +6308,8 @@
     },
     {
       "key": "Village!Hercules!Megara!VLG_Mega_010_Group10_Step10_TalkToCharacter04_StepDescription",
-      "en": "Show the picture to {TargetNPC} underwater.",
-      "cz": "Ukaž tu fotku postavě jménem {TargetNPC} pod vodou.",
-      "source": "our_translation"
-    },
-    {
-      "key": "Village!Hercules!Megara!VLG_Mega_010_Group10_Step10_TalkToCharacter04_WrongSceneDescription",
-      "en": "Meet Dory in the Dessert Depths near Candy Cove.",
-      "cz": "Najdi Dory v Dezertních hlubinách poblíž Cukrové zátoky.",
+      "en": "Show the picture of the statue to {TargetNPC}.",
+      "cz": "Ukaž fotku sochy postavě {TargetNPC}.",
       "source": "our_translation"
     },
     {
@@ -6878,8 +6872,8 @@
     },
     {
       "key": "Village!Hercules!Megara!VLG_Mega_040_AvailableDescription",
-      "en": "You and Megara signed onto Captain Hook's crew to help save Wendy... but what does that mean for the two of you now? Are you really stuck as prisoner pirates for life?",
-      "cz": "Ty a Megara jste se upsali posádce kapitána Hooka, abyste zachránili Wendy... ale co to pro vás dva teď znamená? Opravdu hodláte zbytek věčnosti strávit jako piráti v zajetí? To zní jako ohromná zábava, že?",
+      "en": "You and Megara signed on to Captain Hook's crew to help save Wendy... but what does that mean for the two of you now? Are you really stuck as prisoner pirates for life?",
+      "cz": "Ty a Megara jste se upsali posádce kapitána Hooka, abyste zachránili Wendy... ale co to pro vás oba znamená teď? Opravdu jste uvízli jako pirátští zajatci na doživotí?",
       "source": "our_translation"
     },
     {
@@ -7058,8 +7052,8 @@
     },
     {
       "key": "Village!Hercules!Megara!VLG_Mega_040_Group13_Step13_StepDescription",
-      "en": "Make sure you have the <ActivityItem>Friendly Crocodile Lures</ActivityItem>in your Inventory.",
-      "cz": "Ujisti se, že máš v inventáři <ActivityItem>vábničky pro přátelské krokodýly</ActivityItem>.",
+      "en": "Make sure you have the <ActivityItem>Friendly Crocodile Lures</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš v inventáři <ActivityItem>Návnady na přátelské krokodýly</ActivityItem>.",
       "source": "our_translation"
     },
     {
@@ -7082,12 +7076,6 @@
     },
     {
       "key": "Village!Hercules!Megara!VLG_Mega_040_Group16_Step16_Chase01_WrongSceneDescription",
-      "en": "Return to Captain Hook's House.",
-      "cz": "Vrať se do domu kapitána Hooka.",
-      "source": "our_translation"
-    },
-    {
-      "key": "Village!Hercules!Megara!VLG_Mega_040_Group16_Step16_Chase02_WrongSceneDescription",
       "en": "Return to Captain Hook's House.",
       "cz": "Vrať se do domu kapitána Hooka.",
       "source": "our_translation"

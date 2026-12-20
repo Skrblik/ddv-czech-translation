@@ -6373,7 +6373,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Any_CompletedRequestDescription",
       "en": "Report to Buzz.",
-      "cz": "Report to Buzz.",
+      "cz": "Hlas se u Buzze.",
       "source": "pre_existing",
       "original_cz": "Report to Buzz."
     },
@@ -6401,7 +6401,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group01_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
@@ -6433,21 +6433,21 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group02_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group02_Step02_CraftItem01_StepDescription",
       "en": "Craft the <ActivityItem>Space Ranger Ship</ActivityItem>.",
-      "cz": "Craft the <ActivityItem>Space Ranger Ship</ActivityItem>.",
+      "cz": "Vyrob <ActivityItem>loď vesmírného ochránce</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Craft the <ActivityItem>Space Ranger Ship</ActivityItem>."
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group03_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Where should I go?",
-      "cz": "<smallcaps>{title}</smallcaps><br>Where should I go?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Kam mám jít?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Where should I go?"
     },
@@ -6461,7 +6461,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group04_Step04_TalkToCharacter01_StepDescription",
       "en": "Return to Buzz.",
-      "cz": "Return to Buzz.",
+      "cz": "Vrať se k Buzzovi.",
       "source": "pre_existing",
       "original_cz": "Return to Buzz."
     },
@@ -6482,28 +6482,28 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group06_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What's next?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What's next?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co dál?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What's next?"
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group06_Step06_Possess04_StepDescription",
       "en": "<ActivityItem>Blue Falling Penstemons.</ActivityItem>",
-      "cz": "<ActivityItem>Blue Falling Penstemons.</ActivityItem>",
+      "cz": "<ActivityItem>Modrý převislý dračík.</ActivityItem>",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Blue Falling Penstemons.</ActivityItem>"
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group06_Step06_Possess05_StepDescription",
       "en": "<ActivityItem>Coal.</ActivityItem>",
-      "cz": "<ActivityItem>Coal.</ActivityItem>",
+      "cz": "<ActivityItem>Uhlí.</ActivityItem>",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Coal.</ActivityItem>"
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group06_Step06_Possess06_StepDescription",
       "en": "<ActivityItem>Blueberries.</ActivityItem>",
-      "cz": "<ActivityItem>Blueberries.</ActivityItem>",
+      "cz": "<ActivityItem>Borůvky.</ActivityItem>",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Blueberries.</ActivityItem>"
     },
@@ -6530,7 +6530,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group07_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What's next?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What's next?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co dál?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What's next?"
     },
@@ -6544,7 +6544,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group08_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do I need?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do I need?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co potřebuju?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do I need?"
     },
@@ -6563,7 +6563,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_Group08_Step08_BringItem03_StepDescription",
       "en": "<ActivityItem>Topaz</ActivityItem>.",
-      "cz": "<ActivityItem>Topaz</ActivityItem>.",
+      "cz": "<ActivityItem>Topas</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "<ActivityItem>Topaz</ActivityItem>."
     },
@@ -6609,7 +6609,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_010_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -6618,7 +6618,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Any_CompletedRequestDescription",
       "en": "Return to Buzz.",
-      "cz": "Return to Buzz.",
+      "cz": "Vrať se k Buzzovi.",
       "source": "pre_existing",
       "original_cz": "Return to Buzz."
     },
@@ -6632,7 +6632,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_CompletedStoryDescription",
       "en": "Now that all the <ActivityItem>Leaflets</ActivityItem> have been distributed, it's time to go back to Buzz.",
-      "cz": "Now that all the <ActivityItem>Leaflets</ActivityItem> have been distributed, it's time to go back to Buzz.",
+      "cz": "Všechny <ActivityItem>letáky</ActivityItem> jsou rozdané, je čas vrátit se k Buzzovi.",
       "source": "pre_existing",
       "original_cz": "Now that all the <ActivityItem>Leaflets</ActivityItem> have been distributed, it's time to go back to Buzz."
     },
@@ -6646,7 +6646,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group01_Step01_Listen01_StepDescription",
       "en": "Listen to Buzz and Ursula.",
-      "cz": "Listen to Buzz and Ursula.",
+      "cz": "Vyslechni si Buzze a Uršulu.",
       "source": "pre_existing",
       "original_cz": "Listen to Buzz and Ursula."
     },
@@ -6660,14 +6660,14 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group03_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Where am I going?",
-      "cz": "<smallcaps>{title}</smallcaps><br>Where am I going?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Kam mám namířeno?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Where am I going?"
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group03_Step03_VisitArea01_StepDescription",
       "en": "Go to the Toy Story Realm.",
-      "cz": "Go to the Toy Story Realm.",
+      "cz": "Jdi do říše Toy Story.",
       "source": "pre_existing",
       "original_cz": "Go to the Toy Story Realm."
     },
@@ -6681,7 +6681,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group04_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
@@ -6695,49 +6695,49 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group05_Step05_TalkToCharacter02_StepDescription",
       "en": "Return to Buzz.",
-      "cz": "Return to Buzz.",
+      "cz": "Vrať se k Buzzovi.",
       "source": "pre_existing",
       "original_cz": "Return to Buzz."
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group06_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What's next?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What's next?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co dál?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What's next?"
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group06_Step06_StepDescription",
       "en": "Search Merlin's, Donald's and Mickey's Houses for <ActivityItem>Sheets of Paper</ActivityItem>.",
-      "cz": "Search Merlin's, Donald's and Mickey's Houses for <ActivityItem>Sheets of Paper</ActivityItem>.",
+      "cz": "Prohledej domy Merlina, Donalda a Mickeyho a najdi <ActivityItem>listy papíru</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Search Merlin's, Donald's and Mickey's Houses for <ActivityItem>Sheets of Paper</ActivityItem>."
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group06_StoryDescription",
       "en": "Buzz wants to turn the <ActivityItem>Cards</ActivityItem> into <ActivityItem>Buzz Lightyear Leaflets</ActivityItem> to be distributed around the Village.",
-      "cz": "Buzz wants to turn the <ActivityItem>Cards</ActivityItem> into <ActivityItem>Buzz Lightyear Leaflets</ActivityItem> to be distributed around the Village.",
+      "cz": "Buzz chce proměnit <ActivityItem>karty</ActivityItem> na <ActivityItem>letáky Buzze Rakeťáka</ActivityItem>, které se pak roznesou po vesnici.",
       "source": "pre_existing",
       "original_cz": "Buzz wants to turn the <ActivityItem>Cards</ActivityItem> into <ActivityItem>Buzz Lightyear Leaflets</ActivityItem> to be distributed around the Village."
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group07_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What's next?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What's next?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co dál?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What's next?"
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group07_Step07_CraftItem01_StepDescription",
       "en": "Craft the <ActivityItem>Buzz Lightyear Leaflets</ActivityItem>.",
-      "cz": "Craft the <ActivityItem>Buzz Lightyear Leaflets</ActivityItem>.",
+      "cz": "Vyrob <ActivityItem>letáky Buzze Rakeťáka</ActivityItem>.",
       "source": "pre_existing",
       "original_cz": "Craft the <ActivityItem>Buzz Lightyear Leaflets</ActivityItem>."
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group08_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What do you need, sir?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What do you need, sir?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co potřebujete, pane?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What do you need, sir?"
     },
@@ -6751,14 +6751,14 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group08_Step08_ReadyDescription",
       "en": "Bring <ActivityItem>Buzz Lightyear Leaflets</ActivityItem> to Buzz.",
-      "cz": "Bring <ActivityItem>Buzz Lightyear Leaflets</ActivityItem> to Buzz.",
+      "cz": "Dones <ActivityItem>letáky Buzze Rakeťáka</ActivityItem> Buzzovi.",
       "source": "pre_existing",
       "original_cz": "Bring <ActivityItem>Buzz Lightyear Leaflets</ActivityItem> to Buzz."
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group09_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What's next?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What's next?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co dál?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What's next?"
     },
@@ -6779,14 +6779,14 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group09_Step11_ReadyDescription",
       "en": "Ursula.",
-      "cz": "Ursula.",
+      "cz": "Uršula.",
       "source": "pre_existing",
       "original_cz": "Ursula."
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_Group09_StepDescription",
       "en": "Bring a <ActivityItem>Buzz Lightyear Leaflet</ActivityItem> to:",
-      "cz": "Bring a <ActivityItem>Buzz Lightyear Leaflet</ActivityItem> to:",
+      "cz": "Dones <ActivityItem>leták Buzze Rakeťáka</ActivityItem> těmto postavám:",
       "source": "pre_existing",
       "original_cz": "Bring a <ActivityItem>Buzz Lightyear Leaflet</ActivityItem> to:"
     },
@@ -6800,7 +6800,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_020_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -6809,7 +6809,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_030_Any_CompletedRequestDescription",
       "en": "Return to Buzz.",
-      "cz": "Return to Buzz.",
+      "cz": "Vrať se k Buzzovi.",
       "source": "pre_existing",
       "original_cz": "Return to Buzz."
     },
@@ -6830,7 +6830,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_030_DisplayName",
       "en": "The Fragmented Past",
-      "cz": "The Fragmented Past",
+      "cz": "Roztříštěná minulost",
       "source": "pre_existing",
       "original_cz": "The Fragmented Past"
     },
@@ -6851,14 +6851,14 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_030_Group03_Step03_TalkToCharacter01_StepDescription",
       "en": "Talk to Buzz.",
-      "cz": "Talk to Buzz.",
+      "cz": "Promluv si s Buzzem.",
       "source": "pre_existing",
       "original_cz": "Talk to Buzz."
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_030_Group04_Step04_TalkToCharacter02_StepDescription",
       "en": "Talk to Scar.",
-      "cz": "Talk to Scar.",
+      "cz": "Promluv si se Scarem.",
       "source": "pre_existing",
       "original_cz": "Talk to Scar."
     },
@@ -6919,7 +6919,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_030_Group09_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
@@ -6940,7 +6940,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_030_Group10_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>How can I help?",
-      "cz": "<smallcaps>{title}</smallcaps><br>How can I help?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Jak můžu pomoct?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>How can I help?"
     },
@@ -6954,14 +6954,14 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_030_Group11_StepDescription",
       "en": "Talk to Buzz.",
-      "cz": "Talk to Buzz.",
+      "cz": "Promluv si s Buzzem.",
       "source": "pre_existing",
       "original_cz": "Talk to Buzz."
     },
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_030_Group12_OngoingRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>What will you do?",
-      "cz": "<smallcaps>{title}</smallcaps><br>What will you do?",
+      "cz": "<smallcaps>{title}</smallcaps><br>Co uděláš?",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>What will you do?"
     },
@@ -6975,7 +6975,7 @@
     {
       "key": "Village!ToyStory!Buzz!VLG_Buzz_030_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }

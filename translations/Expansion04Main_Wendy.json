@@ -62,8 +62,8 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group04_StoryDescription",
-      "en": "Wendy knows exactly the meal that will get Jack Sparrow talking! She gave you the recipe; you can read it from your Inventory.",
-      "cz": "Wendy přesně ví, jaká pochoutka by mohla Jacku Sparrowovi rozvázat jazyk. Svěřila ti recept, který si můžeš v klidu prostudovat ve svém inventáři.",
+      "en": "Jack Sparrow needs a little convincing before he shares his knowledge. Lucky for you, Wendy knows exactly the meal that will get him talking! She gave you the recipe; you can read it from your Inventory.",
+      "cz": "Kapitán Jack Sparrow potřebuje trochu přesvědčit, než se s námi podělí o své vědomosti. Máš však štěstí, vím přesně, jaký pokrm mu rozváže jazyk! Zde je recept, můžeš si jej přečíst ve svém inventáři.",
       "source": "our_translation"
     },
     {
@@ -92,8 +92,8 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group05_StoryDescription",
-      "en": "Jack Sparrow needs a little edible compensation to reveal what he knows about some of the Lost Journal Pages. You'll need to gather the Ingredients to cook a Kraken Tart in exchange for his information.",
-      "cz": "Jack Sparrow si žádá malou, chutnou odměnu, než nám prozradí tajemství o Ztracených stránkách z deníku. Bude zapotřebí nasbírat přísady a upéct Krakatí koláč výměnou za jeho vědomosti.",
+      "en": "In order to get Jack Sparrow to reveal what he knows about some of the Lost Journal Pages, you'll need to gather the Ingredients to cook a Kraken Tart.",
+      "cz": "Aby nám Jack Sparrow prozradil, co ví o ztracených stránkách z deníku, bude zapotřebí nasbírat přísady a upéct lahodný Krakatí koláč.",
       "source": "our_translation"
     },
     {
@@ -104,26 +104,20 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group06_StoryDescription",
-      "en": "Jack Sparrow needs a little edible compensation to reveal what he knows about some of the Lost Journal Pages. Cook and bring him a Kraken Tart to loosen his lips.",
-      "cz": "Jack Sparrow očekává malou pozornost k jídlu, než nám poví o Ztracených stránkách z deníku. Uvař mu a dones Krakatí koláč, aby se jeho rty konečně rozmluvily.",
+      "en": "Ingredients in hand, it's time to cook the Kraken Tart and bring it to Jack Sparrow.",
+      "cz": "Když už máš všechny přísady u sebe, nastal čas upéct Krakatí koláč a odnést ho Jacku Sparrowovi.",
       "source": "our_translation"
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group07_Step07_BringItem02_StepDescription",
-      "en": "Bring {TargetNPC} the cooked <ActivityItem>{ItemName}</ActivityItem>.",
-      "cz": "Dones {TargetNPC} čerstvě připravený <ActivityItem>{ItemName}</ActivityItem>.",
+      "en": "Make sure you have the <ActivityItem>Kraken Tart</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, prosím, že máš <ActivityItem>Krakatí koláč</ActivityItem> ve svém inventáři.",
       "source": "our_translation"
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group07_Step07_ReadyDescription",
       "en": "Bring the <ActivityItem>Kraken Tart</ActivityItem> to Jack Sparrow.",
       "cz": "Přines <ActivityItem>Krakatí koláč</ActivityItem> Jacku Sparrowovi.",
-      "source": "our_translation"
-    },
-    {
-      "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group07_StoryDescription",
-      "en": "Jack Sparrow needs a little edible compensation to reveal what he knows about some of the Lost Journal Pages. Cook and bring him a Kraken Tart to loosen his lips.",
-      "cz": "Jack Sparrow očekává malou pozornost k jídlu, než nám poví o Ztracených stránkách z deníku. Uvař mu a dones Krakatí koláč, aby se jeho rty konečně rozmluvily.",
       "source": "our_translation"
     },
     {
@@ -140,8 +134,8 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group08_StoryDescription",
-      "en": "Jack Sparrow saw wild toucans fly away to Toucan Island with some of the Lost Journal Pages! You'll have to get to their nest to get the pages back for Wendy.",
-      "cz": "Jack Sparrow zahlédl divoké tukany, jak odlétají na Tukaní ostrov a v zobáčcích svírají Ztracené stránky z deníku. Budeš muset najít jejich hnízdo, aby se stránky mohly vrátit k Wendy.",
+      "en": "After being fed, Jack Sparrow revealed that he saw wild toucans fly away to Toucan Island with some of the Lost Journal Pages! You'll have to get to their nest to get the pages back for Wendy.",
+      "cz": "Poté, co se Jack Sparrow nasytil, prozradil, že viděl divoké tukany, jak odlétají na Tukaní ostrov i s několika ztracenými stránkami z deníku! Musíš se dostat k jejich hnízdu a získat ty stránky pro mě zpět.",
       "source": "our_translation"
     },
     {
@@ -170,20 +164,20 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group11_Step11_BringItem03_StepDescription",
-      "en": "Bring {TargetNPC} each recovered {ItemName}.",
-      "cz": "Dones {TargetNPC} každý z nalezených {ItemName}.",
+      "en": "Make sure you have each {ItemName} in your Inventory.",
+      "cz": "Ujisti se, že máš každý {ItemName} ve svém inventáři.",
       "source": "our_translation"
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group11_Step11_ReadyDescription",
-      "en": "Bring the {ItemName} to {TargetNPC}.",
-      "cz": "Přines, prosím, {ItemName} k {TargetNPC}.",
+      "en": "Bring each recovered {ItemName} to {TargetNPC}.",
+      "cz": "Dones, prosím, každý nalezený {ItemName} postavě jménem {TargetNPC}.",
       "source": "our_translation"
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group11_StoryDescription",
-      "en": "You got all the Lost Journal Pages from the Toucans! Return them to Wendy.",
-      "cz": "Všechny Ztracené stránky z deníku jsou zpět v tvých rukou! Dones je, prosím, Wendy.",
+      "en": "With all the Lost Journal Pages gathered from the toucans, you can return them to Wendy to see what she wants to do with them.",
+      "cz": "Teď, když jsou všechny ztracené stránky z deníku od tukanů zpět, můžeš mi je přinést. Společně vymyslíme, co s nimi podnikneme dál.",
       "source": "our_translation"
     },
     {
@@ -194,8 +188,8 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group12_StoryDescription",
-      "en": "After gathering all the Lost Journal Pages you could, you and Wendy have hit a wall in your progress: She doesn't think there are any pages left to find, and without the Journal itself, it's a lost cause. You should go ask Meg if she's seen anything.",
-      "cz": "Přestože jste s Wendy posbírali mnoho stránek, zdá se, že vaše cesta narazila na překážku. Wendy se obává, že už žádné další stránky nenajdete, a bez samotného deníku se naděje vytrácí. Zkus se zeptat Meg, zda náhodou něco nezahlédla.",
+      "en": "You and Wendy have hit a wall in your progress: She doesn't think there are any pages left to find, and without the Journal itself, it's a lost cause. You should go <Lore>ask Meg if she's seen anything</Lore>.",
+      "cz": "Zdá se, že jsme narazili na překážku. Obávám se, že už žádné další stránky nenajdeme, a bez samotného deníku je naše snažení marné. Zkus se, prosím, <Lore>zeptat Meg, zda něco neviděla</Lore>.",
       "source": "our_translation"
     },
     {
@@ -211,15 +205,15 @@
       "source": "our_translation"
     },
     {
-      "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group13_StoryDescription",
-      "en": "After gathering all the Lost Journal Pages you could, you and Wendy have hit a wall in your progress: She doesn't think there are any pages left to find, and without the Journal itself, it's a lost cause. You should go ask Meg if she's seen anything.",
-      "cz": "Přestože jste s Wendy posbírali mnoho stránek, zdá se, že vaše cesta narazila na překážku. Wendy se obává, že už žádné další stránky nenajdete, a bez samotného deníku se naděje vytrácí. Zkus se zeptat Meg, zda náhodou něco nezahlédla.",
-      "source": "our_translation"
-    },
-    {
       "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group14_Step14_CompleteStory01_StepDescription",
       "en": "Put {ItemName} back together by touching the <Lore>Memory Piece</Lore> inside Megara's House.",
       "cz": "Slož {ItemName} opět dohromady tím, že se dotkneš <Lore>Střípku vzpomínky</Lore> v Megarině domě.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Village!PeterPan!Wendy!VLG_Wend_010_Group14_StoryDescription",
+      "en": "After Wendy scattered the pages of her own Journal, Meg decided to save what she could for the day Wendy regretted her actions. With Wendy ready, she returns the Adventure Journal to her so she may try to repair it with your help.",
+      "cz": "Poté, co jsem rozptýlila stránky svého vlastního deníku, se Meg rozhodla zachránit, co se dalo, pro den, kdy bych svého činu litovala. Nyní, když jsem připravena, mi Dobrodružný deník vrací, abychom jej s tvou pomocí mohli opravit.",
       "source": "our_translation"
     },
     {
@@ -310,8 +304,8 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_020_Group04_StoryDescription",
-      "en": "Before you could get Wendy's approval for your pictures, Olaf came to you with a problem. He wants to <Lore>clean up Sweetwater Wharf</Lore> so the Narwhal gets more visitors, and Wendy thinks that's the perfect adventure to close this chapter.",
-      "cz": "Než jste mohli získat Wendyino laskavé svolení se svými obrázky, přišel za vámi Olaf s prosbou o pomoc. Přeje si <Lore>uklidit Sladkovodní molo</Lore>, aby k Narvalovi zavítalo více návštěvníků, a Wendy si myslí, že je to to pravé dobrodružství k uzavření této kapitoly.",
+      "en": "<Lore>Sweetwater Wharf</Lore> is covered in debris! There won't be any visitors so long as the beach is so cluttered. Better roll up your sleeves and clear it all out.",
+      "cz": "<Lore>Molo Sladké vody</Lore> je pokryté sutinami! Dokud bude pláž takto zaneřáděná, žádní návštěvníci nepřijdou. Raději si vyhrňme rukávy a všechno to vyčistěme.",
       "source": "our_translation"
     },
     {
@@ -430,8 +424,8 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_020_Group13_StoryDescription",
-      "en": "With your Special Feather in hand, you can now tickle yourself a Candy Clam! Return to the Dessert Depths with Wendy to get a Candy Pearl.",
-      "cz": "Se svým speciálním pírkem v ruce nyní můžete polechtat Cukrovou zévu! Vraťte se s Wendy do Hlubin dezertů a získejte Cukrovou perlu.",
+      "en": "Tickle the underbelly of the Candy Clam so it releases its Candy Pearl.",
+      "cz": "Polechtej Cukrovou zévu na břiše, aby vydala svou Cukrovou perlu.",
       "source": "our_translation"
     },
     {
@@ -442,8 +436,8 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_020_Group14_StoryDescription",
-      "en": "It worked! You got the Candy Clam open, and it dropped its pearl for you to grab. Wendy can't wait to show Olaf.",
-      "cz": "Povedlo se! Podařilo se vám Cukrovou zévu otevřít a ona pro vás upustila svou perlu. Wendy se už nemůže dočkat, až ji ukáže Olafovi.",
+      "en": "It worked! You got the Candy Clam open, and it dropped its pearl for you to grab.",
+      "cz": "Povedlo se! Cukrová zéva se otevřela a upustila perlu, kterou si teď můžeš vzít.",
       "source": "our_translation"
     },
     {
@@ -454,8 +448,8 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_020_Group15_StoryDescription",
-      "en": "It worked! You got the Candy Clam open, and it dropped its pearl for you to grab. Wendy can't wait to show Olaf.",
-      "cz": "Povedlo se! Podařilo se vám Cukrovou zévu otevřít a ona pro vás upustila svou perlu. Wendy se už nemůže dočkat, až ji ukáže Olafovi.",
+      "en": "Candy Pearl in hand, it's time to let Wendy know.",
+      "cz": "Když už máš Cukrovou perlu u sebe, nastal čas mi o tom dát vědět.",
       "source": "our_translation"
     },
     {
@@ -466,8 +460,8 @@
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_020_Group16_StoryDescription",
-      "en": "Before you use the Candy Pearl to make the sculpture, Wendy wants to immortalize this moment with a picture for her Journal. Get one together.",
-      "cz": "Než použijete Cukrovou perlu k výrobě sochy, Wendy by si tento okamžik ráda uchovala v paměti pomocí fotografie do svého deníku. Vyfoťte se společně.",
+      "en": "Before you leave and use the Candy Pearl to make the sculpture, Wendy wants to immortalize this moment with a picture for her Journal. Get one together.",
+      "cz": "Než odejdeš a použiješ Cukrovou perlu k výrobě sochy, ráda bych tento okamžik uchovala navždy a pořídila si fotografii do svého deníku. Pojďme se společně vyfotit.",
       "source": "our_translation"
     },
     {
@@ -593,9 +587,27 @@
       "source": "our_translation"
     },
     {
+      "key": "Village!PeterPan!Wendy!VLG_Wend_030_Group02_Step02_Possess01_StepDescription",
+      "en": "Wendy's Adventure Journal.",
+      "cz": "Wendyjin dobrodružný deník",
+      "source": "our_translation"
+    },
+    {
+      "key": "Village!PeterPan!Wendy!VLG_Wend_030_Group02_Step02_Possess02_StepDescription",
+      "en": "A Suspicious Vial.",
+      "cz": "Podezřelá lahvička",
+      "source": "our_translation"
+    },
+    {
+      "key": "Village!PeterPan!Wendy!VLG_Wend_030_Group02_Step02_Possess03_StepDescription",
+      "en": "A Strange Note.",
+      "cz": "Zvláštní vzkaz",
+      "source": "our_translation"
+    },
+    {
       "key": "Village!PeterPan!Wendy!VLG_Wend_030_Group02_Step02_StepDescription",
-      "en": "Look for clues inside Captain Hook's House.",
-      "cz": "Hledejte stopy uvnitř domu kapitána Hooka.",
+      "en": "Look for clues inside Captain Hook's House:",
+      "cz": "Hledej stopy v domě kapitána Hooka:",
       "source": "our_translation"
     },
     {
@@ -817,8 +829,8 @@
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_030_Group16_Step16_BringItem05_StepDescription",
       "en": "Surge through the bubbles to gather the {ItemName}.",
-      "cz": "",
-      "source": "untranslated"
+      "cz": "Propluj bublinami a sesbírej {ItemName}.",
+      "source": "our_translation"
     },
     {
       "key": "Village!PeterPan!Wendy!VLG_Wend_030_Group16_Step16_ReadyDescription",
@@ -5974,8 +5986,8 @@
   "Expansion04Main_Wendy/Wendy_VLG_Wend_020_VLG_Wend_020_Ongoing14.locbin": [
     {
       "key": "Wendy_000_f",
-      "en": "So, we have our Candy Pearl. We also need Rock Candy, Iridescent Seashells, and Gummy Juice.",
-      "cz": "Takže, Cukrovou perlu už máme. Budeme potřebovat také Kandovaný cukr, Duhové mušle a Želé šťávu.",
+      "en": "So, we have our Candy Pearl. We also need Rock Candy, Iridescent Seashells, and Gummiberry Juice.",
+      "cz": "Tak tedy, Cukrovou perlu už máme. Budeme však potřebovat ještě Kandovaný cukr, Duhové mušle a šťávu z hopsinkových bobulí.",
       "source": "our_translation"
     },
     {

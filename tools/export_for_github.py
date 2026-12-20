@@ -17,7 +17,7 @@ import os
 import sys
 import re
 
-zip_backup = r"G:\Games\Disney Dreamlight Valley\ddv_Data\StreamingAssets\Localization\záloha\LocDB_en-US_v1.26.2_orig.zip"
+zip_backup = r"G:\Games\Disney Dreamlight Valley\ddv_Data\StreamingAssets\Localization\záloha\LocDB_en-US_v1.26.10_orig.zip"
 zip_game = r"G:\Games\Disney Dreamlight Valley\ddv_Data\StreamingAssets\Localization\LocDB_en-US.zip"
 zip_orig_cz = r"G:\Games\Disney Dreamlight Valley\ddv_Data\StreamingAssets\Localization\záloha\LocDB_en-US2.zip"
 

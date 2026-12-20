@@ -1,0 +1,62 @@
+{
+  "MiniEvent26_Mickey/Mickey_RPT_Mick_DailyGiftOfGiving_RPT_Mick_DailyGiftOfGiving_Intro.locbin": [
+    {
+      "key": "Mickey_000_f",
+      "en": "Hiya, pal! I was just gonna give out some gifts to the other Villagers. Wanna join me in spreading some cheer?",
+      "cz": "Ahoj, kamaráde! Zrovna jsem se chystal rozdat pár dárků ostatním vesničanům. Nechceš se ke mně přidat a šířit trochu radosti?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "Let's give some gifts, Mickey!",
+      "cz": "Pojďme rozdávat dárky, Mickey!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "Sorry, I can't just now.",
+      "cz": "Promiň, teď nemůžu.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_001_f",
+      "en": "Hot dog! This'll be great!",
+      "cz": "Paráda! To bude skvělé!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_003_f",
+      "en": "We can each <Lore>give a couple of favorite gifts</Lore> to our neighbors and meet up after.",
+      "cz": "Můžeme každý <Lore>dát pár oblíbených dárků</Lore> našim sousedům a pak se sejít.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_002_f",
+      "en": "Aw, that's all right. I'll see ya later!",
+      "cz": "Ach, to nevadí. Tak zatím!",
+      "source": "our_translation"
+    }
+  ],
+  "MiniEvent26_Mickey/Mickey_RPT_Mick_DailyGiftOfGiving_RPT_Mick_DailyGiftOfGiving_Ongoing01.locbin": [
+    {
+      "key": "Mickey_000_f",
+      "en": "I've given gifts to Merlin and Uncle Scrooge. Have you <Lore>given any Villagers a special gift</Lore> yet?",
+      "cz": "Dal jsem dárky Merlinovi a strýčku Držgrošovi. Už jsi <Lore>dal nějakému vesničanovi speciální dárek</Lore>?",
+      "source": "our_translation"
+    }
+  ],
+  "MiniEvent26_Mickey/Mickey_RPT_Mick_DailyGiftOfGiving_RPT_Mick_DailyGiftOfGiving_Outro.locbin": [
+    {
+      "key": "Mickey_000_f",
+      "en": "Gosh, {PlayerName}, you've sure got a generous heart. Here's a little somethin' just for you, because friendship with you is a gift all by itself!",
+      "cz": "Teda, {PlayerName}, ty máš ale štědré srdce. Tady je něco malého jen pro tebe, protože přátelství s tebou je samo o sobě dárkem!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_001_f",
+      "en": "It's not much but I got a little something for you, too. Happy holidays!",
+      "cz": "Není to nic moc, ale taky pro tebe něco mám. Krásné svátky!",
+      "source": "our_translation"
+    }
+  ]
+}

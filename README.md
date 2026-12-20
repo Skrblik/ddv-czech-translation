@@ -1,24 +1,31 @@
 # 🏰 Disney Dreamlight Valley – Český překlad
 
-Kompletní český překlad pro hru **Disney Dreamlight Valley** včetně Adventure Packu **Honeyglow Woods** (Medvídek Pú, Prasátko, Ijáček a Stokorcový les), updatu **Pixel Perfect** (Raubíř Ralph a Vanelopka) a updatu **Expansion 04 v1.26.2 (Jack Sparrow, Hook, Wendy, Milo, Megara)** (Oogie Boogie questy, Lucifer bundle, halloweenský Floating Festival).
+Kompletní český překlad pro hru **Disney Dreamlight Valley** včetně Adventure Packu **Honeyglow Woods** (Medvídek Pú, Prasátko, Ijáček a Stokorcový les), updatu **Pixel Perfect** (Raubíř Ralph a Vanelopka), rozšíření **The Keepsake Sea / Expansion 04** (Jack Sparrow, Hook, Wendy, Milo, Megara) a nejnovějšího updatu **ʻOhana Holidays (`v1.26.10.6803` / Build `26987840`)** (Lilo, Stitchmas, Winter Floating Festival 2026) + doplněných starších nepřeložených textů z celé hry (Tiana, Expansion 02, Mushu, Mulan, Jafar, Timon, Oswald aj.).
 
 > ### ⚠️ Důležité – verze hry
-> **Kompatibilní verze hry:** `v1.26.2` + **4 DLCs**  
+> **Kompatibilní verze hry:** `v1.26.10.6803` (Build `26987840`) + **The Keepsake Sea** (všechna DLC)  
 > Překlad je určen pro uvedenou verzi hry. Na novějších verzích nemusí být všechny texty funkční.
 
 ## 📊 Stav překladu
 
 | Metrika | Počet |
 |---------|-------|
-| **Celkem klíčů** | 158 373 |
-| **Přeložitelné klíče** | 157 258 |
-| **Přeloženo celkem** | 156 938 (99,8 %) |
-| ↳ Předexistující překlad ([666joxer](https://komunitni-preklady.org/preklad/disney-dreamlight-valley)) | 135 056 |
-| ↳ **Náš překlad (AI-assisted)** | **10 266** |
-| Nepřeloženo | 603 |
-| Systémové tagy (nepřekládá se) | 1 047 |
+| **Celkem klíčů** | 161 509 |
+| **Přeložitelné klíče** | 160 382 |
+| **Přeloženo celkem** | 159 915 (99,7 %) |
+| ↳ Předexistující překlad ([666joxer](https://komunitni-preklady.org/preklad/disney-dreamlight-valley)) | 146 547 |
+| ↳ **Náš překlad (AI-assisted)** | **13 368** |
+| Nepřeloženo (převážně jména postav, značky, citoslovce a `{DoNotTranslate}`) | 467 |
+| Systémové tagy (nepřekládá se) | 1 127 |
+| **Obnovené custom klíče (vč. 98 dopisů `CharacterMail!*`)** | **143** (`custom_preserved_keys.json`) |
 
-> **Oprava schránky (mailbox fix):** vývojáři ve v1.25 z databáze smazali 98 starších dopisů (`CharacterMail!*`), které ale starší savy pořád obsahují – hra pak ukazovala chybový řetězec místo textu. Tyto dopisy jsme vrátili zpět do balíčku v původní češtině od 666joxer, takže schránka zase funguje.
+> **Oprava schránky (mailbox fix):** vývojáři ze starší databáze smazali 98 starších dopisů (`CharacterMail!*`), které ale starší savy pořád obsahují – hra pak ukazovala chybový řetězec místo textu. Všechny tyto dopisy (i dalších 45 custom klíčů z `PhotoMode`, `menu`, `ProtoDB/StoreFrontGroup_Steam` aj.) jsou zpátky v `LocDB_en-US.zip` a nově zálohované v **`custom_preserved_keys.json`**, aby při příštím updatu nikdy nevypadly.
+
+## 🎄 Co je nového ve `v1.26.10.6803` (ʻOhana Holidays)
+
+- **3 377 nových/změněných řetězců** (`295` nových `.locbin` souborů + `72` klíčově sloučených souborů), vč. **Lilo** (`663`), **Stitch** (`537`), **Stitchmas & Gift of Giving (`MiniEvent26_*`)**, **Winter Floating Festival (`FloatingFestival26_*`)**, katalogu a UI.
+- **4 197 dopřeložených starších EN řetězců** z předchozích verzí (Tiana, Maleficent, Aurora, Lorekeeper, Hades, Merida, Flynn, Mushu, Mulan, Jafar, Timon, Oswald, Belle, Wall·E, Goofy, Donald, Víla kmotřička, katalog).
+- **143 zachovaných custom klíčů** v `custom_preserved_keys.json` (včetně `98` dopisů `CharacterMail!*`).
 
 ## 🎯 Co jsme přeložili my (nově ve v1.25 – Season of Scares)
 

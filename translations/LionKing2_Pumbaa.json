@@ -241,7 +241,7 @@
     {
       "key": "Pumbaa_000_f",
       "en": "{Placeholder}Miam!",
-      "cz": "{Placeholder}Miam!",
+      "cz": "{Placeholder}Mňam!",
       "source": "pre_existing",
       "original_cz": "{Placeholder}Miam!"
     },
@@ -6817,7 +6817,7 @@
     {
       "key": "Realm!LionKing2!Pumbaa!RLM_LionKingIP_Pumb_010_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -6826,7 +6826,7 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Any_CompletedRequestDescription",
       "en": "Check in with Pumbaa.",
-      "cz": "Check in with Pumbaa.",
+      "cz": "Zajdi za Pumbou.",
       "source": "pre_existing",
       "original_cz": "Check in with Pumbaa."
     },
@@ -6854,7 +6854,7 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group01_Step01_StepDescription",
       "en": "Ask the following Villagers why they left Chez Remy when Pumbaa entered:",
-      "cz": "Ask the following Villagers why they left Chez Remy when Pumbaa entered:",
+      "cz": "Zeptej se následujících vesničanů, proč odešli od Remyho, když Pumbaa vešel dovnitř:",
       "source": "pre_existing",
       "original_cz": "Ask the following Villagers why they left Chez Remy when Pumbaa entered:"
     },
@@ -6882,7 +6882,7 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group02_Step02_TalkToCharacter03_StepDescription",
       "en": "Ask {TargetNPC} about Pumbaa's restaurant orders.",
-      "cz": "Ask {TargetNPC} about Pumbaa's restaurant orders.",
+      "cz": "Zeptej se {TargetNPC} na Pumbovy objednávky v restauraci.",
       "source": "pre_existing",
       "original_cz": "Ask {TargetNPC} about Pumbaa's restaurant orders."
     },
@@ -6917,7 +6917,7 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group03_Step03_ReadyDescription",
       "en": "Bring the test meals to {TargetNPC}.",
-      "cz": "Bring the test meals to {TargetNPC}.",
+      "cz": "Dones zkušební jídla postavě {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Bring the test meals to {TargetNPC}."
     },
@@ -6973,42 +6973,42 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group05_Step05_CraftItem01_StepDescription",
       "en": "Craft a {itemName}.",
-      "cz": "Craft a {itemName}.",
+      "cz": "Vyrob {itemName}, jsi tak šikovná.",
       "source": "pre_existing",
       "original_cz": "Craft a {itemName}."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group06_Step06_Decorate01_StepDescription",
       "en": "Place Pumbaa's <ActivityItem>Mud Bath</ActivityItem> anywhere in the Valley.",
-      "cz": "Place Pumbaa's <ActivityItem>Mud Bath</ActivityItem> anywhere in the Valley.",
+      "cz": "Umísti Pumbovu <ActivityItem>bahenní lázeň</ActivityItem> kamkoliv v Údolí.",
       "source": "pre_existing",
       "original_cz": "Place Pumbaa's <ActivityItem>Mud Bath</ActivityItem> anywhere in the Valley."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group07_Step07_TalkToCharacter04_StepDescription",
       "en": "Tell {TargetNPC} it's mud bath time.",
-      "cz": "Tell {TargetNPC} it's mud bath time.",
+      "cz": "Řekni {TargetNPC}, že je čas na bahenní lázeň.",
       "source": "pre_existing",
       "original_cz": "Tell {TargetNPC} it's mud bath time."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group08_Step08_TalkToCharacter05_StepDescription",
       "en": "Ask {TargetNPC} for a breath freshener.",
-      "cz": "Ask {TargetNPC} for a breath freshener.",
+      "cz": "Požádej {TargetNPC} o osvěžovač dechu.",
       "source": "pre_existing",
       "original_cz": "Ask {TargetNPC} for a breath freshener."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group08_Step08_TalkToCharacter06_StepDescription",
       "en": "Ask {TargetNPC} for a toothbrush.",
-      "cz": "Ask {TargetNPC} for a toothbrush.",
+      "cz": "Požádej {TargetNPC} o zubní kartáček.",
       "source": "pre_existing",
       "original_cz": "Ask {TargetNPC} for a toothbrush."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group08_Step08_TalkToCharacter07_StepDescription",
       "en": "Ask {TargetNPC} for toothpaste.",
-      "cz": "Ask {TargetNPC} for toothpaste.",
+      "cz": "Požádej {TargetNPC} o zubní pastu.",
       "source": "pre_existing",
       "original_cz": "Ask {TargetNPC} for toothpaste."
     },
@@ -7036,21 +7036,21 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group09_Step09_BringItem06_StepDescription",
       "en": "Gather some {itemName} in the Frosted Heights.",
-      "cz": "Gather some {itemName} in the Frosted Heights.",
+      "cz": "Nasbírej {itemName} v Ledových výšinách.",
       "source": "pre_existing",
       "original_cz": "Gather some {itemName} in the Frosted Heights."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group09_Step09_ReadyDescription",
       "en": "Bring everything to {TargetNPC}.",
-      "cz": "Bring everything to {TargetNPC}.",
+      "cz": "Všechno dones postavě {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Bring everything to {TargetNPC}."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_Group09_Step09_StepDescription",
       "en": "Search the Beast's and Sulley's Houses for:",
-      "cz": "Search the Beast's and Sulley's Houses for:",
+      "cz": "Prohledej dům Zvířete a Sulleyho a najdi:",
       "source": "pre_existing",
       "original_cz": "Search the Beast's and Sulley's Houses for:"
     },
@@ -7078,7 +7078,7 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_010_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -7108,7 +7108,7 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group01_Step01_TalkToCharacter01_StepDescription",
       "en": "Get advice from {TargetNPC} on hosting a pottery class.",
-      "cz": "Get advice from {TargetNPC} on hosting a pottery class.",
+      "cz": "Nech si od {TargetNPC} poradit ohledně pořádání kurzu keramiky.",
       "source": "pre_existing",
       "original_cz": "Get advice from {TargetNPC} on hosting a pottery class."
     },
@@ -7122,7 +7122,7 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group02_Step02_TalkToCharacter02_StepDescription",
       "en": "Get advice from {TargetNPC} on hosting a pottery class.",
-      "cz": "Get advice from {TargetNPC} on hosting a pottery class.",
+      "cz": "Nech si od {TargetNPC} poradit ohledně pořádání kurzu keramiky.",
       "source": "pre_existing",
       "original_cz": "Get advice from {TargetNPC} on hosting a pottery class."
     },
@@ -7164,14 +7164,14 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group03_Step03_StepDescription",
       "en": "Gather the following materials:",
-      "cz": "Gather the following materials:",
+      "cz": "Nasbírej tyto věcičky, budou se nám hodit:",
       "source": "pre_existing",
       "original_cz": "Gather the following materials:"
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group04_Step04_CraftItem01_StepDescription",
       "en": "Craft <ActivityItem>Pottery Wheels</ActivityItem> for Pumbaa's pottery class.",
-      "cz": "Craft <ActivityItem>Pottery Wheels</ActivityItem> for Pumbaa's pottery class.",
+      "cz": "Vyrob <ActivityItem>hrnčířské kruhy</ActivityItem> pro Pumbův kurz keramiky.",
       "source": "pre_existing",
       "original_cz": "Craft <ActivityItem>Pottery Wheels</ActivityItem> for Pumbaa's pottery class."
     },
@@ -7185,21 +7185,21 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group05_Step05_BringItem01_StepDescription",
       "en": "Make sure you have the {itemName} in your Inventory.",
-      "cz": "Make sure you have the {itemName} in your Inventory.",
+      "cz": "Ujisti se, že máš {itemName} v inventáři.",
       "source": "pre_existing",
       "original_cz": "Make sure you have the {itemName} in your Inventory."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group05_Step05_ReadyDescription",
       "en": "Bring the <ActivityItem>Pottery Wheels</ActivityItem> to {TargetNPC}.",
-      "cz": "Bring the <ActivityItem>Pottery Wheels</ActivityItem> to {TargetNPC}.",
+      "cz": "Dones <ActivityItem>hrnčířské kruhy</ActivityItem> postavě {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Bring the <ActivityItem>Pottery Wheels</ActivityItem> to {TargetNPC}."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group06_Step06_StepDescription",
       "en": "Invite the following Villagers to Pumbaa's pottery party:",
-      "cz": "Invite the following Villagers to Pumbaa's pottery party:",
+      "cz": "Pozvi následující vesničany na Pumbův keramický večírek:",
       "source": "pre_existing",
       "original_cz": "Invite the following Villagers to Pumbaa's pottery party:"
     },
@@ -7241,14 +7241,14 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group08_Step08_TalkToCharacter06_StepDescription",
       "en": "Talk to {TargetNPC} to begin the class.",
-      "cz": "Talk to {TargetNPC} to begin the class.",
+      "cz": "Promluv si s {TargetNPC} a zahajte kurz.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} to begin the class."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group09_Step09_StepDescription",
       "en": "Help Pumbaa's friends with their pottery projects:",
-      "cz": "Help Pumbaa's friends with their pottery projects:",
+      "cz": "Pomoz Pumbovým přátelům s jejich keramickými projekty:",
       "source": "pre_existing",
       "original_cz": "Help Pumbaa's friends with their pottery projects:"
     },
@@ -7276,28 +7276,28 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group09_StoryDescription",
       "en": "During the pottery class, you make the rounds to see how everyone is doing with their projects.",
-      "cz": "During the pottery class, you make the rounds to see how everyone is doing with their projects.",
+      "cz": "Během kurzu keramiky obcházíš ostatní, abys zjistil, jak jim jdou jejich projekty od ruky.",
       "source": "pre_existing",
       "original_cz": "During the pottery class, you make the rounds to see how everyone is doing with their projects."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group10_Step10_TalkToCharacter10_StepDescription",
       "en": "Check back with {TargetNPC} about his pottery project.",
-      "cz": "Check back with {TargetNPC} about his pottery project.",
+      "cz": "Zeptej se {TargetNPC}, jak pokročil se svým keramickým projektem.",
       "source": "pre_existing",
       "original_cz": "Check back with {TargetNPC} about his pottery project."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group11_Step11_TalkToCharacter11_StepDescription",
       "en": "Talk to {TargetNPC} about displays for Pumbaa's pottery show.",
-      "cz": "Talk to {TargetNPC} about displays for Pumbaa's pottery show.",
+      "cz": "Promluv si s {TargetNPC} o podstavcích pro Pumbovu výstavu keramiky.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} about displays for Pumbaa's pottery show."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group11_StoryDescription",
       "en": "Pumbaa is so proud of his friends' pottery projects, he wants to show the whole Village — you suggest an art show to display the work. When Pumbaa gets excited by the idea, you go see Scrooge McDuck to ask for displays.",
-      "cz": "Pumbaa is so proud of his friends' pottery projects, he wants to show the whole Village — you suggest an art show to display the work. When Pumbaa gets excited by the idea, you go see Scrooge McDuck to ask for displays.",
+      "cz": "Pumbaa je na keramické výtvory svých přátel tak hrdý, že je chce ukázat celé vesnici. Navrhneš mu tedy uspořádání výstavy. Pumbaa je z nápadu nadšený a ty se vydáš za Držgrešlem požádat o výstavní podstavce.",
       "source": "pre_existing",
       "original_cz": "Pumbaa is so proud of his friends' pottery projects, he wants to show the whole Village — you suggest an art show to display the work. When Pumbaa gets excited by the idea, you go see Scrooge McDuck to ask for displays."
     },
@@ -7334,28 +7334,28 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group12_Step12_ReadyDescription",
       "en": "Trade the flowers and gemstones with Scrooge McDuck.",
-      "cz": "Trade the flowers and gemstones with Scrooge McDuck.",
+      "cz": "Vyměň květiny a drahokamy u Držgrešle.",
       "source": "pre_existing",
       "original_cz": "Trade the flowers and gemstones with Scrooge McDuck."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group12_Step12_StepDescription",
       "en": "Gather items to trade with Scrooge McDuck:",
-      "cz": "Gather items to trade with Scrooge McDuck:",
+      "cz": "Nasbírej předměty na výměnu s Držgrešlem:",
       "source": "pre_existing",
       "original_cz": "Gather items to trade with Scrooge McDuck:"
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group13_Step13_TalkToCharacter12_StepDescription",
       "en": "Talk to {TargetNPC} about setting up the art show.",
-      "cz": "Talk to {TargetNPC} about setting up the art show.",
+      "cz": "Promluv si s {TargetNPC} o přípravě výstavy.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} about setting up the art show."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group13_StoryDescription",
       "en": "You trade some flowers and precious gems with Scrooge McDuck for some beautiful display pillars, and head over to see Pumbaa to get the finished pottery pieces.",
-      "cz": "You trade some flowers and precious gems with Scrooge McDuck for some beautiful display pillars, and head over to see Pumbaa to get the finished pottery pieces.",
+      "cz": "Vyměníš u Držgrešle květiny a drahokamy za krásné výstavní sloupy a pak se vydáš za Pumbou pro hotové keramické kousky.",
       "source": "pre_existing",
       "original_cz": "You trade some flowers and precious gems with Scrooge McDuck for some beautiful display pillars, and head over to see Pumbaa to get the finished pottery pieces."
     },
@@ -7392,28 +7392,28 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group14_Step14_StepDescription",
       "en": "Decorate for Pumbaa's pottery show using:",
-      "cz": "Decorate for Pumbaa's pottery show using:",
+      "cz": "Vyzdob prostory pro Pumbovu výstavu keramiky pomocí:",
       "source": "pre_existing",
       "original_cz": "Decorate for Pumbaa's pottery show using:"
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group15_Step15_FollowCharacter01_StepDescription",
       "en": "Follow Pumbaa to the art show display.",
-      "cz": "Follow Pumbaa to the art show display.",
+      "cz": "Následuj Pumbu k výstavě.",
       "source": "pre_existing",
       "original_cz": "Follow Pumbaa to the art show display."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_Group15_Step15_FollowCharacter01_TalkToDescription",
       "en": "Talk to {TargetNPC} about his first art show.",
-      "cz": "Talk to {TargetNPC} about his first art show.",
+      "cz": "Promluv si s {TargetNPC} o jeho první výstavě.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} about his first art show."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_020_StartRequestButton",
       "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
-      "cz": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
       "source": "pre_existing",
       "original_cz": "<smallcaps>{title}</smallcaps><br>Start Quest"
     }
@@ -7760,14 +7760,14 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group01_Step01_TalkToCharacter01_StepDescription",
       "en": "Talk to {TargetNPC}.",
-      "cz": "Talk to {TargetNPC}.",
+      "cz": "Promluv si s {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC}."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group02_Step02_StepDescription",
       "en": "Night Mite Nests.",
-      "cz": "Night Mite Nests.",
+      "cz": "Hnízda nočních roztočů.",
       "source": "pre_existing",
       "original_cz": "Night Mite Nests."
     },
@@ -7795,70 +7795,70 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group03_Step04_TalkToCharacter02_StepDescription",
       "en": "Get an update from {TargetNPC} on the infestation.",
-      "cz": "Get an update from {TargetNPC} on the infestation.",
+      "cz": "Zjisti od {TargetNPC} nové informace o zamoření.",
       "source": "pre_existing",
       "original_cz": "Get an update from {TargetNPC} on the infestation."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group04_Step05_TalkToCharacter03_StepDescription",
       "en": "Regroup with {TargetNPC}.",
-      "cz": "Regroup with {TargetNPC}.",
+      "cz": "Znovu se sejdi s {TargetNPC}.",
       "source": "pre_existing",
       "original_cz": "Regroup with {TargetNPC}."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group05_Step06_VisitArea01_StepDescription",
       "en": "Go inside Prince Eric's Castle.",
-      "cz": "Go inside Prince Eric's Castle.",
+      "cz": "Vejdi do hradu prince Erika.",
       "source": "pre_existing",
       "original_cz": "Go inside Prince Eric's Castle."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group06_Step07_StepDescription",
       "en": "Clear Prince Eric's Castle of Night Mites.",
-      "cz": "Clear Prince Eric's Castle of Night Mites.",
+      "cz": "Vyčisti hrad prince Erika od nočních roztočů.",
       "source": "pre_existing",
       "original_cz": "Clear Prince Eric's Castle of Night Mites."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group07_Step08_Interaction01_StepDescription",
       "en": "Double-check Prince Eric's Castle for remaining Night Mites.",
-      "cz": "Double-check Prince Eric's Castle for remaining Night Mites.",
+      "cz": "Znovu zkontroluj hrad prince Erika, jestli v něm nezůstali nějací noční roztoči.",
       "source": "pre_existing",
       "original_cz": "Double-check Prince Eric's Castle for remaining Night Mites."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group08_Step09_StepDescription",
       "en": "Clear Prince Eric's Castle of the remaining Night Mites.",
-      "cz": "Clear Prince Eric's Castle of the remaining Night Mites.",
+      "cz": "Odstraň z hradu prince Erika zbývající noční roztoče.",
       "source": "pre_existing",
       "original_cz": "Clear Prince Eric's Castle of the remaining Night Mites."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group09_Step10_TalkToCharacter04_StepDescription",
       "en": "Talk to {TargetNPC} about the next steps to rid the Valley of Night Mites.",
-      "cz": "Talk to {TargetNPC} about the next steps to rid the Valley of Night Mites.",
+      "cz": "Promluv si s {TargetNPC} o dalších krocích, jak zbavit Údolí nočních roztočů.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} about the next steps to rid the Valley of Night Mites."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group10_Step11_StepDescription",
       "en": "Mike and Sulley's Apartment.",
-      "cz": "Mike and Sulley's Apartment.",
+      "cz": "Mikeův a Sulleyho byt.",
       "source": "pre_existing",
       "original_cz": "Mike and Sulley's Apartment."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group10_Step12_StepDescription",
       "en": "Daisy's House.",
-      "cz": "Daisy's House.",
+      "cz": "Daisyin dům.",
       "source": "pre_existing",
       "original_cz": "Daisy's House."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group10_Step13_StepDescription",
       "en": "WALL·E's Truck.",
-      "cz": "WALL·E's Truck.",
+      "cz": "WALL·Eho náklaďák.",
       "source": "pre_existing",
       "original_cz": "WALL·E's Truck."
     },
@@ -7872,14 +7872,14 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group11_Step14_TalkToCharacter05_StepDescription",
       "en": "Get the \"all clear\" on Villager Houses from {TargetNPC}.",
-      "cz": "Get the \"all clear\" on Villager Houses from {TargetNPC}.",
+      "cz": "Získej od {TargetNPC} potvrzení, že jsou domy vesničanů v pořádku.",
       "source": "pre_existing",
       "original_cz": "Get the \"all clear\" on Villager Houses from {TargetNPC}."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group12_Step15_TalkToCharacter06_StepDescription",
       "en": "Talk to {TargetNPC} for a Night Mite update.",
-      "cz": "Talk to {TargetNPC} for a Night Mite update.",
+      "cz": "Promluv si s {TargetNPC} o novinkách ohledně nočních roztočů.",
       "source": "pre_existing",
       "original_cz": "Talk to {TargetNPC} for a Night Mite update."
     },
@@ -7893,21 +7893,21 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group13_Step16_VisitArea02_StepDescription",
       "en": "Go inside Jack Skellington's House.",
-      "cz": "Go inside Jack Skellington's House.",
+      "cz": "Vejdi do domu Jacka Skellingtona.",
       "source": "pre_existing",
       "original_cz": "Go inside Jack Skellington's House."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group14_Step17_TalkToCharacter07_StepDescription",
       "en": "Ask {TargetNPC} if he's seen Night Mites.",
-      "cz": "Ask {TargetNPC} if he's seen Night Mites.",
+      "cz": "Zeptej se {TargetNPC}, jestli viděl noční roztoče.",
       "source": "pre_existing",
       "original_cz": "Ask {TargetNPC} if he's seen Night Mites."
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group15_Step18_StepDescription",
       "en": "Search Jack Skellington House's for Night Mites.",
-      "cz": "Search Jack Skellington House's for Night Mites.",
+      "cz": "Prohledej dům Jacka Skellingtona a najdi noční roztoče.",
       "source": "pre_existing",
       "original_cz": "Search Jack Skellington House's for Night Mites."
     },
@@ -7927,14 +7927,14 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group16_StepDescription",
       "en": "Clear Jack Skellington's House of:",
-      "cz": "Clear Jack Skellington's House of:",
+      "cz": "Vyčisti dům Jacka Skellingtona od:",
       "source": "pre_existing",
       "original_cz": "Clear Jack Skellington's House of:"
     },
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group17_Step22_TalkToCharacter08_StepDescription",
       "en": "Check in with {TargetNPC} for an infestation update.",
-      "cz": "Check in with {TargetNPC} for an infestation update.",
+      "cz": "Zjisti u {TargetNPC}, jak to vypadá se zamořením.",
       "source": "pre_existing",
       "original_cz": "Check in with {TargetNPC} for an infestation update."
     },
@@ -7948,7 +7948,7 @@
     {
       "key": "Village!LionKing!Pumbaa!VLG_Pumb_040_Group18_Step23_Conditional02_StepDescription",
       "en": "Progress further with Timon in The Infestation Part 3.",
-      "cz": "Progress further with Timon in The Infestation Part 3.",
+      "cz": "Pokroč dál s Timonem v úkolu Zamoření, 3. část.",
       "source": "pre_existing",
       "original_cz": "Progress further with Timon in The Infestation Part 3."
     }

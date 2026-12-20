@@ -2865,12 +2865,6 @@
       "source": "our_translation"
     },
     {
-      "key": "Milo_007_f",
-      "en": "...and then, well, heh, I kinda lost the key in the ocean.",
-      "cz": "...a pak, no, hehé, jsem ten klíč tak trochu... ztratil v oceánu. Gravitace a hluboká voda, znáš to.",
-      "source": "our_translation"
-    },
-    {
       "key": "Milo_038_f",
       "en": "Okay, so let's grab the key and open the lock.",
       "cz": "Dobře, tak prostě vezmeme klíč a odemkneme to. Snadné, že?",
@@ -3036,60 +3030,6 @@
       "key": "Milo_032_f",
       "en": "Of course, anything we find, we should try to return to the original owners.",
       "cz": "Samozřejmě, cokoli objevíme, měli bychom se pokusit vrátit původním majitelům. To je základní archeologická etika!",
-      "source": "our_translation"
-    },
-    {
-      "key": "Milo_014_f",
-      "en": "So I was making a survey of some extremely fascinating kelp in the bay...",
-      "cz": "Takže, právě jsem prováděl podrobný průzkum jedné naprosto fascinující chaluhy v zátoce...",
-      "source": "our_translation"
-    },
-    {
-      "key": "Player_002_choice_000_f",
-      "en": "What makes kelp \"fascinating\"?",
-      "cz": "Co je na chaluhách tak „fascinujícího“?",
-      "source": "our_translation"
-    },
-    {
-      "key": "Player_002_choice_002_f",
-      "en": "Cartographer, linguist, kelp expert... Hard to believe you're still single.",
-      "cz": "Kartograf, lingvista, expert na chaluhy... Těžko věřit, že jste pořád nezadaný.",
-      "source": "our_translation"
-    },
-    {
-      "key": "Milo_015_f",
-      "en": "It's bioluminescent and appears to have other interesting properties as a fuel or energy source.",
-      "cz": "Je bioluminiscenční! A navíc se zdá, že vykazuje pozoruhodné vlastnosti jako potenciální palivo nebo... nebo zdroj energie.",
-      "source": "our_translation"
-    },
-    {
-      "key": "Milo_016_f",
-      "en": "I was wondering if it might be connected somehow with whatever fuel source they use in Atlantis.",
-      "cz": "Říkal jsem si, jestli by to nemohlo mít nějakou fylogenetickou souvislost s tím energetickým zdrojem, co používají v Atlantidě.",
-      "source": "our_translation"
-    },
-    {
-      "key": "Milo_020_f",
-      "en": "When I tried to snag a sample, the key for the gate fell right out of my pocket.",
-      "cz": "Když jsem se pokoušel ukořistit vzorek, ten klíč od brány mi prostě... vyklouzl z kapsy. Přímo do hlubin.",
-      "source": "our_translation"
-    },
-    {
-      "key": "Milo_021_f",
-      "en": "It's gotta be down there somewhere. I just can't find it.",
-      "cz": "Musí tam někde být. Jenže v tom sedimentu a... no, prostě ho nemůžu najít.",
-      "source": "our_translation"
-    },
-    {
-      "key": "Milo_018_f",
-      "en": "Heh. I wouldn't say expert. Botany is a little beyond me.",
-      "cz": "Hehe. Expert... to bych neřekl. Botanika je přece jen trochu mimo můj hlavní obor.",
-      "source": "our_translation"
-    },
-    {
-      "key": "Milo_019_f",
-      "en": "But this kelp is bioluminescent and appears to have other interesting properties as a fuel or energy source.",
-      "cz": "Ale ta chaluha! Je bioluminiscenční a vykazuje fascinující vlastnosti jako palivo. Nebo možná katalyzátor!",
       "source": "our_translation"
     },
     {
@@ -3746,8 +3686,8 @@
   "Expansion04Main_Milo/Milo_MRQS_E04_061_Puzzle05_MRQS_E04_061_Puzzle05_Ongoing01.locbin": [
     {
       "key": "Milo_000_f",
-      "en": "If I were you, I'd take a look at those art supplies floating in the water.",
-      "cz": "Být vámi, podíval bych se na ty výtvarné potřeby, co plavou ve vodě. Fascinující, jak se tam ocitly!",
+      "en": "If I were you, I'd try to find some art supplies for those kids.",
+      "cz": "No, kdybych byl na vašem místě – tedy, čistě hypoteticky vzato – rozhodně bych se pokusil pro ty děti vypátrat nějaké výtvarné potřeby. Je to naprosto fascinující, jak tvořivost... no, prostě jim to pomůže!",
       "source": "our_translation"
     }
   ],
@@ -4463,8 +4403,8 @@
     {
       "key": "Player_000_f",
       "en": "I'll hold onto it, but...",
-      "cz": "",
-      "source": "untranslated"
+      "cz": "Nechám si to u sebe, ale...",
+      "source": "our_translation"
     },
     {
       "key": "Player_000_choice_000_f",
@@ -6617,8 +6557,8 @@
     {
       "key": "Village!Atlantis!Milo!VLG_Milo_040_Group01_Step01_SailingAction01_StepDescription",
       "en": "Dock at Quandary Island, south of the Kingdom of Oublié.",
-      "cz": "",
-      "source": "untranslated"
+      "cz": "Zakotvi u ostrova Quandary Island, jižně od království Oublié.",
+      "source": "our_translation"
     },
     {
       "key": "Village!Atlantis!Milo!VLG_Milo_040_Group01_StoryDescription",

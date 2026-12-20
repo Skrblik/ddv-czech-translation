@@ -226,14 +226,14 @@
     },
     {
       "key": "Village!Pirates!CaptJackSparrow!VLG_Capt_020_Group03_Step04_ReadyDescription",
-      "en": "Give all the {ItemName} to {TargetNPC}.",
-      "cz": "Dej všechny {ItemName} {TargetNPC}.",
+      "en": "Give all the <ActivityItem>Seashell Map Fragments</ActivityItem> to {TargetNPC}.",
+      "cz": "Předej všechny <ActivityItem>úlomky mapy z mušlí</ActivityItem> postavě {TargetNPC}.",
       "source": "our_translation"
     },
     {
       "key": "Village!Pirates!CaptJackSparrow!VLG_Capt_020_Group03_Step04_StepDescription",
-      "en": "Find all the {ItemName} in the Underwater Crossing.",
-      "cz": "Najděte všechny {ItemName} v Podvodním Přechodu.",
+      "en": "Find all the <ActivityItem>Seashell Map Fragments</ActivityItem> in the Underwater Crossing.",
+      "cz": "Najdi všechny <ActivityItem>úlomky mapy z mušlí</ActivityItem> v Podvodním průchodu.",
       "source": "our_translation"
     },
     {
@@ -258,6 +258,12 @@
       "key": "Village!Pirates!CaptJackSparrow!VLG_Capt_020_Group05_Step06_TalkToCharacter02_WrongSceneDescription",
       "en": "Return to {TargetNPC} in his House.",
       "cz": "Vraťte se k {TargetNPC} do jeho domu.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Village!Pirates!CaptJackSparrow!VLG_Capt_020_Group05_StoryDescription",
+      "en": "You search and find the rest of the map fragments underwater, with a finished map as the final goal.",
+      "cz": "Pátráš pod vodou a nacházíš zbytek úlomků mapy, tvým konečným cílem je zkompletovaná mapa.",
       "source": "our_translation"
     },
     {
@@ -306,6 +312,12 @@
       "key": "Village!Pirates!CaptJackSparrow!VLG_Capt_020_Group10_Step12_Possess02_StepDescription",
       "en": "Pick up the strange <Lore>Jade Skull</Lore> that came out of the chest.",
       "cz": "Zvedněte podivnou <Lore>Jadeovou lebku</Lore>, která vyšla z truhly.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Village!Pirates!CaptJackSparrow!VLG_Capt_020_Group10_StoryDescription",
+      "en": "You set sail to Hideout Island and use your best pirating skills to discover a buried chest there. There's something strange inside... a jade skull.",
+      "cz": "Vypluješ na Ostrov úkrytů a s využitím svých nejlepších pirátských dovedností tam objevíš zakopanou truhlu. Uvnitř je něco zvláštního... nefritová lebka.",
       "source": "our_translation"
     },
     {

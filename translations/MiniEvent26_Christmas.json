@@ -1,0 +1,134 @@
+{
+  "MiniEvent26_Christmas/RPT_Dais_DailyGiftOfGiving.locbin": [
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Dais_DailyGiftOfGiving_AvailableDescription",
+      "en": "It's that special time of year: the Gift of Giving days, when Villagers exude love and generosity to look after one another. Daisy Duck has an idea or two...",
+      "cz": "Je to to zvláštní období v roce: Dny dávání, kdy vesničané vyzařují lásku a štědrost, aby se o sebe navzájem postarali. Daisy Duck má nápad nebo dva...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Dais_DailyGiftOfGiving_CompletedStoryDescription",
+      "en": "You bake a delicious Fruitcake for Daisy's bake sale. She's over the moon with gratitude, and gives you some special wrapping paper in thanks.",
+      "cz": "Upečeš lahodný biskupský chlebíček pro Daisyin dobročinný prodej. Je nesmírně vděčná a jako poděkování ti dá speciální balicí papír.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Dais_DailyGiftOfGiving_DisplayName",
+      "en": "Gift of Giving: Nourishment",
+      "cz": "Dny dávání: Výživa",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Dais_DailyGiftOfGiving_Group01_Step01_CookMeal01_StepDescription",
+      "en": "Cook a <ActivityItem>Fruitcake</ActivityItem> for Daisy's Gift of Giving bake sale.<br><br>(Hint: Use one <ActivityItem>Wheat</ActivityItem> and three of <Lore>any fruit</Lore>.)",
+      "cz": "Upeč <ActivityItem>biskupský chlebíček</ActivityItem> pro Daisyin dobročinný prodej pečiva.<br><br>(Tip: Použij jednu <ActivityItem>pšenici</ActivityItem> a tři kusy <Lore>libovolného ovoce</Lore>.)",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Dais_DailyGiftOfGiving_Group01_StoryDescription",
+      "en": "She asks if you want to participate in a special Gift of Giving bake sale, and you agree!",
+      "cz": "Ptá se, jestli se chceš zúčastnit speciálního dobročinného prodeje pečiva v rámci Dnů dávání, a ty souhlasíš!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Dais_DailyGiftOfGiving_Group02_Step02_BringItem01_StepDescription",
+      "en": "Make sure the <ActivityItem>Fruitcake</ActivityItem> is in your Inventory.",
+      "cz": "Ujisti se, že máš <ActivityItem>biskupský chlebíček</ActivityItem> v inventáři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Dais_DailyGiftOfGiving_Group02_Step02_ReadyDescription",
+      "en": "Bring the <ActivityItem>Fruitcake</ActivityItem> to {TargetNPC}.",
+      "cz": "Dones <ActivityItem>biskupský chlebíček</ActivityItem> postavě {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Dais_DailyGiftOfGiving_StartRequestButton",
+      "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
+      "source": "our_translation"
+    }
+  ],
+  "MiniEvent26_Christmas/RPT_Mick_DailyGiftOfGiving.locbin": [
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Mick_DailyGiftOfGiving_Any_CompletedRequestDescription",
+      "en": "Talk to Mickey Mouse.",
+      "cz": "Promluv si s Mickey Mousem.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Mick_DailyGiftOfGiving_AvailableDescription",
+      "en": "It's that special time of year: the Gift of Giving days, when Villagers exude love and generosity to look after one another. Mickey Mouse has an idea...",
+      "cz": "Je to to zvláštní období v roce: Dny dávání, kdy vesničané vyzařují lásku a štědrost, aby se o sebe navzájem postarali. Mickey Mouse má nápad...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Mick_DailyGiftOfGiving_DisplayName",
+      "en": "Gift of Giving: Generosity",
+      "cz": "Dny dávání: Štědrost",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Mick_DailyGiftOfGiving_Group01_Step01_GiftToCharacter01_StepDescription",
+      "en": "Give two Villagers their favorite gifts.",
+      "cz": "Dej dvěma vesničanům jejich oblíbené dárky.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Mick_DailyGiftOfGiving_StartRequestButton",
+      "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
+      "source": "our_translation"
+    }
+  ],
+  "MiniEvent26_Christmas/RPT_Stit_DailyGiftOfGiving.locbin": [
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Stit_DailyGiftOfGiving_AvailableDescription",
+      "en": "It's that special time of year: the Gift of Giving days, when Villagers exude love and generosity to look after one another. Stitch looks like he's up to something.",
+      "cz": "Je to to zvláštní období v roce: Dny dávání, kdy vesničané vyzařují lásku a štědrost, aby se o sebe navzájem postarali. Vypadá to, že Stitch něco chystá.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Stit_DailyGiftOfGiving_CompletedStoryDescription",
+      "en": "After crafting the Naughty Gift, you have a surprisingly thoughtful conversation with Stitch about kindness. He gives you some special wrapping paper in thanks.",
+      "cz": "Po vyrobení zlobivého dárku vedeš se Stitchem překvapivě hloubavý rozhovor o laskavosti. Jako poděkování ti dá speciální balicí papír.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Stit_DailyGiftOfGiving_DisplayName",
+      "en": "Gift of Giving: Kindness",
+      "cz": "Dny dávání: Laskavost",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Stit_DailyGiftOfGiving_Group01_Step01_CraftItem01_StepDescription",
+      "en": "Craft a <ActivityItem>Naughty Gift</ActivityItem> for Stitch.",
+      "cz": "Vyrob <ActivityItem>zlobivý dárek</ActivityItem> pro Stitche.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Stit_DailyGiftOfGiving_Group01_StoryDescription",
+      "en": "He says he wants to give a gift to Donald Duck, and requests you make him a Naughty Gift, which contains a lump of coal.",
+      "cz": "Říká, že chce dát dárek Donaldu Duckovi, a žádá tě, abys mu vyrobil zlobivý dárek, který obsahuje kus uhlí.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Stit_DailyGiftOfGiving_Group02_Step02_BringItem01_StepDescription",
+      "en": "Make sure you have the <ActivityItem>Naughty Gift</ActivityItem> in your Inventory.",
+      "cz": "Ujisti se, že máš <ActivityItem>zlobivý dárek</ActivityItem> v inventáři.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Stit_DailyGiftOfGiving_Group02_Step02_ReadyDescription",
+      "en": "Bring the <ActivityItem>Naughty Gift</ActivityItem> to {TargetNPC}.",
+      "cz": "Dones <ActivityItem>zlobivý dárek</ActivityItem> postavě {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Repeatable!Event!Christmas!RPT_Stit_DailyGiftOfGiving_StartRequestButton",
+      "en": "<smallcaps>{title}</smallcaps><br>Start Quest",
+      "cz": "<smallcaps>{title}</smallcaps><br>Zahájit úkol",
+      "source": "our_translation"
+    }
+  ]
+}

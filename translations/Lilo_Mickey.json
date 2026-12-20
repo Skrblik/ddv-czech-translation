@@ -1,0 +1,150 @@
+{
+  "Lilo_Mickey/Mickey_VLG_Lilo_030_VLG_Lilo_030_BringItem03.locbin": [
+    {
+      "key": "Mickey_000_f",
+      "en": "Okay, Mickey, time to practice your coordination. Try juggling these eggs. But DON'T drop them!",
+      "cz": "Dobře, Mickey, je čas procvičit si koordinaci. Zkus žonglovat s těmihle vajíčky. Ale hlavně je NEUPUSŤ!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_001_f",
+      "en": "Aw, that's a great idea! I gotta really concentrate when I juggle.",
+      "cz": "Jé, to je skvělý nápad! Při žonglování se musím vážně soustředit.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "I believe in you, Mickey!",
+      "cz": "Věřím ti, Mickey!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "I'd stay away from that juggling zone.",
+      "cz": "Raději se budu držet dál od té žonglovací zóny.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "This is getting egg-citing!",
+      "cz": "Tohle začíná být vajíčkově vzrušující!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_002_f",
+      "en": "Thanks, pal! I think I'll practice at home and surprise ya next time.",
+      "cz": "Díky, kamaráde! Myslím, že si to procvičím doma a příště tě překvapím.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_005_f",
+      "en": "Before I go, this is for you, Lilo. I thought it might make your dance pavilion even more special.",
+      "cz": "Než půjdu, tohle je pro tebe, Lilo. Říkal jsem si, že by to mohlo tvůj taneční pavilon udělat ještě výjimečnějším.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_006_f",
+      "en": "Thanks, Mickey! All these decorations are gonna make our dance pavilion really nice!",
+      "cz": "Díky, Mickey! Se všemi těmihle dekoracemi bude náš taneční pavilon vypadat vážně skvěle!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_007_f",
+      "en": "{PlayerName}, you'll help me put them up, right?",
+      "cz": "{PlayerName}, pomůžeš mi je rozvěsit, že jo?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_003_f",
+      "en": "That's probably smart. Ha-ha! I'll practice at home and surprise ya next time.",
+      "cz": "To bude asi rozumné. Cha-cha! Procvičím si to doma a příště tě překvapím.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_004_f",
+      "en": "I'll practice at home and surprise ya next time!",
+      "cz": "Procvičím si to doma a příště tě překvapím!",
+      "source": "our_translation"
+    }
+  ],
+  "Lilo_Mickey/Mickey_VLG_Lilo_030_VLG_Lilo_030_TalkTo04.locbin": [
+    {
+      "key": "Mickey_000_f",
+      "en": "Hiya, Lilo! Hiya, {PlayerName}! Gosh, I hope I'm not too late. Can I still apply to be your dance teacher?",
+      "cz": "Ahoj, Lilo! Ahoj, {PlayerName}! Páni, doufám, že nejdu pozdě. Můžu se pořád přihlásit jako váš učitel tance?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_001_f",
+      "en": "You can! Show us what you've got, Mickey!",
+      "cz": "Můžeš! Ukaž nám, co v tobě je, Mickey!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_002_f",
+      "en": "Hot dog! I've got a few classic moves that'll knock your socks off!",
+      "cz": "Páni! Mám pár klasických pohybů, ze kterých si sednete na zadek!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_000_f",
+      "en": "I can't wait to see this!",
+      "cz": "Už se nemůžu dočkat, až to uvidím!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "Don't hold back, Mickey.",
+      "cz": "Vůbec se nešetři, Mickey.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Three, two, one... Go!",
+      "cz": "Tři, dva, jedna... Teď!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_003_f",
+      "en": "Then let's get dancin'!",
+      "cz": "Tak jdeme tančit!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_006_f",
+      "en": "Here we go...",
+      "cz": "Jdeme na to...",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_007_f",
+      "en": "Wow, you look like you're having lots of fun.",
+      "cz": "Páni, vypadá to, že si to vážně užíváš.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_008_f",
+      "en": "You betcha. That's the best part of dancing!",
+      "cz": "To si piš. To je na tancování to nejlepší!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_010_f",
+      "en": "Well, me and {PlayerName} liked your... umm... expression! We'll get back to you later.",
+      "cz": "No, mně i {PlayerName} se líbil tvůj... ehm... výraz! Ozveme se ti později.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_005_f",
+      "en": "Oh, I won't, pal!",
+      "cz": "To se neboj, kamaráde!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Mickey_004_f",
+      "en": "Let's dance!",
+      "cz": "Pojďme tančit!",
+      "source": "our_translation"
+    }
+  ]
+}

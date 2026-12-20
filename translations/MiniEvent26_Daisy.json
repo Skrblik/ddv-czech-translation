@@ -1,0 +1,82 @@
+{
+  "MiniEvent26_Daisy/Daisy_RPT_Dais_DailyGiftOfGiving_RPT_Dais_DailyGiftOfGiving_BringItem01.locbin": [
+    {
+      "key": "Daisy_000_f",
+      "en": "Wow, {PlayerName}! You've outdone yourself!",
+      "cz": "Páni, {PlayerName}! Překonal jsi sám sebe!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Daisy_001_f",
+      "en": "This is going to sell like hotcakes at our Gift of Giving bake sale! Or... like Fruitcake, I guess. Hee-hee!",
+      "cz": "Na našem dobročinném prodeji to půjde na dračku! Tedy... jako ten biskupský chlebíček, hádám. Hi-hi!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Daisy_002_f",
+      "en": "I can't thank you enough for your help, but I hope this will do.",
+      "cz": "Nemůžu ti za tvou pomoc dostatečně poděkovat, ale doufám, že tohle bude stačit.",
+      "source": "our_translation"
+    }
+  ],
+  "MiniEvent26_Daisy/Daisy_RPT_Dais_DailyGiftOfGiving_RPT_Dais_DailyGiftOfGiving_Intro.locbin": [
+    {
+      "key": "Daisy_000_f",
+      "en": "{PlayerName}, you're looking fabulous as usual.",
+      "cz": "{PlayerName}, vypadáš úžasně jako vždycky.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Daisy_001_f",
+      "en": "Listen, I'm organizing a special community bake sale. All participants get a little special something as a thank-you for joining in. Are you interested?",
+      "cz": "Poslyš, pořádám speciální komunitní prodej pečiva. Všichni účastníci dostanou malou pozornost jako poděkování za zapojení. Máš zájem?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_001_f",
+      "en": "I'll help. I love baking!",
+      "cz": "Pomůžu. Miluju pečení!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Player_000_choice_002_f",
+      "en": "Let's talk again soon.",
+      "cz": "Promluvíme si později.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Daisy_003_f",
+      "en": "I was hoping you'd say that. Can I put you down for a <ActivityItem>Fruitcake</ActivityItem>?",
+      "cz": "Doufala jsem, že to řekneš. Můžu si tě zapsat na jeden <ActivityItem>biskupský chlebíček</ActivityItem>?",
+      "source": "our_translation"
+    },
+    {
+      "key": "Daisy_002_f",
+      "en": "Of course! I know you're busy. Let's chat soon!",
+      "cz": "Ovšem! Chápu, že máš napilno. Promluvíme si brzy!",
+      "source": "our_translation"
+    }
+  ],
+  "MiniEvent26_Daisy/Daisy_RPT_Dais_DailyGiftOfGiving_RPT_Dais_DailyGiftOfGiving_Ongoing01.locbin": [
+    {
+      "key": "Daisy_000_f",
+      "en": "How's the baking going, {PlayerName}? I just know you'll bake a delicious <ActivityItem>Fruitcake</ActivityItem>.",
+      "cz": "Jak jde pečení, {PlayerName}? Vím, že upečeš vynikající <ActivityItem>biskupský chlebíček</ActivityItem>.",
+      "source": "our_translation"
+    }
+  ],
+  "MiniEvent26_Daisy/Daisy_RPT_Dais_DailyGiftOfGiving_RPT_Dais_DailyGiftOfGiving_Ongoing02.locbin": [
+    {
+      "key": "Daisy_000_f",
+      "en": "I finished the <ActivityItem>Fruitcake</ActivityItem>, Daisy! I'll bring it to you as soon as I can.",
+      "cz": "Už mám <ActivityItem>biskupský chlebíček</ActivityItem> hotový, Daisy! Přinesu ti ho, jakmile to půjde.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Daisy_001_f",
+      "en": "Fabulous!",
+      "cz": "Úžasné!",
+      "source": "our_translation"
+    }
+  ]
+}

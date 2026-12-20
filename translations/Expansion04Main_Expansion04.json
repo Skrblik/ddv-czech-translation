@@ -172,8 +172,8 @@
   "Expansion04Main_Expansion04/MRQS_E04_010_AKingdomAcrossTheSea.locbin": [
     {
       "key": "Story!Expansion04!MRQS_E04_010_AKingdomAcrossTheSea_AvailableDescription",
-      "en": "A mysterious map has led you to the first step of your journey.",
-      "cz": "Tajemná mapa tě dovedla k prvnímu kroku tvé cesty.",
+      "en": "A mysterious statue has led you to the first step of your journey.",
+      "cz": "Tajemná socha tě dovedla k prvnímu kroku tvé cesty.",
       "source": "our_translation"
     },
     {
@@ -524,8 +524,8 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_020_TheFourGuardians_Group01_Step01_Conditional01_StepDescriptionMobile",
-      "en": "Go to the Dreamlight menu to view the Guardian Trails.",
-      "cz": "Přejdi do menu Dreamlight pro zobrazení zkoušek strážců.",
+      "en": "Go to the Dreamlight menu to view the Guardian Trials.",
+      "cz": "Jdi do nabídky Dreamlight a prohlédni si Strážcovy zkoušky.",
       "source": "our_translation"
     },
     {
@@ -1791,9 +1791,9 @@
       "source": "our_translation"
     },
     {
-      "key": "Story!Expansion04!MRQS_E04_060_CakeMountain_Group01_StoryDescription",
+      "key": "Story!Expansion04!MRQS_E04_060_CakeMountain_Group01_Step01_StepDescription",
       "en": "Explore the area around Shortcake Summit.",
-      "cz": "Prozkoumej oblast kolem Vrcholu dortíku.",
+      "cz": "Prozkoumej oblast kolem Jahodového vrcholku.",
       "source": "our_translation"
     },
     {
@@ -2053,6 +2053,12 @@
       "source": "our_translation"
     },
     {
+      "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_CompletedStoryDescription",
+      "en": "With the (sort of) help from Captain Hook and the Enchanted Sunglasses, you found another Keepsake. You were one step closer to the kingdom...",
+      "cz": "S (tak trochu) pomocí kapitána Hooka a začarovaných slunečních brýlí jsi našel další upomínku. Byl jsi o krok blíž ke království...",
+      "source": "our_translation"
+    },
+    {
       "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_DisplayName",
       "en": "Donut of Destiny",
       "cz": "Donut osudu",
@@ -2101,6 +2107,12 @@
       "source": "our_translation"
     },
     {
+      "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_Group04_StoryDescription",
+      "en": "You found signs of Captain Hook in the Peppermint Plaza and a mysterious treasure map. Captain Hook was nowhere to be found...",
+      "cz": "Na Mátovém náměstí jsi našel stopy po kapitánu Hookovi a tajemnou mapu k pokladu. Kapitán Hook nebyl nikde k nalezení...",
+      "source": "our_translation"
+    },
+    {
       "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_Group05_Step05_Interaction02_StepDescription",
       "en": "Search for any signs of life on Donut Island.",
       "cz": "Hledej jakékoli známky života na Donut Island.",
@@ -2128,6 +2140,12 @@
       "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_Group07_Step07_Possess01_StepDescription",
       "en": "Search for hidden Treasure on the Donut Island.",
       "cz": "Hledej sk hidden poklad na Donut Island.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_Group07_StoryDescription",
+      "en": "You reached Donut Island and finally found Captain Hook, who had been marooned there after searching for treasure. He insisted on continuing the search.",
+      "cz": "Dorazil jsi na Koblihový ostrov a konečně našel kapitána Hooka, který tam uvízl při hledání pokladu. Trval na tom, že v hledání bude pokračovat.",
       "source": "our_translation"
     },
     {
@@ -2180,14 +2198,20 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_Group12_Step12_VisitArea03_StepDescription",
-      "en": "Return to Donut Island where Hook is waiting for you.",
-      "cz": "Vrať se na Donut Island, kde na tebe čeká Hook.",
+      "en": "Return to Donut Island where Captain Hook is waiting for you.",
+      "cz": "Vrať se na Koblihový ostrov, kde na tebe čeká kapitán Hook.",
       "source": "our_translation"
     },
     {
       "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_Group13_Step13_TalkToCharacter04_StepDescription",
       "en": "Talk to {TargetNPC}.",
       "cz": "Promluv si s {TargetNPC}.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_Group13_StoryDescription",
+      "en": "You found and repaired some curious sunglasses, hoping they might be linked to the treasure and help uncover the secrets of Donut Island...",
+      "cz": "Našel jsi a opravil podivné sluneční brýle v naději, že by mohly souviset s pokladem a pomoci odhalit tajemství Koblihového ostrova...",
       "source": "our_translation"
     },
     {
@@ -2234,14 +2258,14 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_Group20_Step20_BoatCrewMember01_StepDescription",
-      "en": "Add Hook to your Ship Crew. (You can customize your ship at any dock!)",
-      "cz": "Přidej Hooka do své posádky lodi. (Loď si můžeš přizpůsobit na jakémkoli doku!)",
+      "en": "Add Captain Hook to your Ship Crew. (You can customize your ship at any dock!)",
+      "cz": "Přidej kapitána Hooka do své lodní posádky. (Svou loď si můžeš upravit v jakémkoli přístavu!)",
       "source": "our_translation"
     },
     {
       "key": "Story!Expansion04!MRQS_E04_070_DonutIsland_Group21_Step21_VisitArea06_StepDescription",
-      "en": "Sail to the gate behind the giant cake to open it with Hook.",
-      "cz": "Plav k bráně za obrovským dortem, abys ji otevřel s Hookem.",
+      "en": "Sail to the gate behind the giant cake to open it with Captain Hook.",
+      "cz": "Dopluj k bráně za obřím dortem a otevři ji s kapitánem Hookem.",
       "source": "our_translation"
     },
     {
@@ -2290,8 +2314,8 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_071_Puzzle06_Group03_Step05_Interaction02_StepDescription",
-      "en": "(Optional) Examine the note in front of the first puzzle for clues.",
-      "cz": "(Volitelné) Prozkoumejte poznámku před prvním puzzlem pro nápovědy.",
+      "en": "(Optional) Examine the note in front of the second puzzle for clues.",
+      "cz": "(Nepovinné) Prozkoumej vzkaz před druhou hádankou a hledej nápovědy.",
       "source": "our_translation"
     },
     {
@@ -2369,6 +2393,12 @@
       "source": "our_translation"
     },
     {
+      "key": "Story!Expansion04!MRQS_E04_080_SpeakNarwhal_Group03_StoryDescription",
+      "en": "But Hook found his ship wrecked on the shores of the sugary island. He'd need some help fixing it.",
+      "cz": "Hook ale našel svou loď ztroskotanou na březích cukrového ostrova. Potřeboval by pomoct s její opravou.",
+      "source": "our_translation"
+    },
+    {
       "key": "Story!Expansion04!MRQS_E04_080_SpeakNarwhal_Group06_Step06_TalkToCharacter04_StepDescription",
       "en": "Talk to Dory. (Dory can be summoned at any time by equipping her as an Adventure Companion!)",
       "cz": "Promluvte si s Dory. (Dory můžete kdykoli přivolat, když ji vybavíte jako dobrodružného společníka!)",
@@ -2378,6 +2408,12 @@
       "key": "Story!Expansion04!MRQS_E04_080_SpeakNarwhal_Group07_Step07_VisitArea02_StepDescription",
       "en": "Swim out to the Narwhal floating in the sea of Sweetwater Wharf.",
       "cz": "Plavte se k Narvalovi, který plave v moři Sweetwater Wharf.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!MRQS_E04_080_SpeakNarwhal_Group07_StoryDescription",
+      "en": "With his ship repaired, Hook offered a hand finding the next Sunken Echo. It would take persuading a certain Narwhal to move aside.",
+      "cz": "S opravenou lodí ti Hook nabídl pomocnou ruku při hledání další Ozvěny z hlubin. Bude to vyžadovat přesvědčení jistého narvala, aby uhnul z cesty.",
       "source": "our_translation"
     },
     {
@@ -2424,14 +2460,20 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_080_SpeakNarwhal_Group10_Step10_StepDescription",
-      "en": "Make sure you have {itemName} in your Inventory.",
-      "cz": "Ujistěte se, že máte {itemName} ve svém inventáři.",
+      "en": "Make sure you have the following items in your Inventory:",
+      "cz": "Ujisti se, že máš v inventáři následující předměty:",
       "source": "our_translation"
     },
     {
       "key": "Story!Expansion04!MRQS_E04_080_SpeakNarwhal_Group11_Step11_VisitArea03_StepDescription",
       "en": "Enter the Whirlpool in the Narwhal's den off Sweetwater Wharf.",
       "cz": "Vstupte do víru v narvalově doupěti u Sweetwater Wharf.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!MRQS_E04_080_SpeakNarwhal_Group11_StoryDescription",
+      "en": "The hungry Narwhal moved aside, revealing another path to the world beneath the sea.",
+      "cz": "Hladový narval uhnul a odhalil další cestu do světa pod hladinou moře.",
       "source": "our_translation"
     },
     {
@@ -2468,6 +2510,12 @@
       "key": "Story!Expansion04!MRQS_E04_080_SpeakNarwhal_Group14_Step14_StepDescription",
       "en": "Hook's ship is missing!",
       "cz": "Hookova loď chybí!",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!MRQS_E04_080_SpeakNarwhal_Group14_StoryDescription",
+      "en": "With yet another Keepsake in hand, you returned to shore only to find that Captain Hook had vanished.",
+      "cz": "S další upomínkou v ruce ses vrátil na břeh, jen abys zjistil, že kapitán Hook zmizel.",
       "source": "our_translation"
     },
     {
@@ -2570,8 +2618,8 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_081_Puzzle07_Group02_Step04_Interaction02_StepDescription",
-      "en": "(Optional) Examine the note in front of the first puzzle for clues.",
-      "cz": "(Volitelné) Prozkoumejte poznámku před první hádankou pro nápovědu.",
+      "en": "(Optional) Examine the note in front of the second puzzle for clues.",
+      "cz": "(Nepovinné) Prozkoumej vzkaz před druhou hádankou a hledej nápovědy.",
       "source": "our_translation"
     },
     {
@@ -2806,8 +2854,8 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_090_APiratesHonor_Group15_Step15_StepDescription",
-      "en": "Hook has agreed to dry dock his ship as a show of good faith.",
-      "cz": "Hook souhlasil, že dá svou loď do suchého doku jako projev dobré vůle.",
+      "en": "Hook has agreed to dry-dock his ship as a show of good faith.",
+      "cz": "Hook souhlasil, že svou loď vytáhne do suchého doku jako gesto dobré vůle.",
       "source": "our_translation"
     },
     {
@@ -2840,6 +2888,12 @@
       "key": "Story!Expansion04!MRQS_E04_100_OutgrownFriendship_AvailableDescription",
       "en": "With the feud between Hook and Sparrow resolved, the Legendary Adventurer set out once more for the Kingdom, where an old friend was sure to be waiting.",
       "cz": "S vyřešeným sporem mezi Hookem a Sparrowem se Legendární dobrodruh opět vydal do Království, kde na něj určitě čekal starý přítel.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!MRQS_E04_100_OutgrownFriendship_CompletedStoryDescription",
+      "en": "With another Keepsake in hand, all that remained was to return to Wendy.",
+      "cz": "S další upomínkou v ruce už zbývalo jen vrátit se k Wendy.",
       "source": "our_translation"
     },
     {
@@ -2903,6 +2957,12 @@
       "source": "our_translation"
     },
     {
+      "key": "Story!Expansion04!MRQS_E04_100_OutgrownFriendship_Group03_StoryDescription",
+      "en": "Back in the Kingdom, you met your old friend Wendy. She hardly recognized you. To prove yourself to her, you would have to clean up your long-lost kingdom.",
+      "cz": "Zpátky v království ses setkal se svou starou přítelkyní Wendy. Sotva tě poznala. Aby ses jí osvědčil, musel jsi uklidit své dávno ztracené království.",
+      "source": "our_translation"
+    },
+    {
       "key": "Story!Expansion04!MRQS_E04_100_OutgrownFriendship_Group04_Step06_StepDescription",
       "en": "The Kingdom of Oublié is looking good!",
       "cz": "Království Oublié vypadá skvěle!",
@@ -2918,6 +2978,12 @@
       "key": "Story!Expansion04!MRQS_E04_100_OutgrownFriendship_Group05_Step07_VisitArea02_StepDescription",
       "en": "Use the Whirlpool off the beach of the Coral Coast to reach the Coral Depths.",
       "cz": "Použij vír u pláže Korálového pobřeží, abys se dostal do Korálových hlubin.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!MRQS_E04_100_OutgrownFriendship_Group05_StoryDescription",
+      "en": "Your kingdom restored, Wendy set you on the trail of another Sunken Echo.",
+      "cz": "Když bylo tvé království obnoveno, Wendy tě vyslala po stopách další Ozvěny z hlubin.",
       "source": "our_translation"
     },
     {
@@ -2954,6 +3020,12 @@
       "key": "Story!Expansion04!MRQS_E04_100_OutgrownFriendship_Group10_Step12_VisitArea04_StepDescription",
       "en": "Find the location displayed in the Picture.",
       "cz": "Najdi místo zobrazené na fotografii.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!MRQS_E04_100_OutgrownFriendship_Group10_StoryDescription",
+      "en": "An old picture gave away the secret entrance: tucked behind a waterfall, somewhere in the Coral Coast.",
+      "cz": "Starý obrázek prozradil tajný vchod: ukrytý za vodopádem někde na Korálovém pobřeží.",
       "source": "our_translation"
     },
     {
@@ -3190,8 +3262,8 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_120_AStormBrewing_Group11_Step11_StepDescription",
-      "en": "The magical door let you though to the last Sunken Echo.",
-      "cz": "Magická brána tě pustila k poslednímu Potopenému Echu.",
+      "en": "The magical door let you through to the last Sunken Echo.",
+      "cz": "Magické dveře tě propustily k poslední Ozvěně z hlubin.",
       "source": "our_translation"
     },
     {
@@ -3531,6 +3603,12 @@
       "source": "our_translation"
     },
     {
+      "key": "Story!Expansion04!MRQS_E04_130_FinalIsland_CompletedStoryDescription",
+      "en": "At last, the Guardian revealed that she stood for the spirit of childlike belief. At last, the great storm broke.",
+      "cz": "Strážkyně nakonec prozradila, že představuje ducha dětské víry. Velká bouře se konečně utišila.",
+      "source": "our_translation"
+    },
+    {
       "key": "Story!Expansion04!MRQS_E04_130_FinalIsland_DisplayName",
       "en": "You Have to Believe",
       "cz": "Musíš věřit",
@@ -3579,6 +3657,12 @@
       "source": "our_translation"
     },
     {
+      "key": "Story!Expansion04!MRQS_E04_130_FinalIsland_Group04_StoryDescription",
+      "en": "You found your way to the island at the center of the sea, but many challenges blocked the way.",
+      "cz": "Našel jsi cestu k ostrovu uprostřed moře, ale v cestě ti stála řada výzev.",
+      "source": "our_translation"
+    },
+    {
       "key": "Story!Expansion04!MRQS_E04_130_FinalIsland_Group05_Step05_FillKeyhole02_StepDescription",
       "en": "Progress through the second level.",
       "cz": "Postupuj druhým levelem.",
@@ -3615,6 +3699,12 @@
       "source": "our_translation"
     },
     {
+      "key": "Story!Expansion04!MRQS_E04_130_FinalIsland_Group08_StoryDescription",
+      "en": "At last, you found yourself before the mysterious fifth Guardian.",
+      "cz": "Konečně ses ocitl před tajemnou pátou Strážkyní.",
+      "source": "our_translation"
+    },
+    {
       "key": "Story!Expansion04!MRQS_E04_130_FinalIsland_Group09_Step09_VisitArea03_StepDescription",
       "en": "Head into the Whirlpool behind the last Guardian.",
       "cz": "Vstup do víru za posledním Strážcem.",
@@ -3630,6 +3720,12 @@
       "key": "Story!Expansion04!MRQS_E04_130_FinalIsland_Group11_Step11_VisitArea04_StepDescription",
       "en": "Return to the surface.",
       "cz": "Vrať se na povrch.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!MRQS_E04_130_FinalIsland_Group11_StoryDescription",
+      "en": "Before the Guardian would tell you what spirit she held inside, you would need to dive beneath the waves and find one last Keepsake.",
+      "cz": "Než ti Strážkyně prozradí, jakého ducha v sobě skrývá, budeš se muset potopit pod vlny a najít poslední upomínku.",
       "source": "our_translation"
     },
     {
@@ -3684,8 +3780,8 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_131_Puzzle11_Group03_Step05_Interaction02_StepDescription",
-      "en": "(Optional) Examine the note in front of the first puzzle for clues.",
-      "cz": "(Volitelné) Prozkoumej poznámku před první hádankou pro nápovědu.",
+      "en": "(Optional) Examine the note in front of the second puzzle for clues.",
+      "cz": "(Nepovinné) Prozkoumej vzkaz před druhou hádankou a hledej nápovědy.",
       "source": "our_translation"
     },
     {
@@ -3696,8 +3792,8 @@
     },
     {
       "key": "Story!Expansion04!MRQS_E04_131_Puzzle11_Group04_Step07_Interaction03_StepDescription",
-      "en": "(Optional) Examine the note in front of the first puzzle for clues.",
-      "cz": "(Volitelné) Prozkoumej poznámku před první hádankou pro nápovědu.",
+      "en": "(Optional) Examine the note in front of the third puzzle for clues.",
+      "cz": "(Nepovinné) Prozkoumej vzkaz před třetí hádankou a hledej nápovědy.",
       "source": "our_translation"
     },
     {
@@ -3721,6 +3817,12 @@
       "source": "our_translation"
     },
     {
+      "key": "Story!Expansion04!ORQS_E04_Arie_010_CompletedStoryDescription",
+      "en": "Three undersea friends have been reunited, thanks to you!",
+      "cz": "Tři podmořští přátelé jsou díky tobě opět spolu!",
+      "source": "our_translation"
+    },
+    {
       "key": "Story!Expansion04!ORQS_E04_Arie_010_DisplayName",
       "en": "Undersea Reunion",
       "cz": "Podmořské setkání",
@@ -3736,6 +3838,12 @@
       "key": "Story!Expansion04!ORQS_E04_Arie_010_Group02_Step02_VisitArea01_StepDescription",
       "en": "Transform into a merfolk and go underwater in the Doubloon Depths.",
       "cz": "Proměň se v mořskou bytost a jdi pod vodu do Hloubky doubloonů.",
+      "source": "our_translation"
+    },
+    {
+      "key": "Story!Expansion04!ORQS_E04_Arie_010_Group02_StoryDescription",
+      "en": "Sebastian and Flounder are somewhere in the Doubloon Depths! Ariel is sure that by exploring together, you can find them.",
+      "cz": "Sebastian a Šupinka jsou někde v Dublonových hlubinách! Ariel si je jistá, že když budete hledat společně, najdete je.",
       "source": "our_translation"
     },
     {
@@ -3775,10 +3883,16 @@
       "source": "our_translation"
     },
     {
+      "key": "Story!Expansion04!ORQS_E04_Arie_010_Group05_StoryDescription",
+      "en": "Now that you and Ariel have reunited with Sebastian and Flounder, it's time to have fun together!",
+      "cz": "Teď, když jste se s Ariel znovu shledali se Sebastianem a Šupinkou, je čas se společně bavit!",
+      "source": "our_translation"
+    },
+    {
       "key": "Story!Expansion04!ORQS_E04_Arie_010_Group06_Step06_Conditional02_StepDescription",
       "en": "<Lore>Flounder.</Lore>",
-      "cz": "",
-      "source": "untranslated"
+      "cz": "<Lore>Šupinka.</Lore>",
+      "source": "our_translation"
     },
     {
       "key": "Story!Expansion04!ORQS_E04_Arie_010_Group06_Step06_Conditional03_StepDescription",
